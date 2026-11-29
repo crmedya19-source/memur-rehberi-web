@@ -400,16 +400,11 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEpEdXJVejFwd0wwRlZpdkQwUF9mVWd5QkplczdpaFlXbWtlQjZLajRBcHJvdkE0TGNydE9jem51QXlLaXRUbF82b2w1R2I4RzdTMlhyMmhyNXNqbkJFZjhadFhhdUFsX1huQTFUdzVHeC1IdEpuX3hUZ2ItdUJKWjd1a0NlZldGVVNuMWU1NUJ6dnBHYXlWTy1yWFNQWS1aZ3hBOEpFN1FHNFNTUkdXdkM4Y3gyUXM3eUpCQnk3THNIeUtLWjJmaA?oc=5"
   ]
  },
- "kuyruk": [
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Bakan Işıkhan: 2027’de kamu işçisi ve memur için toplu sözleşme masası kurulacak</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEpEdXJVejFwd0wwRlZpdkQwUF9mVWd5QkplczdpaFlXbWtlQjZLajRBcHJvdkE0TGNydE9jem51QXlLaXRUbF82b2w1R2I4RzdTMlhyMmhyNXNqbkJFZjhadFhhdUFsX1huQTFUdzVHeC1IdEpuX3hUZ2ItdUJKWjd1a0NlZldGVVNuMWU1NUJ6dnBHYXlWTy1yWFNQWS1aZ3hBOEpFN1FHNFNTUkdXdkM4Y3gyUXM3eUpCQnk3THNIeUtLWjJmaA?oc=5\">Haberin devamı</a> · Türkiye Gazetesi"
-  }
- ],
+ "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-11-29",
-  "gonderilen": 0,
+  "gonderilen": 1,
   "kamu": 0,
   "akademik": 0,
   "haber": 1,
@@ -417,6 +412,6 @@
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-11-29T07:46+03:00",
+ "son_calisma": "2026-11-29T08:53+03:00",
  "sahip_x": "374577208810919338"
 }
