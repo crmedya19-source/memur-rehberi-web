@@ -407,16 +407,11 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQdIBjwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQQ?oc=5"
   ]
  },
- "kuyruk": [
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Dört sertifikalı adrese teslim kadro!</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQdIBjwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQQ?oc=5\">Haberin devamı</a> · Memurlar.Net"
-  }
- ],
+ "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-11-30",
-  "gonderilen": 0,
+  "gonderilen": 1,
   "kamu": 0,
   "akademik": 0,
   "haber": 1,
@@ -424,6 +419,6 @@
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-11-30T07:00+03:00",
+ "son_calisma": "2026-11-30T08:26+03:00",
  "sahip_x": "374577208810919338"
 }
