@@ -453,15 +453,15 @@
  "kuyruk": [],
  "offset": 575918231,
  "gun": {
-  "t": "2026-11-30",
-  "gonderilen": 23,
-  "kamu": 14,
-  "akademik": 20,
-  "haber": 8,
-  "ozet": true
+  "t": "2026-12-01",
+  "gonderilen": 0,
+  "kamu": 0,
+  "akademik": 0,
+  "haber": 0,
+  "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-11-30T23:27+03:00",
+ "son_calisma": "2026-12-01T00:23+03:00",
  "sahip_x": "374577208810919338"
 }
