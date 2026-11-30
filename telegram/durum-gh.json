@@ -403,21 +403,27 @@
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnNuaUlRWE82MUM4MXNmR1ZIVl8tYTc2d1lyVk80NjBHclJ5cFAxaHZoTzFEZjUwdk04LTQ0X3ZzcnNrb196QTVRM0JnWFJfTm11T091RzVscnJ3WnRpTTRKeDJVbTNNeVJxU1AyZGJldlJ2QmQxdDRuWExvMVFtbkg4S1VVR0tOSXYxT3ZVRlBBUDQ4Mno3Y2VRdlJSY0tqX09sODB4SDJOUXVFZlQtOVJHMF9IZ2N5dnZWOXFHZGJJb1ExOXlsQ2p6WXhWZw?oc=5",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlI3V3NTZjdPRVZLWEptR2hTaFRSQlZVOTNvMEhpNVJxaUNxbl9VWWFhQUZIX3lhek55dUdkUkFwSE43R1llV1FKN1NiTmplcVZmOVBCd2JjSkx4eEJmNHQ2N1NoWHJzd1BiQ3RkVXFPN3R4UDNPUGwzOVBuUE1KVkJKYkM5R3ZCenY5RzVmVWVZc3pNX3IyWXRza25wbE91c1Z3enJyYVB4M20yd21EakJCVF9GNzBZdGc?oc=5",
    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVExmOUs4aWVKMnZyRFN1RGQ3eXFBRVVIRmlBNzRhU1JiaGxtWVJQaDMzXzVWVnpLVGtTempOVERmRV9zMEpocXR1bmhfLWd4VVNNYzhBeDBIZlJadHI0OTZXMHhvZFpBeFgyZlk1RFlVbXYzMGpaRmlIZHRoWnFPSF92WU5iTUwyejNfYXh5em5ySGw1UTR3VjFaR2EtZWk4UjZ3MFIwZzFBeWJRT2R4TGZ4WVN2SlYwdkhReDZvTDk1OVBlOC1JeXU2QTZTV2ZjUEVvNVNMVEQ4RDc4WFFhTg?oc=5",
-   "https://www.yenisafak.com/ekonomi/mhpden-milyonlari-heyecanlandiran-talep-asgari-ucret-emekli-ve-memur-maaslari-icin-o-duzenlemeler-istendi-4877691"
+   "https://www.yenisafak.com/ekonomi/mhpden-milyonlari-heyecanlandiran-talep-asgari-ucret-emekli-ve-memur-maaslari-icin-o-duzenlemeler-istendi-4877691",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQdIBjwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQQ?oc=5"
   ]
  },
- "kuyruk": [],
+ "kuyruk": [
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Dört sertifikalı adrese teslim kadro!</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQdIBjwFBVV95cUxNT0V0dmJnMnU3ZGpzWEdoS1AxSmFUZVE4dEI4Q28xTjBiZDgzMHJsVDU0ZWxrMGdoU1JlRzluZ0pPcU96TlVBendtaVAwMTR1Q0pYSk1uS2tCWFIwYTMySHluRU9HckVmcGhOU2VhcWIwYkEyUmNBUDgtN3YtLVRxZGNhMmZtVk9PZDl2SVczQQ?oc=5\">Haberin devamı</a> · Memurlar.Net"
+  }
+ ],
  "offset": 575918231,
  "gun": {
   "t": "2026-11-30",
   "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 0,
+  "haber": 1,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-11-30T04:54+03:00",
+ "son_calisma": "2026-11-30T05:54+03:00",
  "sahip_x": "374577208810919338"
 }
