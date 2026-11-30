@@ -442,22 +442,6 @@
  "kuyruk": [
   {
    "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı</b>\n📍 Gelir İdaresi Başkanlığı · Ankara\n⏳ Son başvuru: <b>9 Aralık</b> (9 gün kaldı)\n🗓️ Yayın: 29 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alım İlanı</b>\n📍 Gelir İdaresi Başkanlığı · Ankara\n⏳ Son başvuru: <b>9 Aralık</b> (9 gün kaldı)\n🗓️ Yayın: 29 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı</b>\n📍 Gelir İdaresi Başkanlığı · Ankara\n⏳ Son başvuru: <b>9 Aralık</b> (9 gün kaldı)\n🗓️ Yayın: 29 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alım İlanı</b>\n📍 Gelir İdaresi Başkanlığı · Ankara\n⏳ Son başvuru: <b>9 Aralık</b> (9 gün kaldı)\n🗓️ Yayın: 29 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "ilan",
    "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı</b>\n📍 Bursa Büyükşehir Belediye Başkanlığı · Bursa\n👔 Zabıta, Belediye/İl idaresi\n⏳ Son başvuru: <b>8 Ocak</b> (39 gün kaldı)\n🗓️ Yayın: 29 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2307835/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-buyuksehir-belediye-baskanligi-zabita-memuru-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
   },
   {
@@ -472,14 +456,14 @@
  "offset": 575918231,
  "gun": {
   "t": "2026-11-30",
-  "gonderilen": 7,
+  "gonderilen": 11,
   "kamu": 10,
   "akademik": 17,
   "haber": 4,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1796027922.241709,
- "son_calisma": "2026-11-30T11:38+03:00",
+ "son_kanal": 1796032767.2380812,
+ "son_calisma": "2026-11-30T12:59+03:00",
  "sahip_x": "374577208810919338"
 }
