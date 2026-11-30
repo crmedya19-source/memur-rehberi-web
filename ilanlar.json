@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-11-30",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1147,19 +1147,6 @@
 "x": 0
 },
 {
-"id": "2295532",
-"t": "İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-15",
-"sb": "2026-11-29",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2292490",
 "t": "Dicle Kalkınma Ajansı Personel Alım İlanı",
 "k": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ",
@@ -1209,19 +1196,6 @@
 "u": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
-},
-{
-"id": "2276025",
-"t": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-"k": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-11-09",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-"c": "kamu",
-"p": "g",
 "x": 0
 },
 {
@@ -1378,19 +1352,6 @@
 "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
-},
-{
-"id": "2272749",
-"t": "Asarcık Belediye Başkanlığı Memur Alım İlanı",
-"k": "ASARCIK BELEDİYE BAŞKANLIĞI",
-"il": "SAMSUN",
-"d": "2026-10-30",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2272749/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-asarcik-belediye-baskanligi-memur-alim-ilani",
-"c": "kamu",
-"p": "g",
 "x": 0
 },
 {
