@@ -269,7 +269,9 @@
    "2308098",
    "2308078",
    "2308046",
-   "2308019"
+   "2308019",
+   "2308507",
+   "2308476"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -450,14 +452,14 @@
  "offset": 575918231,
  "gun": {
   "t": "2026-11-30",
-  "gonderilen": 18,
-  "kamu": 12,
+  "gonderilen": 20,
+  "kamu": 14,
   "akademik": 20,
   "haber": 6,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-11-30T16:53+03:00",
+ "son_calisma": "2026-11-30T17:58+03:00",
  "sahip_x": "374577208810919338"
 }
