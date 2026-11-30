@@ -445,27 +445,18 @@
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU2lxWjBuN2JjV0lhQVlkeV90Rk40blA5SEVJMV9VMUdsUGxGU1NFM09JZXp4V1V4aW9CclpnZTA4Sy0yMHZReS1hQncxVTdVaXJHYnh2NVZiZnlhWjRSTnFxcnNlWnBVeGdlWnBfZXl6djcxUzVJVkh0aEV3TlJWZ2FsSG9Wb0VadHZMOVBsaU9mWWpYVEp1bjQtSVQwVnFxYms4LWJGdWtNbXJCLWZQenpQNThMdXpBV21hSHZIQkRadUNWemw2VkMwN3NuQU5neWF3?oc=5"
   ]
  },
- "kuyruk": [
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı</b>\n📍 Türk-alman Üniversitesi Rektörlüğü · İstanbul\n⏳ Son başvuru: <b>14 Aralık</b> (14 gün kaldı)\n🗓️ Yayın: 30 Kasım\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Maaş zamlarında aralık mesaisi başlıyor: Türkiye ve dünya ekonomisini şekillendirecek kritik tarihler</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU2lxWjBuN2JjV0lhQVlkeV90Rk40blA5SEVJMV9VMUdsUGxGU1NFM09JZXp4V1V4aW9CclpnZTA4Sy0yMHZReS1hQncxVTdVaXJHYnh2NVZiZnlhWjRSTnFxcnNlWnBVeGdlWnBfZXl6djcxUzVJVkh0aEV3TlJWZ2FsSG9Wb0VadHZMOVBsaU9mWWpYVEp1bjQtSVQwVnFxYms4LWJGdWtNbXJCLWZQenpQNThMdXpBV21hSHZIQkRadUNWemw2VkMwN3NuQU5neWF3?oc=5\">Haberin devamı</a> · Sözcü Gazetesi"
-  }
- ],
+ "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-11-30",
-  "gonderilen": 15,
+  "gonderilen": 17,
   "kamu": 12,
   "akademik": 20,
   "haber": 5,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1796037163.6334348,
- "son_calisma": "2026-11-30T14:12+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2026-11-30T15:22+03:00",
  "sahip_x": "374577208810919338"
 }
