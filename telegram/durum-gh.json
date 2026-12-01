@@ -448,26 +448,22 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGN5X09UMzd1Qlg0dnJFYVNKdzVSZ19rTjd5eXBhbWJnS2lMS21rY0ZCcUh6MjNJNm5jTlFZclpMUVRGenBPRU1JUDFpUGVvSUZGazk0TWhuc1hiQVJGVGVzRUZWTUU4T0hPUUdOQUdQcFVNZnFfZFpJUjlORWpNSlNOYjA1aUJ5Y3hzS0h6VHNUdGZjTUtaUTY3MWFvZmxXQUEyYTEwSlpJcGdkNzJGdEdB?oc=5",
    "https://www.memurlar.net/haber/1185411/kasim-enflasyon-beklentisi-aciklandi-memura-ocakta-yuzde-8-50-zam.html",
    "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVF6OWZHU0tzQTlkbk9FVGR4ZFpqRUZpaXFhaHpvaXlBRm9KYWNuTEpwSTJXUXp5ZEtrV3RwMWJtbUl4WjFmb0x2STJRVHowYzZzNHBJVUh2NFhJUTEzMkxkQi1Ld0FXbU9BMjJ5bGE4MU5NOWRpanZweTR4dmh2N3ZoaHE3dWRhaEpsZmVybV9Ec3pzM2IyTHVDQ0lKZw?oc=5",
-   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbGZTbmlLaDN3MVVvdE1FckoxNkJGMnlEcm94c3dUb0xtYks5OXk2dmxaTG04VVdQemt4eGRYdEs3SkZXS1U4U1YzNVBzZ1lsbDJDbmtrQXNQT2sxV2JUdWs2S0k5bi1zcmoycjd0Zmx1TmhzZ3Q3VHVfdUY0VHMyU2Y4SG9ZUmZjeHdqNENRa0taZG9ZTTY1TWxNN0dabE9FaWZnWG9yeGV4ZF9iWWlYT2FrOWRpM1BkZ1VybVlfY3RWRFFaV0FUQWgyaTJPRTlvS0Z3SA?oc=5"
+   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbGZTbmlLaDN3MVVvdE1FckoxNkJGMnlEcm94c3dUb0xtYks5OXk2dmxaTG04VVdQemt4eGRYdEs3SkZXS1U4U1YzNVBzZ1lsbDJDbmtrQXNQT2sxV2JUdWs2S0k5bi1zcmoycjd0Zmx1TmhzZ3Q3VHVfdUY0VHMyU2Y4SG9ZUmZjeHdqNENRa0taZG9ZTTY1TWxNN0dabE9FaWZnWG9yeGV4ZF9iWWlYT2FrOWRpM1BkZ1VybVlfY3RWRFFaV0FUQWgyaTJPRTlvS0Z3SA?oc=5",
+   "https://www.bursadabugun.com/haber/1-aralik-2026-resmi-gazete-resmi-gazete-atama-kararlari-neler-gelir-idaresi-40-personel-alacak-1967436.html"
   ]
  },
- "kuyruk": [
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Emekli ve emekçinin soruları her geçen gün biraz daha ağırlaşıyor: Memur ‘çözüm paketi’ istiyor</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbGZTbmlLaDN3MVVvdE1FckoxNkJGMnlEcm94c3dUb0xtYks5OXk2dmxaTG04VVdQemt4eGRYdEs3SkZXS1U4U1YzNVBzZ1lsbDJDbmtrQXNQT2sxV2JUdWs2S0k5bi1zcmoycjd0Zmx1TmhzZ3Q3VHVfdUY0VHMyU2Y4SG9ZUmZjeHdqNENRa0taZG9ZTTY1TWxNN0dabE9FaWZnWG9yeGV4ZF9iWWlYT2FrOWRpM1BkZ1VybVlfY3RWRFFaV0FUQWgyaTJPRTlvS0Z3SA?oc=5\">Haberin devamı</a> · Cumhuriyet"
-  }
- ],
+ "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-01",
-  "gonderilen": 0,
+  "gonderilen": 2,
   "kamu": 0,
   "akademik": 0,
-  "haber": 1,
+  "haber": 2,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-01T07:52+03:00",
+ "son_calisma": "2026-12-01T10:09+03:00",
  "sahip_x": "374577208810919338"
 }
