@@ -480,21 +480,22 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOempDdFpScU5MMDBVTkFobWt4MFdlVXhvVXpGdmFiVHdJX2ktZFZEU0VCLW1zR1FwVUxwYUFPc1Awa2dBWXFWRThTekZQZ1Q5dmlLb193Zk9sZ3ZIM09wbW9aUFF1RHh4U2psakh2RDlpMVlGa3IzMlAyN0lPaGtvNEtlX2gxMm9la2tzcDdXdUpHZHpJdHZmVVRTMlB1eU5GZ3ZXeWE1UUplbmVaRl92T2ltRTRZaXpl0gG7AUFVX3lxTE5rU0Fab0o4TjJMT2dFdURkU0VZbl8zNzYtYWsxT2lFR3pGbklrQnh2YnM3N2tnRmNpRlhlUmh5a19sVkgwVzBxSWRaQUtZckstc2lqVXJ0cDN2TkFKNGYxV05JdVkwT3FrSjhJOUNLYjZmMnl5Rkh6MGdWSVZaYzNwSmNZR2hqS0xZWEdUNkFEbjFEODhfNWpzYm5ZZWtPY0VfbGFmMk51SWpJdU9KcHVzRGRsX2tpcEdWcXc?oc=5",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLVMtZ1NDaUU0YXVPMUlBR3UxQ3R1YXdVcVFhc1lERGVnYl9mY3ZPeWhDTVIyV1hzV3FLUEFhVmExUlBSMlRNZmcwcGpsOVpiak0xa041NEhyVUlGVGRURUZ2UGJtczF2VWFQaC1qU3lHUEJYUzE5Q3dwTElrYU1icXNLT0F2WUNWQXAwVTNoX3Fzd0dLN01obFVR?oc=5",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDFrcVdiSUJzVXNGMngwZDVJbHRnZDdfcVI4QnF4YkpiTWJ1VGxtYWlSczNlVlNvQUdWNHFUMS1jcmRGVjBXY1UyQ2RFSVRvWlpUMllHTWwtMjNFV3Rfa2xYQnNSRFZONUNSY3Baem1rTWlwci1HV2hZa2tvcW1va1ZaWFA?oc=5",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkRNTXhPVjVCRlBBRzRPeHNwemlnOFlxTGRWd2JxTHpqTjZEdlhTZjRRWkZsZXFwQ2xMdUhpdExObGFXWk1NMnE1eFpDNTEzYld1MTh5OHdHR3E1WW1DOHlYdVhId3hiY2ROQnBXQ1NQQUZoRGJTN19UdTM5SklnZkhQSzdDUV9IOThJZGVtZXNIM04zZUJWZ2pPdTZvNnRBbTBwSDJpZl93TzZBQlRUbEJzR1BuTlVLUXRKU3dwNzYzNVNlNFBBbUxqYXRRUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkRNTXhPVjVCRlBBRzRPeHNwemlnOFlxTGRWd2JxTHpqTjZEdlhTZjRRWkZsZXFwQ2xMdUhpdExObGFXWk1NMnE1eFpDNTEzYld1MTh5OHdHR3E1WW1DOHlYdVhId3hiY2ROQnBXQ1NQQUZoRGJTN19UdTM5SklnZkhQSzdDUV9IOThJZGVtZXNIM04zZUJWZ2pPdTZvNnRBbTBwSDJpZl93TzZBQlRUbEJzR1BuTlVLUXRKU3dwNzYzNVNlNFBBbUxqYXRRUQ?oc=5",
+   "https://beyazgazete.com/haber/2026/12/2/cevdet-yilmaz-emekli-duzenlemesi-icin-tarih-verdi-7177449.html"
   ]
  },
  "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-02",
-  "gonderilen": 13,
+  "gonderilen": 15,
   "kamu": 5,
   "akademik": 4,
-  "haber": 7,
-  "ozet": false
+  "haber": 8,
+  "ozet": true
  },
  "duraklat": false,
- "son_kanal": 1796228150.8870797,
- "son_calisma": "2026-12-02T19:15+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2026-12-02T21:13+03:00",
  "sahip_x": "374577208810919338"
 }
