@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1524,45 +1524,6 @@
 "x": 0
 },
 {
-"id": "2294232",
-"t": "Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığı (Düzeltme İlanı)",
-"k": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-17",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2294232/kamu-akademik-personel-yuksek-ogretim-ve-egitim-ilanlari-hazine-ve-maliye-bakanligi-hazine%C2%A0kontrolorleri%C2%A0kurulu%C2%A0baskanligi-duzeltme-ilani-",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2293631",
-"t": "Galata Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-17",
-"sb": "2026-12-01",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2293631/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2293626",
-"t": "Galata Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-17",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2293626/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2292490",
 "t": "Dicle Kalkınma Ajansı Personel Alım İlanı",
 "k": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ",
@@ -1714,19 +1675,6 @@
 "sb": "2026-12-04",
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2275940/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0turkiye%C2%A0turizm%C2%A0tanitim%C2%A0ve%C2%A0gelistirme%C2%A0ajansindan-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2274524",
-"t": "Yıldız Teknik Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
-"k": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-02",
-"sb": "2026-12-02",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
 "x": 0
