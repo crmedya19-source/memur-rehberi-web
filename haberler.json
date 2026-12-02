@@ -3,41 +3,30 @@
  "items": [
   {
    "d": "2026-12-02",
+   "t": "☀️ 2 Aralık: Bugün memurları neler bekliyor",
+   "s": "Bugünkü Resmî Gazete'de memurların özlük haklarını değiştiren bir düzenleme görünmüyor; öne çıkanlar AYM'nin kamulaştırma kararları. Ocak zammı için kritik gün yarın: TÜİK kasım enflasyonunu 3 Aralık'ta açıklayacak. Öğretmenler BİLSEM aday gösterimini 4 Aralık'a kadar yapabilir.",
+   "src": "Memur Rehberi",
+   "u": "https://www.milligazete.com.tr/33448-sayili-resmi-gazetede-bugun-2-aralik-2026",
+   "c": "gundem",
+   "p": ""
+  },
+  {
+   "d": "2026-12-02",
    "t": "TİHEK, memur ile kamu işçisi maaş farkı başvurusunu incelemedi",
-   "s": "",
+   "s": "Habere göre TİHEK, memur ile kamu işçisi arasındaki maaş farkına ilişkin bir başvuruyu incelemeye almadı. Bu, ücretlerde herhangi bir değişiklik olduğu anlamına gelmiyor.",
    "src": "Memurlar.Net",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2JHdURRY1hJOG9Bb2R5QWhLOFFMOExibzE4aGRaenMxRDRfWWx1ZlJZd3VpZDlBcDVrWUVfM1IwMmNxdDRMU3hRRW1DLVpuOXZoMUszTEpjbWp1cndsWEtNRWZYQ2Exek9PaXVUQWVOSzZEa1JDd3J3dnZJTnZJQ3NpY25BLXVNV2ZHYUxOTFppVDlQci1SUGdjLWtrdDhKcVZmcEFvY2xGWnhWSllQbtIBsAFBVV95cUxPQ2JHdURRY1hJOG9Bb2R5QWhLOFFMOExibzE4aGRaenMxRDRfWWx1ZlJZd3VpZDlBcDVrWUVfM1IwMmNxdDRMU3hRRW1DLVpuOXZoMUszTEpjbWp1cndsWEtNRWZYQ2Exek9PaXVUQWVOSzZEa1JDd3J3dnZJTnZJQ3NpY25BLXVNV2ZHYUxOTFppVDlQci1SUGdjLWtrdDhKcVZmcEFvY2xGWnhWSllQbg?oc=5",
    "c": "maas",
-   "p": "",
-   "a": 1
+   "p": ""
   },
   {
    "d": "2026-12-01",
    "t": "BİLSEM Öğrenci Aday Gösterme Süreci Başladı! Öğretmenlere 4 Aralık’a Kadar...",
-   "s": "",
+   "s": "MEB'in BİLSEM tanılama süreci başladı; öğretmenler özel yetenekli olabileceğini düşündükleri öğrencileri 4 Aralık'a kadar sisteme aday olarak girebilecek.",
    "src": "Kamudanhaber",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXpnSmNMUjg4clNsS0ZYWWh3cDVRbFpyWGZyZGk3ZmE4Z29uUHJPX3gzMU1OMnIxczBHM1ZXSjNQZlFvVHdSMU9FSEtZV2Y5WnJoLUEyVm9VRXh4WE5tT21zLWg4ZWhuSWtHTXM1MDY4SFlSRkZJNndNaGNLMF9RSFRFYzROVVQ1YzJ5ei1oc05pZ1FjS0k4RGRDczhFUUg2cFpF?oc=5",
    "c": "egitim",
-   "p": "o",
-   "a": 1
-  },
-  {
-   "d": "2026-12-01",
-   "t": "📋 1 Aralık: Günün memur gündemi",
-   "s": "Ocak zammı için gözler Perşembe açıklanacak kasım enflasyonunda; bu veriyle 5 aylık enflasyon farkı kesinleşecek. Emeklilere iyileştirmede seyyanen ya da oransal artış seçenekleri konuşuluyor, karar henüz yok. AYM, POMEM öğrencilerinin disiplin işlerini yönetmeliğe bırakan hükmü iptal etti.",
-   "src": "Memur Rehberi",
-   "u": "https://www.memurlar.net/haber/1185637/gozler-tuik-in-kasim-ayi-enflasyon-verilerinde.html",
-   "c": "gundem",
-   "p": ""
-  },
-  {
-   "d": "2026-12-01",
-   "t": "☀️ 1 Aralık: Bugün memurları neler bekliyor",
-   "s": "Bugünkü Resmî Gazete'de memurların özlük haklarını değiştiren bir düzenleme yok; ilanlar arasında Gelir İdaresi'nin 40 devlet gelir uzman yardımcısı alımı var (ön başvuru 13-20 Ocak). Ocak zammı için kritik gün Perşembe: TÜİK kasım enflasyonunu 3 Aralık'ta açıklayacak.",
-   "src": "Memur Rehberi",
-   "u": "https://www.bursadabugun.com/haber/1-aralik-2026-resmi-gazete-resmi-gazete-atama-kararlari-neler-gelir-idaresi-40-personel-alacak-1967436.html",
-   "c": "gundem",
-   "p": ""
+   "p": "o"
   },
   {
    "d": "2026-11-30",
@@ -173,15 +162,6 @@
    "u": "https://www.kamudanhaber.net/ogretmenlere-uzman-ogretmenlik-tazminati-icin-iki-mahkemeden-emsal-karar",
    "c": "egitim",
    "p": "o"
-  },
-  {
-   "d": "2026-11-14",
-   "t": "4/B sözleşmeli personelde yeni kurallar yürürlüğe girdi",
-   "s": "Bugünkü Resmî Gazete'deki 11982 sayılı kararla hastalık ve refakat izninde memur hükümleri uygulanacak, ücret ay başında peşin ödenecek, ilk 3 yıl dolmadan kurum içi yer değişikliğinin yolu açıldı. Sözleşmesini yenilemeyenler de artık 1 yıl dolmadan yeniden 4/B'ye alınamayacak. Disiplin, göreve başlama süresi ve eğitim kuralları da değişti; ayrıntılar Mevzuat sekmesinde.",
-   "src": "Resmî Gazete / Memurlar.Net",
-   "u": "https://www.memurlar.net/haber/1184071/sozlesmeli-personel-calistirilmasina-iliskin-esaslarda-degisiklik.html",
-   "c": "mevzuat",
-   "p": ""
   }
  ]
 }
