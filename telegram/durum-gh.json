@@ -508,21 +508,27 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnZoYmV2VTU1eUJpVlFHNVBMSGpkZTd4Mlh6Q1VTblRTcjBaM3c0cTlwLWxxNHdUcW5kdjQ4Qmx4R0I3c19pZ3RtVkFuVGNVU1BXc1lWZF9yWTdKX3Z3aFU2cDFsSGpvVUw0X3RZbjREVUZ6Z2lYWXd2VkpNaE9LQTBlc2R3N3A2S09iREhEem5LbllYU1hqMk4xdnhadHUyc09GSTgzVkoxTFdWSDVIMnJn?oc=5",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVNPUVk1dUt6ZjJrQVZLM3pWb0I5c2t3ZHljS2FqcGtFb2VYNlI2THo3TTc2aHBTbDE3enFsSnpzZGZ1TUJKampZaEN6QWFQNkNZdThRNzBNRjhycGlieHl6WXg5WDJpQTFFNGVzNnVPQ3VZRkxEdllZY29FY25kbHk5cDBNOFhFZVZWRWZZQkxWUlp4QXYyTHlkN0ZMS0JYUldrNXBJeUhlQUJfWlE?oc=5",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1A3VXRRQ193LUhjdUJIaVZRTEVZZ1lXU3Y2UVFkV21Zbk5KOWMzSDVDLVZhazd6aEprQ21aOGFEM2xDc2J4YkR6YndNcElDanA4ZXJjY1p2dkh1X0ZJQ25Bc1dDX0VmUFVMdjZwNDJ0YldvZDQ0VGxGcGZFSXlCM0hjWnU?oc=5",
-   "https://www.memurlar.net/haber/1185984/kasim-enflasyon-yuzde-1-11-oldu-memur-zamminda-son-durum.html"
+   "https://www.memurlar.net/haber/1185984/kasim-enflasyon-yuzde-1-11-oldu-memur-zamminda-son-durum.html",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTlZa2F5djI4aU9mVWlLSExJR3hmMW1xVGx0UU1QeU85Skk4NllYYWtyVl9MVldmcUh0T25RZW5rWmJZQzEyWmpTcVg1ZVVIVk1NX2lYQ0llVmt2ako5RlBnV2wtMV9oUGRqaFNLWDh2T0h6c3VQM2xDbUFyMzNCRHBOc09vZEhLVUU1M0l6Y2xxVnFjVWM5N04tblQwaS00dW5HLWVmRUExTGUyZDZVZ0tsVdIBuwFBVV95cUxOcXJDVzg5a1ZXLU1XTHA5ZWJaUURLZGxGTldrdGhrVV9TYWxlNUVLWWJjajZqT1B0a2k4bnVjYjd1TVJkNXZ3YWJVM1BXMzU4Y2d4bWMxbWlvUi1reXNweFV3TGYySFV6WWxHRlVsQl9KbWlFLVVsamFRa3c5RlVtWnRIcGpnQnNfb2VqeU96a0hmRkprUThudXU3Sko3bFMtay1Tb25fWFV2a19TQk1EdVUzOElXN290S3Yw?oc=5"
   ]
  },
- "kuyruk": [],
+ "kuyruk": [
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Doğa Koruma ve Milli Parklar 406 sözleşmeli personel ilanı yayımlandı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTlZa2F5djI4aU9mVWlLSExJR3hmMW1xVGx0UU1QeU85Skk4NllYYWtyVl9MVldmcUh0T25RZW5rWmJZQzEyWmpTcVg1ZVVIVk1NX2lYQ0llVmt2ako5RlBnV2wtMV9oUGRqaFNLWDh2T0h6c3VQM2xDbUFyMzNCRHBOc09vZEhLVUU1M0l6Y2xxVnFjVWM5N04tblQwaS00dW5HLWVmRUExTGUyZDZVZ0tsVdIBuwFBVV95cUxOcXJDVzg5a1ZXLU1XTHA5ZWJaUURLZGxGTldrdGhrVV9TYWxlNUVLWWJjajZqT1B0a2k4bnVjYjd1TVJkNXZ3YWJVM1BXMzU4Y2d4bWMxbWlvUi1reXNweFV3TGYySFV6WWxHRlVsQl9KbWlFLVVsamFRa3c5RlVtWnRIcGpnQnNfb2VqeU96a0hmRkprUThudXU3Sko3bFMtay1Tb25fWFV2a19TQk1EdVUzOElXN290S3Yw?oc=5\">Haberin devamı</a> · Memurlar.Net"
+  }
+ ],
  "offset": 575918231,
  "gun": {
-  "t": "2026-12-03",
-  "gonderilen": 14,
-  "kamu": 4,
-  "akademik": 12,
-  "haber": 9,
-  "ozet": true
+  "t": "2026-12-04",
+  "gonderilen": 0,
+  "kamu": 0,
+  "akademik": 0,
+  "haber": 1,
+  "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-03T22:30+03:00",
+ "son_calisma": "2026-12-04T00:38+03:00",
  "sahip_x": "374577208810919338"
 }
