@@ -481,21 +481,23 @@
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLVMtZ1NDaUU0YXVPMUlBR3UxQ3R1YXdVcVFhc1lERGVnYl9mY3ZPeWhDTVIyV1hzV3FLUEFhVmExUlBSMlRNZmcwcGpsOVpiak0xa041NEhyVUlGVGRURUZ2UGJtczF2VWFQaC1qU3lHUEJYUzE5Q3dwTElrYU1icXNLT0F2WUNWQXAwVTNoX3Fzd0dLN01obFVR?oc=5",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDFrcVdiSUJzVXNGMngwZDVJbHRnZDdfcVI4QnF4YkpiTWJ1VGxtYWlSczNlVlNvQUdWNHFUMS1jcmRGVjBXY1UyQ2RFSVRvWlpUMllHTWwtMjNFV3Rfa2xYQnNSRFZONUNSY3Baem1rTWlwci1HV2hZa2tvcW1va1ZaWFA?oc=5",
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkRNTXhPVjVCRlBBRzRPeHNwemlnOFlxTGRWd2JxTHpqTjZEdlhTZjRRWkZsZXFwQ2xMdUhpdExObGFXWk1NMnE1eFpDNTEzYld1MTh5OHdHR3E1WW1DOHlYdVhId3hiY2ROQnBXQ1NQQUZoRGJTN19UdTM5SklnZkhQSzdDUV9IOThJZGVtZXNIM04zZUJWZ2pPdTZvNnRBbTBwSDJpZl93TzZBQlRUbEJzR1BuTlVLUXRKU3dwNzYzNVNlNFBBbUxqYXRRUQ?oc=5",
-   "https://beyazgazete.com/haber/2026/12/2/cevdet-yilmaz-emekli-duzenlemesi-icin-tarih-verdi-7177449.html"
+   "https://beyazgazete.com/haber/2026/12/2/cevdet-yilmaz-emekli-duzenlemesi-icin-tarih-verdi-7177449.html",
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.htm",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTjdVWFJoNWVtSmVVVEtxN1I0a09fajVmd0R3RUlLc0FNeUl5VzZudVVJR0pNSmRLbXZLNHB6LU4yQ2xEaDNSQmdOOU1pemxLSUxRc01iYjZFdmU2UkpiMVR4LVJxRzh5bUhNWnVUTHBuQ0g3MGZWZWNhbnRFT1Z6REF6NnhGa2ZiVHI1MUtTSWViYkZLTEl1OFhEeGJKSWtnTUZn?oc=5"
   ]
  },
  "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-03",
-  "gonderilen": 0,
+  "gonderilen": 2,
   "kamu": 0,
   "akademik": 0,
-  "haber": 0,
+  "haber": 2,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-03T08:24+03:00",
+ "son_calisma": "2026-12-03T10:47+03:00",
  "sahip_x": "374577208810919338"
 }
