@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1550,19 +1550,6 @@
 "x": 0
 },
 {
-"id": "2296719",
-"t": "Düzeltme İlanı (Bayburt Üniversitesi Rektörlüğü)",
-"k": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BAYBURT",
-"d": "2026-11-19",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2296719/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-bayburt-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2296717",
 "t": "Atlas Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
 "k": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1589,19 +1576,6 @@
 "x": 0
 },
 {
-"id": "2294004",
-"t": "Danışmanlık hizmeti alınacak",
-"k": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ BARAJLAR VE HES DAİRESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-19",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2294004/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danismanlik-hizmeti-alinacak",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
 "id": "2293975",
 "t": "İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
 "k": "İÇİŞLERİ BAKANLIĞI",
@@ -1611,71 +1585,6 @@
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
 "c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2295326",
-"t": "Atatürk Üniversitesi (Düzeltme İlanı)",
-"k": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ERZURUM",
-"d": "2026-11-18",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2295326/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-duzeltme-ilani-",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2295260",
-"t": "Bayburt Üniversitesi Öğretim Elemanı Alım İlanı",
-"k": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BAYBURT",
-"d": "2026-11-18",
-"sb": "2026-12-02",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2295260/kamu-akademik-personel-akademik-personel-alimlari-bayburt-universitesi-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2295253",
-"t": "Bayburt Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BAYBURT",
-"d": "2026-11-18",
-"sb": "2026-12-03",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2295253/kamu-akademik-personel-akademik-personel-alimlari-bayburt-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2295227",
-"t": "Mehmet Akif Ersoy Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "BURDUR M.AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BURDUR",
-"d": "2026-11-18",
-"sb": "2026-12-03",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2295227/kamu-akademik-personel-akademik-personel-alimlari-mehmet-akif-ersoy-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2295214",
-"t": "Bilecik Şeyh Edebali Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BİLECİK",
-"d": "2026-11-18",
-"sb": "2026-12-02",
-"bb": "2026-11-18",
-"u": "https://www.ilan.gov.tr/ilan/2295214/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
 "p": "",
 "x": 0
 },
