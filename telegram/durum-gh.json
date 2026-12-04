@@ -525,21 +525,23 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXFIVXUtTUNFQnJtbmExcXRkbzRZVmhnMlo1RTJsRm95bUc4RFYzRGRTdi1aUVVzeVlJUXpvY3NzLVJVeWhNTTNldWhCYUlUWWxSSFFYbV9kTk13ZTVHOU9ROVNmNHRqYkV6VmdoZWJpRGxKWU9BdGJXbV9DUlFkdktqNkdOMXdCd1I3RjVYazZhSWVxMFJ1alJhOGJKN2NSelJvVjhvb2VsMXFXOV81TW9B0gG6AUFVX3lxTE14bVpQZ3V1cERPTWRUS0YydDJHMUppQ3VEYUZSbWN1VWcyZGw3V1JDVDdOOUs2S0RiOU5UZGtzcVFmUk44TGxsTzltMDR0VVc5WEtJZ2hidlg1MTc3dG0waVFFeGFGQ3B1cGJIaWNBVUU0WVM3QVJvcjlsZEZ0VjU0bmNfRDdQMTlFRzRlY2kxSm8zVFBmMTkzbE9ZZTd0Mmg4UFVEUm9aLXFJUFBKNTFXU3JYOVVwZ3BQdw?oc=5",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOGsyNW9hQ0d4OHQyZ2d1dDJvbUhkMEVyREVBWmhBSHBGVzlDazZ1VXNFeG1mX1hwN2U3TXdVcWFlcDhaX2RDLWpveEhndDR3eDRHSDg5Ym1FZGllbnFpbXdxSlFrakcyTGVIT2pkSmZ0V2ZIeFdkamV5MUVVNkp4WnBZUDFLclF4VmpSTGNzbnp5MDV2VnFZMdIBmwFBVV95cUxQRXFvS1N1MHhsMEltSDZRUFR6UUl6QmV5bEMtNG9nVzRldlJiaG9jUERaTGNVVGtXWVZneHo3bnduSFRwUEsySDNpOUlFajhpeEI4TTdEQW5USlExck05U0x0STRTdWNVUEpLLUJaRVU2ck9aLUlaNzROb3dPczd1c2o0T2R1ZVl6SDBXSkNmb0hTVDdfTUhJaE1vWQ?oc=5",
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2x4azdITG5OS2ROclI4SEJtNHNJMU5kb05oQVNjdy0yT0NyazA3a0hUYnJBM2k3OVBzNHp3V1h4TUR0OEY0R3FkVG0yb25OUThuZXFBOW5VdXV4azBVQ1k5aVNyUEl4ZzNmQS12QlIxMm1FZ2U5cEwzWkR5eHd3YURaZ19CZUxDeWViRHgwWmNzWU15SVZJT0xQWmtaTVRSUXBtYWFObVZWY2UzdFVxNnZYWkIxUDlsZUpVRkhzMF8wNi15ellpRFBWVXBzVE9YU2pkZVJ4bUgza3pGNVVyR2RWZFfSAecBQVVfeXFMTzhuaktqM2UyS1ZHRUFQbG96OUNFWTAyVFJkWFVKTkxjcEg2dFR5cUJSZXdSYU40aTFfSmJVdU9oZWJ0YXFwQUxQenFyNl9rcTl2bnRjWlh3djh3MXlrcEl1amdTMkQ5cVJud2cwSHRhcUt3SzJOSkNudk9leHd3bUFrYlJPMnRjenVRNkRaOVRYN2FxWE5NSWFsanRfWDFuWnV2emYxUWN1bmI0LUQyQWZSVFVScDh3bHlnMFdTZXRBU0tqU1dwTUhjcjJuU2w1U3VaZkk3bnAzLXk2M1UyRmY0cGdaYUlj?oc=5",
-   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.htm"
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.htm",
+   "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html",
+   "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html"
   ]
  },
  "kuyruk": [],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-04",
-  "gonderilen": 8,
+  "gonderilen": 11,
   "kamu": 3,
   "akademik": 9,
-  "haber": 5,
-  "ozet": false
+  "haber": 7,
+  "ozet": true
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-04T19:54+03:00",
+ "son_calisma": "2026-12-04T20:55+03:00",
  "sahip_x": "374577208810919338"
 }
