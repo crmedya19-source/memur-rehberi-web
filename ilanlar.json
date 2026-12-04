@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1056,19 +1056,6 @@
 "x": 0
 },
 {
-"id": "2304230",
-"t": "İptal İlanı (Sakarya Üniversitesi Rektörlüğü)",
-"k": "SAKARYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "SAKARYA",
-"d": "2026-11-26",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2304230/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-sakarya-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1
-},
-{
 "id": "2304217",
 "t": "Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
 "k": "ÖZBURUN BELEDİYE BAŞKANLIĞI",
@@ -1145,19 +1132,6 @@
 "c": "akademik",
 "p": "",
 "x": 0
-},
-{
-"id": "2304206",
-"t": "İptal İlanı (Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü)",
-"k": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KARAMAN",
-"d": "2026-11-26",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2304206/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-karamanoglu-mehmetbey-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1
 },
 {
 "id": "2304205",
@@ -1732,58 +1706,6 @@
 "x": 0
 },
 {
-"id": "2296809",
-"t": "Sosyal Güvenlik Kurumu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı İlanı",
-"k": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-19",
-"sb": "2026-12-18",
-"bb": "2026-12-07",
-"u": "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2296783",
-"t": "İstanbul Medipol Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-19",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2296783/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2296742",
-"t": "Bolu İli Mudurnu Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
-"k": "MUDURNU BELEDİYE BAŞKANLIĞI",
-"il": "BOLU",
-"d": "2026-11-19",
-"sb": "2026-12-25",
-"bb": "2026-12-14",
-"u": "https://www.ilan.gov.tr/ilan/2296742/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bolu-ili-mudurnu-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0
-},
-{
-"id": "2296737",
-"t": "Bilecik Şeyh Edebali Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BİLECİK",
-"d": "2026-11-19",
-"sb": "2026-12-03",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2296737/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2296717",
 "t": "Atlas Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
 "k": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -2054,19 +1976,6 @@
 "u": "https://www.ilan.gov.tr/ilan/2263556/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doganyol-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
-},
-{
-"id": "2261343",
-"t": "Orta Anadolu Kalkınma Ajansından Personel Alım İlanı",
-"k": "ORTA ANADOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ",
-"il": "KAYSERİ",
-"d": "2026-10-19",
-"sb": "2026-12-03",
-"bb": "2026-11-09",
-"u": "https://www.ilan.gov.tr/ilan/2261343/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-orta-anadolu-kalkinma-ajansindan-personel-alim-ilani",
-"c": "kamu",
-"p": "",
 "x": 0
 },
 {
