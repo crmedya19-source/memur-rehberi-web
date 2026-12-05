@@ -85,7 +85,9 @@ def son_basvuru(content, yayin):
     pats = [
         r"[Ss]on [Bb]aşvuru [Tt]arihi\s*[:：(]?\s*" + DT,
         "AYARALIK",
-        r"[Bb]aşvuru [Tt]arihleri?\s*[:：]?\s*" + DT + r"\s*[-–]\s*" + DT,
+        r"(?:[Bb]aşvuru|BAŞVURU) (?:[Bb]itiş|BİTİŞ|[Ss]on|SON) (?:[Tt]arihi|TARİHİ)\s*[:：(]?\s*" + DT,
+        r"(?:[Bb]aşvuru|BAŞVURU) (?:[Tt]arih(?:i|leri?)|TARİH(?:İ|LERİ?))\s*[:：]?\s*" + DT + r"\s*[-–]\s*" + DT,
+        DT + r"\s*[-–]\s*" + DT + r"\s+tarihleri arasında.{0,200}?başvur",
         "PENCERE",
         r"[Bb]aşvuru.{0,100}?" + DT + r"\s*[-–]\s*" + DT + r".{0,40}?tarihleri arasında",
         r"[Bb]aşvuru.{0,60}?(?:bitiş|son gün)\D{0,20}?" + DT,
@@ -107,7 +109,7 @@ def son_basvuru(content, yayin):
             continue
         if rx == "PENCERE":
             for w in re.finditer(r"[Bb]aşvurular", txt):
-                win = txt[w.start():w.start() + 220]
+                win = txt[w.start():w.start() + 400]
                 for m in re.finditer(DT + r"(?=.{0,50}?(?:sona er|bitecek|kadar))", win):
                     d = parse_date(m.group(1))
                     if d and lo <= d <= hi:
