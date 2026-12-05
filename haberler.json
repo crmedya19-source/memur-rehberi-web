@@ -3,32 +3,21 @@
  "items": [
   {
    "d": "2026-12-05",
-   "t": "Polis memurlarının kolundaki kıdem işareti kaldırıldı",
-   "s": "",
-   "src": "Memurlar.Net",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlJ1S3hrbDQ3NENTZ3dZN25EZ0JCT3d1N2VWQ1o0X2hIeU55Nzlmd2psaFVtTUhVZl9FMVRRZTBIUlBZVFZRU0t1WmRwZnhXYV8tbnZGWFVvT29HN3d0RXZNNGNzelVXN3VyUUtSZG45bHFOQ3ZHdV8zWU5FX09ua3RUZkNCN28tLW9lemUzWEQ4SkZ4Qjk0S1BZUXlLZ9IBpgFBVV95cUxNajBnX0ZtdEppdXJ5QWhlUVRaTnB1VVJtdGl2NUI1azJTLUpnTWxpMTNkMS1nSFZmdk45T3l5ajZVekVrQ0tXQWZPaWxRMWNKSDdjOEdnVjhMc1RNYUFDTmlTb3RHVzVsQ001MmlaR29QVG4wdVRzWEt4UTFLYmpNdFNNNHRRVzVOT0pNWGxEU1lyb0pqTk5BalNtaWY5RjFsNUNZdWVR?oc=5",
-   "c": "gundem",
-   "p": "",
-   "a": 1
-  },
-  {
-   "d": "2026-12-04",
-   "t": "Öğretmenlerin Banka Promosyonları İçin MEB’e Merkezi Anlaşma Çağrısı",
-   "s": "",
-   "src": "Kamudanhaber",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFEyNy1sY3FiMWgxLVRGSDh0SUNxekx5NzlOamkyM2xuRVA0cS1VWmFMU3dDWDBGenZBRlFoX0gyWGVjVVZQOWlCRTk1S29qNWxLc2hrWmpueXpqZWNoeUFRM0Utdlpna3NpUlNqM01EeV92UnhZRGtybGNIVklsTU81SklsSHptbTFQd1NUNEM3eTk1WkVYUnQyZ2w?oc=5",
-   "c": "egitim",
-   "p": "o",
-   "a": 1
-  },
-  {
-   "d": "2026-12-04",
-   "t": "📋 4 Aralık: Günün memur gündemi",
-   "s": "Doğa Koruma ve Milli Parklar'ın 406 kişilik sözleşmeli personel alımına başvurular başladı, sınav yok ve KPSS puanı esas. Yozgat merkezde buzlanma nedeniyle okullar tatil, engelli ve hamile kamu personeline idari izin verildi. Ocak zammı şimdilik %7,44.",
+   "t": "☀️ 5 Aralık: Bugün memurları neler bekliyor",
+   "s": "Bugünkü Resmî Gazete'de Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliği değişti; polis ve bekçilerin kıyafet, rütbe ve branş işareti kuralları güncellendi. Diğer kararlar memur özlük haklarına dokunmuyor. DKMP'nin 406 sözleşmeli personel alımına başvuru 13 Aralık'ta bitiyor.",
    "src": "Memur Rehberi",
-   "u": "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.htm",
    "c": "gundem",
    "p": ""
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Polis kıyafet yönetmeliği değişti: rütbe ve branş işaretleri yeniden düzenlendi",
+   "s": "Yazlık-kışlık kıyafet, mont-parka ve rütbe, branş, arma kullanımı yeniden düzenlendi; mevsime göre kıyafet kararında birim amirlerine yetki verildi. Memurlar.net'e göre koldaki kıdem işareti kaldırıldı; sakal-bıyık yasağı sürüyor, görev gereği amir izniyle istisna mümkün.",
+   "src": "Resmî Gazete / Memurlar.net",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.htm",
+   "c": "mevzuat",
+   "p": "p"
   },
   {
    "d": "2026-12-04",
@@ -36,15 +25,6 @@
    "s": "Doğa Koruma ve Milli Parklar, 4/B statüsünde orman muhafaza memuru, mühendis, veteriner hekim ve destek personeli dahil 406 kişi alacak. Başvurular 13 Aralık 23.59'a kadar e-Devlet ya da Kariyer Kapısı'ndan yapılıyor; sözlü sınav yok, sıralama 2026 KPSS puanına göre.",
    "src": "Memurlar.net",
    "u": "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html",
-   "c": "gundem",
-   "p": ""
-  },
-  {
-   "d": "2026-12-04",
-   "t": "☀️ 4 Aralık: Bugün memurları neler bekliyor",
-   "s": "Bugünkü Resmî Gazete'de memurların özlük haklarını değiştiren bir düzenleme yok; yalnızca hâkim ve savcı atamaları yayımlandı. Ocak zammı şimdilik %7,44 seviyesinde, kesin oran aralık enflasyonuyla belli olacak. BİLSEM öğrenci aday gösterme süresi bugün doluyor.",
-   "src": "Memur Rehberi",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.htm",
    "c": "gundem",
    "p": ""
   },
