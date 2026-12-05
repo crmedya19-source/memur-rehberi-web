@@ -528,21 +528,27 @@
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.htm",
    "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html",
    "https://www.memurlar.net/haber/1186073/doga-koruma-ve-milli-parklar-406-sozlesmeli-personel-ilani-yayimlandi.html",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFEyNy1sY3FiMWgxLVRGSDh0SUNxekx5NzlOamkyM2xuRVA0cS1VWmFMU3dDWDBGenZBRlFoX0gyWGVjVVZQOWlCRTk1S29qNWxLc2hrWmpueXpqZWNoeUFRM0Utdlpna3NpUlNqM01EeV92UnhZRGtybGNIVklsTU81SklsSHptbTFQd1NUNEM3eTk1WkVYUnQyZ2w?oc=5"
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFEyNy1sY3FiMWgxLVRGSDh0SUNxekx5NzlOamkyM2xuRVA0cS1VWmFMU3dDWDBGenZBRlFoX0gyWGVjVVZQOWlCRTk1S29qNWxLc2hrWmpueXpqZWNoeUFRM0Utdlpna3NpUlNqM01EeV92UnhZRGtybGNIVklsTU81SklsSHptbTFQd1NUNEM3eTk1WkVYUnQyZ2w?oc=5",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlJ1S3hrbDQ3NENTZ3dZN25EZ0JCT3d1N2VWQ1o0X2hIeU55Nzlmd2psaFVtTUhVZl9FMVRRZTBIUlBZVFZRU0t1WmRwZnhXYV8tbnZGWFVvT29HN3d0RXZNNGNzelVXN3VyUUtSZG45bHFOQ3ZHdV8zWU5FX09ua3RUZkNCN28tLW9lemUzWEQ4SkZ4Qjk0S1BZUXlLZ9IBpgFBVV95cUxNajBnX0ZtdEppdXJ5QWhlUVRaTnB1VVJtdGl2NUI1azJTLUpnTWxpMTNkMS1nSFZmdk45T3l5ajZVekVrQ0tXQWZPaWxRMWNKSDdjOEdnVjhMc1RNYUFDTmlTb3RHVzVsQ001MmlaR29QVG4wdVRzWEt4UTFLYmpNdFNNNHRRVzVOT0pNWGxEU1lyb0pqTk5BalNtaWY5RjFsNUNZdWVR?oc=5"
   ]
  },
- "kuyruk": [],
+ "kuyruk": [
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Polis memurlarının kolundaki kıdem işareti kaldırıldı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPVlJ1S3hrbDQ3NENTZ3dZN25EZ0JCT3d1N2VWQ1o0X2hIeU55Nzlmd2psaFVtTUhVZl9FMVRRZTBIUlBZVFZRU0t1WmRwZnhXYV8tbnZGWFVvT29HN3d0RXZNNGNzelVXN3VyUUtSZG45bHFOQ3ZHdV8zWU5FX09ua3RUZkNCN28tLW9lemUzWEQ4SkZ4Qjk0S1BZUXlLZ9IBpgFBVV95cUxNajBnX0ZtdEppdXJ5QWhlUVRaTnB1VVJtdGl2NUI1azJTLUpnTWxpMTNkMS1nSFZmdk45T3l5ajZVekVrQ0tXQWZPaWxRMWNKSDdjOEdnVjhMc1RNYUFDTmlTb3RHVzVsQ001MmlaR29QVG4wdVRzWEt4UTFLYmpNdFNNNHRRVzVOT0pNWGxEU1lyb0pqTk5BalNtaWY5RjFsNUNZdWVR?oc=5\">Haberin devamı</a> · Memurlar.Net"
+  }
+ ],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-05",
   "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 0,
+  "haber": 1,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-05T06:54+03:00",
+ "son_calisma": "2026-12-05T07:55+03:00",
  "sahip_x": "374577208810919338"
 }
