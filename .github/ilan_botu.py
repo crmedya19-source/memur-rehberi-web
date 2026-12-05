@@ -75,13 +75,16 @@ def parse_date(s):
 DT = r"(?<!\d)(\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}\s+(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)\s+\d{4})"
 
 BAS = [None]
+TEKRAR = [0]
+BULUNAN = [0]
 
 def son_basvuru(content, yayin):
     BAS[0] = None
     txt = html.unescape(re.sub(r"<[^>]+>", " ", content or ""))
     txt = re.sub(r"\s+", " ", txt)
     pats = [
-        r"[Ss]on [Bb]aşvuru [Tt]arihi\s*[:：]?\s*" + DT,
+        r"[Ss]on [Bb]aşvuru [Tt]arihi\s*[:：(]?\s*" + DT,
+        "AYARALIK",
         r"[Bb]aşvuru [Tt]arihleri?\s*[:：]?\s*" + DT + r"\s*[-–]\s*" + DT,
         "PENCERE",
         r"[Bb]aşvuru.{0,100}?" + DT + r"\s*[-–]\s*" + DT + r".{0,40}?tarihleri arasında",
@@ -90,10 +93,22 @@ def son_basvuru(content, yayin):
     lo, hi = yayin - datetime.timedelta(days=3), yayin + datetime.timedelta(days=60)
     for rx in pats:
         bul = []
+        if rx == "AYARALIK":
+            # "Başvurular 07-11 Aralık 2026 tarihleri arasında" (ay ve yıl bir kez yazılmış)
+            for m in re.finditer(r"[Bb]aşvuru.{0,60}?(?<!\d)(\d{1,2})\s*[-–]\s*(\d{1,2})\s+(Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)\s+(\d{4})", txt):
+                d = parse_date(m.group(2) + " " + m.group(3) + " " + m.group(4))
+                b0 = parse_date(m.group(1) + " " + m.group(3) + " " + m.group(4))
+                if d and lo <= d <= hi:
+                    bul.append(d)
+                    if b0 and b0 <= d:
+                        BAS[0] = b0
+            if bul:
+                return max(bul)
+            continue
         if rx == "PENCERE":
             for w in re.finditer(r"[Bb]aşvurular", txt):
                 win = txt[w.start():w.start() + 220]
-                for m in re.finditer(DT + r"(?=.{0,50}?(?:sona erecek|bitecek|kadar))", win):
+                for m in re.finditer(DT + r"(?=.{0,50}?(?:sona er|bitecek|kadar))", win):
                     d = parse_date(m.group(1))
                     if d and lo <= d <= hi:
                         bul.append(d)
@@ -160,10 +175,15 @@ def main():
         url = "https://www.ilan.gov.tr" + urllib.parse.quote(str(a.get("urlStr", "")), safe="/-_.~%")
         no = str(a.get("adNo", ""))
         tur = "akademik" if no.startswith("YOK") or "akademik-personel-alimlari" in url else "kamu"
-        if aid in old:
-            it = old[aid]
+        eski = old.get(aid)
+        # Son başvurusu bulunamamış ilanları (yayından 45 gün içinde, her çalışmada en fazla 40 tane) yeniden dene
+        tekrar = eski is not None and not eski.get("sb") and eski.get("d", "") >= (TODAY - datetime.timedelta(days=45)).isoformat() and TEKRAR[0] < 40
+        if eski is not None and not tekrar:
+            it = eski
             it["u"] = url
         else:
+            if tekrar:
+                TEKRAR[0] += 1
             sb = bb = None
             try:
                 d = requests.get(API + "AdDetail/GetAdDetail", params={"id": aid}, headers=H, timeout=45, verify=ca)
@@ -175,7 +195,12 @@ def main():
                 print("detay alınamadı", aid, e)
             it = {"id": aid, "t": t[:160], "k": k[:120], "il": str(a.get("addressCityName") or "")[:30], "d": yayin.isoformat(),
                   "sb": sb.isoformat() if sb else "", "bb": bb.isoformat() if (sb and bb) else "", "u": url, "c": tur, "p": meslek(t, k), "x": 1 if "iptal" in tr_lower(t) else 0}
-            yeni += 1
+            if tekrar:
+                if it["sb"]:
+                    print("son başvuru bulundu:", aid, it["sb"], t[:60])
+                    BULUNAN[0] += 1
+            else:
+                yeni += 1
         items.append(it)
     # Süresi geçenleri at; son başvurusu bilinmeyenleri yayından 30 gün sonra at
     def aktif(x):
@@ -185,6 +210,7 @@ def main():
     items = [x for x in items if aktif(x)]
     items.sort(key=lambda x: (x["d"], x["id"]), reverse=True)
     items = items[:300]
+    print("Yeniden denenen:", TEKRAR[0], "son başvurusu yeni bulunan:", BULUNAN[0])
     print("Aktif:", len(items), "yeni:", yeni, "son başvurusu bulunan:", sum(1 for x in items if x["sb"]))
     for x in items[:12]:
         print(" ", x["d"], "| sb", x["sb"] or "-", "|", x["c"], x["p"] or "-", "|", x["t"][:80])
