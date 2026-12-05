@@ -176,8 +176,8 @@ def main():
         no = str(a.get("adNo", ""))
         tur = "akademik" if no.startswith("YOK") or "akademik-personel-alimlari" in url else "kamu"
         eski = old.get(aid)
-        # Son başvurusu bulunamamış ilanları (yayından 45 gün içinde, her çalışmada en fazla 40 tane) yeniden dene
-        tekrar = eski is not None and not eski.get("sb") and eski.get("d", "") >= (TODAY - datetime.timedelta(days=45)).isoformat() and TEKRAR[0] < 40
+        # Son başvurusu bulunamamış kamu ilanlarını (yayından 45 gün içinde, her çalışmada en fazla 60 tane) yeniden dene
+        tekrar = eski is not None and not eski.get("sb") and eski.get("c") == "kamu" and eski.get("d", "") >= (TODAY - datetime.timedelta(days=45)).isoformat() and TEKRAR[0] < 60
         if eski is not None and not tekrar:
             it = eski
             it["u"] = url
