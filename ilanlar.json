@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -302,19 +302,6 @@
 "x": 0
 },
 {
-"id": "2312480",
-"t": "İptal İlanı (Bartın Üniversitesi Rektörlüğü)",
-"k": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BARTIN",
-"d": "2026-12-03",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2312480/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bartin-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1
-},
-{
 "id": "2312479",
 "t": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
 "k": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -601,19 +588,6 @@
 "x": 0
 },
 {
-"id": "2309334",
-"t": "Milli Eğitim Bakanlığı Sözleşmeli Eğitim Personeli Alım İlanı",
-"k": "MİLLİ EĞİTİM BAKANLIĞI",
-"il": "ANKARA",
-"d": "2026-12-01",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
-"c": "akademik",
-"p": "o",
-"x": 0
-},
-{
 "id": "2309323",
 "t": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
 "k": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ",
@@ -635,19 +609,6 @@
 "sb": "",
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2308507",
-"t": "TÜRASAŞ Genel Müdürlüğünden Daimi İşçi Alım İlanı",
-"k": "TÜRASAŞ GENEL MÜDÜRLÜĞÜ",
-"il": "ANKARA",
-"d": "2026-11-30",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2308507/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turasas-genel-mudurlugunden-daimi-isci-alim-ilani",
 "c": "kamu",
 "p": "",
 "x": 0
@@ -1212,19 +1173,6 @@
 "x": 0
 },
 {
-"id": "2304217",
-"t": "Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
-"k": "ÖZBURUN BELEDİYE BAŞKANLIĞI",
-"il": "AFYONKARAHİSAR",
-"d": "2026-11-26",
-"sb": "2026-12-04",
-"bb": "2026-12-03",
-"u": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0
-},
-{
 "id": "2304216",
 "t": "Mersin Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
 "k": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1654,32 +1602,6 @@
 "x": 0
 },
 {
-"id": "2298532",
-"t": "Mardin Artuklu Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MARDİN",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298532/kamu-akademik-personel-akademik-personel-alimlari-mardin-artuklu-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298364",
-"t": "Mardin Artuklu Üniversitesi Öğretim Görevlisi Alım İlanı",
-"k": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MARDİN",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298364/kamu-akademik-personel-akademik-personel-alimlari-mardin-artuklu-universitesi-ogretim-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2298310",
 "t": "Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alım İlanı",
 "k": "ADALET BAKANLIĞI ADLİ TIP KURUMU",
@@ -1693,123 +1615,6 @@
 "x": 0
 },
 {
-"id": "2298278",
-"t": "İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL ÜNİVERSİTESİ - CERRAHPAŞA",
-"il": "İSTANBUL",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298278/kamu-akademik-personel-akademik-personel-alimlari-istanbul-universitesi-cerrahpasa-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298217",
-"t": "Necmettin Erbakan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KONYA",
-"d": "2026-11-20",
-"sb": "2026-12-05",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298217/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298201",
-"t": "İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298201/kamu-akademik-personel-akademik-personel-alimlari-istanbul-universitesi-cerrahpasa-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298200",
-"t": "Beykoz Üniversitesi Rektörlüğü Öğretim Üyesi/ Öğretim Görevlisi/ Araştırma Görevlisi Alım İlanı",
-"k": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-20",
-"sb": "2026-12-04",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298200/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-ogretim-uyesi-ogretim-gorevlisi-arastirma-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298169",
-"t": "Hasan Kalyoncu Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "HASAN KALYONCU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "GAZİANTEP",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298169/kamu-akademik-personel-akademik-personel-alimlari-hasan-kalyoncu-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298163",
-"t": "Bartın Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BARTIN",
-"d": "2026-11-20",
-"sb": "2026-12-04",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298163/kamu-akademik-personel-akademik-personel-alimlari-bartin-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298161",
-"t": "Bartın Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BARTIN",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298161/kamu-akademik-personel-akademik-personel-alimlari-bartin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298155",
-"t": "Balıkesir Üniversitesi Öğretim Elemanı Alım İlanı",
-"k": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BALIKESİR",
-"d": "2026-11-20",
-"sb": "2026-12-04",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298155/kamu-akademik-personel-akademik-personel-alimlari-balikesir-universitesi-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298129",
-"t": "Balıkesir Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BALIKESİR",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298129/kamu-akademik-personel-akademik-personel-alimlari-balikesir-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2298125",
 "t": "Bartın Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
 "k": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1819,71 +1624,6 @@
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2298125/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bartin-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2298117",
-"t": "Atatürk Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ERZURUM",
-"d": "2026-11-20",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298117/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298116",
-"t": "Abdullah Gül Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "ABDULLAH GÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KAYSERİ",
-"d": "2026-11-20",
-"sb": "2026-12-04",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298116/kamu-akademik-personel-akademik-personel-alimlari-abdullah-gul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2298111",
-"t": "Abdullah Gül Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "ABDULLAH GÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KAYSERİ",
-"d": "2026-11-20",
-"sb": "2026-12-05",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298111/kamu-akademik-personel-akademik-personel-alimlari-abdullah-gul-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2296717",
-"t": "Atlas Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-19",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2296717/kamu-akademik-personel-akademik-personel-alimlari-atlas-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2296715",
-"t": "Atlas Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-19",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2296715/kamu-akademik-personel-akademik-personel-alimlari-atlas-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
 "p": "",
 "x": 0
 },
@@ -1922,19 +1662,6 @@
 "sb": "2026-12-14",
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2290015/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kalite-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2289997",
-"t": "Stajyer Hazine Kontrolörlüğü Giriş Sınavı İlanı",
-"k": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-13",
-"sb": "2026-12-04",
-"bb": "2026-11-23",
-"u": "https://www.ilan.gov.tr/ilan/2289997/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-stajyer-hazine-kontrolorlugu-giris-sinavi-ilani",
 "c": "kamu",
 "p": "",
 "x": 0
@@ -2044,19 +1771,6 @@
 "x": 0
 },
 {
-"id": "2275940",
-"t": "Kültür ve Turizm Bakanlığı Türkiye Turizm Tanıtım ve Geliştirme Ajansından Personel Alım İlanı",
-"k": "KÜLTÜR VE TURİZM BAKANLIĞI TÜRKİYE TURİZM TANITIM VE GELİŞTİRME AJANSI",
-"il": "ANKARA",
-"d": "2026-11-03",
-"sb": "2026-12-04",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2275940/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0turkiye%C2%A0turizm%C2%A0tanitim%C2%A0ve%C2%A0gelistirme%C2%A0ajansindan-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
 "id": "2274511",
 "t": "Doğu Karadeniz Kalkınma Ajansından (DOKA) Personel Alım İlanı",
 "k": "DOĞU KARADENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ (DOKA)",
@@ -2117,32 +1831,6 @@
 "sb": "2026-12-11",
 "bb": "2026-11-30",
 "u": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0
-},
-{
-"id": "2263556",
-"t": "Doğanyol Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
-"k": "DOĞANYOL BELEDİYE BAŞKANLIĞI",
-"il": "MALATYA",
-"d": "2026-10-21",
-"sb": "2026-12-04",
-"bb": "2026-12-02",
-"u": "https://www.ilan.gov.tr/ilan/2263556/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doganyol-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0
-},
-{
-"id": "2257554",
-"t": "Ankara Büyükşehir Belediye Başkanlığı Müfettiş Yardımcısı Alım İlanı",
-"k": "ANKARA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-10-15",
-"sb": "2026-12-04",
-"bb": "2026-11-23",
-"u": "https://www.ilan.gov.tr/ilan/2257554/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-buyuksehir-belediye-baskanligi-mufettis-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "g",
 "x": 0
