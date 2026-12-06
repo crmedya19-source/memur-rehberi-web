@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1017,19 +1017,6 @@
 "x": 0
 },
 {
-"id": "2307832",
-"t": "İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
-"k": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "NİĞDE",
-"d": "2026-11-28",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307832/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1
-},
-{
 "id": "2307824",
 "t": "Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
 "k": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1615,19 +1602,6 @@
 "x": 0
 },
 {
-"id": "2298125",
-"t": "Bartın Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-"k": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "BARTIN",
-"d": "2026-11-20",
-"sb": "2026-12-05",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2298125/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bartin-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0
-},
-{
 "id": "2293975",
 "t": "İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
 "k": "İÇİŞLERİ BAKANLIĞI",
@@ -1742,19 +1716,6 @@
 "u": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
-},
-{
-"id": "2279181",
-"t": "Eleşkirt Belediye Başkanlığı İtfaiye Eri Alım İlanı",
-"k": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
-"il": "AĞRI",
-"d": "2026-11-05",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
-"c": "kamu",
-"p": "fg",
 "x": 0
 },
 {
