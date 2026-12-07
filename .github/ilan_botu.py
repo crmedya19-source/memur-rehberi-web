@@ -87,9 +87,9 @@ def son_basvuru(content, yayin):
         "AYARALIK",
         r"(?:[Bb]aşvuru|BAŞVURU) (?:[Bb]itiş|BİTİŞ|[Ss]on|SON) (?:[Tt]arihi|TARİHİ)\s*[:：(]?\s*" + DT,
         r"(?:[Bb]aşvuru|BAŞVURU) (?:[Tt]arih(?:i|leri?)|TARİH(?:İ|LERİ?))\s*[:：]?\s*" + DT + r"\s*[-–]\s*" + DT,
-        DT + r"\s*[-–]\s*" + DT + r"\s+tarihleri arasında.{0,200}?başvur",
+        DT + r"\s*[-–]\s*" + DT + r"\s+tarihleri arasında.{0,300}?(?:başvur|müracaat)",
         "PENCERE",
-        r"[Bb]aşvuru.{0,100}?" + DT + r"\s*[-–]\s*" + DT + r".{0,40}?tarihleri arasında",
+        r"(?:[Bb]aşvuru|BAŞVURU).{0,150}?" + DT + r"\s*[-–]\s*" + DT + r".{0,40}?tarihleri arasında",
         r"[Bb]aşvuru.{0,60}?(?:bitiş|son gün)\D{0,20}?" + DT,
     ]
     lo, hi = yayin - datetime.timedelta(days=3), yayin + datetime.timedelta(days=60)
@@ -170,6 +170,8 @@ def main():
         aid = str(a.get("id", ""))
         t = " ".join(str(a.get("title", "")).split())
         if not aid or not t or a.get("isArchived"):
+            continue
+        if re.search(r"danışmanlık hizmeti|serbest meslek mensupluğu", tr_lower(t)):
             continue
         k = " ".join(str(a.get("advertiserName", "")).split())
         f = {x.get("key"): x.get("value") for x in a.get("adTypeFilters") or []}
