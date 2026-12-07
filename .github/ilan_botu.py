@@ -218,7 +218,7 @@ def main():
         print(" ", x["d"], "| sb", x["sb"] or "-", "|", x["c"], x["p"] or "-", "|", x["t"][:80])
     if dene:
         return
-    j = {"updated": TODAY.isoformat(), "kaynak": "ilan.gov.tr (Basın İlan Kurumu)", "items": items}
+    j = {"updated": TODAY.isoformat(), "kontrol": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).strftime("%Y-%m-%d %H:%M"), "kaynak": "ilan.gov.tr (Basın İlan Kurumu)", "items": items}
     prev = None
     try:
         prev = json.load(open(OUT, encoding="utf-8"))

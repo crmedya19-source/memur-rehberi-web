@@ -3,6 +3,11 @@ name: İlan botu
 on:
   schedule:
     - cron: "41 3,6,9,12,15,18 * * *"
+    - cron: "13 5,8,11,14,17,20 * * *"
+  # GitHub zamanlanmış çalışmaları sık sık atlıyor; diğer botlar bitince de kontrol et
+  workflow_run:
+    workflows: ["Haber botu", "Telegram botu", "Hedef Net duyuru bildirimi"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       dene:
@@ -21,7 +26,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gerek:
+    runs-on: ubuntu-latest
+    outputs:
+      calis: ${{ steps.g.outputs.calis }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EV: ${{ github.event_name }}
+        run: |
+          if [ "$EV" != "workflow_run" ]; then echo "calis=1" >> $GITHUB_OUTPUT; exit 0; fi
+          SON=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=ilanlar.json&per_page=1" -q '.[0].commit.committer.date')
+          FARK=$(( ( $(date -u +%s) - $(date -u -d "$SON" +%s) ) / 60 ))
+          echo "son kayıt: $SON ($FARK dk önce)"
+          if [ $FARK -ge 150 ]; then echo "calis=1" >> $GITHUB_OUTPUT; else echo "calis=0" >> $GITHUB_OUTPUT; fi
+
   bot:
+    needs: gerek
+    if: needs.gerek.outputs.calis == '1'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
