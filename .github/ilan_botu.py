@@ -139,11 +139,14 @@ def main():
     ca = ca_bundle()
     inc = os.environ.get("INCELE", "").split()
     if inc:
+        desen = r"[Bb]aşvuru|BAŞVURU"
+        if inc[0] == "egitim":
+            desen, inc = r"[Oo]rtaöğretim|ORTAÖĞRETİM|[Ll]ise|LİSE|[Öö]n ?[Ll]isans|ÖN ?LİSANS|[Ii]lköğretim", inc[1:]
         for aid in inc:
             d = requests.get(API + "AdDetail/GetAdDetail", params={"id": aid}, headers=H, timeout=45, verify=ca).json().get("result", {})
             txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", d.get("content") or "")))
             print("====", aid, d.get("title"))
-            for m in re.finditer(r"[Bb]aşvuru|BAŞVURU", txt):
+            for m in list(re.finditer(desen, txt))[:8]:
                 print("  ..", txt[max(0, m.start() - 60):m.start() + 220])
         return
     ads, skip = [], 0
