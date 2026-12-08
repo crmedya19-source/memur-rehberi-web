@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-08",
-"kontrol": "2026-12-08 15:27",
+"updated": "2026-12-09",
+"kontrol": "2026-12-09 02:42",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -901,19 +901,6 @@
 "x": 0
 },
 {
-"id": "2309335",
-"t": "Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
-"k": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-12-01",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2308476",
 "t": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
 "k": "GELİR İDARESİ BAŞKANLIĞI",
@@ -1616,58 +1603,6 @@
 "x": 0
 },
 {
-"id": "2301281",
-"t": "Marmara Üniversitesi Öğretim Üyesi Alım İlanı",
-"k": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-24",
-"sb": "2026-12-08",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2301281/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2301240",
-"t": "Marmara Üniversitesi Öğretim Elemanı Alım İlanı",
-"k": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-24",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2301240/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2301174",
-"t": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-"k": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ÇANAKKALE",
-"d": "2026-11-24",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2301174/kamu-akademik-personel-akademik-personel-alimlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2301171",
-"t": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ÇANAKKALE",
-"d": "2026-11-24",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2301151",
 "t": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
 "k": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -1681,19 +1616,6 @@
 "x": 0
 },
 {
-"id": "2301150",
-"t": "İstanbul Nişantaşı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-24",
-"sb": "2026-12-08",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2301150/kamu-akademik-personel-akademik-personel-alimlari-istanbul-nisantasi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
 "id": "2299814",
 "t": "İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
 "k": "İÇİŞLERİ BAKANLIĞI",
@@ -1703,32 +1625,6 @@
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
-"p": "",
-"x": 0
-},
-{
-"id": "2299720",
-"t": "Özyeğin Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
-"k": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-23",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2299720/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0
-},
-{
-"id": "2299718",
-"t": "Özyeğin Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-23",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2299718/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
 "p": "",
 "x": 0
 },
