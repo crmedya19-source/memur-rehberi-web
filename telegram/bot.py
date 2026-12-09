@@ -74,8 +74,6 @@ def ayar_yukle():
     a.update(oku(AYAR, {}))
     if os.environ.get("TELEGRAM_TOKEN"):
         a["token"] = os.environ["TELEGRAM_TOKEN"].strip()
-    if a.get("uygulama_url") == ESKI_LINK:  # uygulama henüz yayında değil
-        a["uygulama_url"] = ""
     return a
 
 
