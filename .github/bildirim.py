@@ -73,7 +73,7 @@ def build_messages(cur, prev, today):
             one(items, {"condition": cond})
     return new, msgs
 
-def send(msgs):
+def send(msgs, data=None, kanal="duyuru"):
     raw = os.environ.get("FCM_SERVICE_ACCOUNT", "").strip()
     if not raw:
         print("FCM_SERVICE_ACCOUNT yok: bildirim gönderilmedi (deneme modu).")
@@ -88,8 +88,8 @@ def send(msgs):
     for target, t, b in msgs:
         m = dict(target)
         m.update({"notification": {"title": t, "body": b},
-                  "android": {"priority": "high", "notification": {"channel_id": "duyuru", "icon": "ic_stat_icon", "color": "#1d4f91"}},
-                  "data": {"sayfa": "gundem"}})
+                  "android": {"priority": "high", "notification": {"channel_id": kanal, "icon": "ic_stat_icon", "color": "#1d4f91"}},
+                  "data": data or {"sayfa": "gundem"}})
         r = ses.post(url, json={"message": m}, timeout=30)
         print(r.status_code, r.text[:300])
         if r.status_code != 200:

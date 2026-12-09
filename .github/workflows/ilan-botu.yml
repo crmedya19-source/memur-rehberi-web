@@ -51,7 +51,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests certifi cryptography
+      - run: pip install requests certifi cryptography google-auth
       - name: İlanları oku
         env:
           DENE: ${{ github.event.inputs.dene }}
@@ -65,6 +65,16 @@ jobs:
           git add ilanlar.json
           if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
           git commit -q -m "İlan botu: kamu alım ilanları"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
+      - name: Alım bildirimi
+        if: ${{ github.event.inputs.dene != '1' }}
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: |
+          python .github/alim_bildirim.py
+          git add .github/alim_bildirim_kayit.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Alım bildirimi kaydı"
           for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
       - name: Siteyi güncelle
         if: ${{ github.event.inputs.dene != '1' }}
