@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-09",
-"kontrol": "2026-12-09 10:58",
+"kontrol": "2026-12-09 19:15",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -14,7 +14,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2319340",
@@ -27,7 +28,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2319323",
@@ -40,7 +42,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0haci%C2%A0bayram%C2%A0veli%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2319321",
@@ -53,7 +56,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2319318",
@@ -66,7 +70,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2319316",
@@ -79,7 +84,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2318538",
@@ -92,7 +98,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2317830",
@@ -105,7 +112,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317830/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-yeditepe-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317794",
@@ -118,7 +126,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2317763",
@@ -131,7 +140,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317763/kamu-akademik-personel-akademik-personel-alimlari-piri-reis-universitesi-rektorlugu-akademik-personel-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317758",
@@ -144,7 +154,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "ou"
 },
 {
 "id": "2317757",
@@ -157,7 +168,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2317750",
@@ -170,7 +182,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317750/kamu-akademik-personel-akademik-personel-alimlari-istinye%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317749",
@@ -183,7 +196,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317749/kamu-akademik-personel-akademik-personel-alimlari-istinye%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317746",
@@ -196,7 +210,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317744",
@@ -209,7 +224,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317744/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-kutahya-saglik-bilimleri-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "s",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2317743",
@@ -222,7 +238,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2317722",
@@ -235,7 +252,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317722/kamu-akademik-personel-akademik-personel-alimlari-bursa%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2317721",
@@ -248,7 +266,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya%C2%A0alaaddin%C2%A0keykubat%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2317707",
@@ -261,7 +280,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2317707/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-mersin%C2%A0universitesi%C2%A0rektorlugunden-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2315317",
@@ -274,7 +294,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2316216",
@@ -287,7 +308,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316209",
@@ -300,7 +322,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316208",
@@ -313,7 +336,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316203",
@@ -326,7 +350,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316166",
@@ -339,7 +364,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316155",
@@ -352,7 +378,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316149",
@@ -365,7 +392,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316149/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligindan-uzman-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2316143",
@@ -378,7 +406,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316143/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2316169",
@@ -391,7 +420,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316165",
@@ -404,7 +434,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316154",
@@ -417,7 +448,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316219",
@@ -430,7 +462,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2316170",
@@ -443,7 +476,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2316160",
@@ -456,7 +490,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "l"
 },
 {
 "id": "2316148",
@@ -469,7 +504,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2314368",
@@ -482,7 +518,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314368/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2314360",
@@ -495,7 +532,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314360/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doga-koruma-milli-parklar-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2314232",
@@ -508,7 +546,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314232/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-duzeltme-ilani-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314231",
@@ -521,7 +560,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314231/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-duzeltme-ilani-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314224",
@@ -534,7 +574,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314203",
@@ -547,7 +588,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314203/kamu-akademik-personel-akademik-personel-alimlari-alanya-universitesi-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314191",
@@ -560,7 +602,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu%C2%A0mehmetbey%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314178",
@@ -573,7 +616,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314178/kamu-akademik-personel-akademik-personel-alimlari-giresun%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314172",
@@ -586,7 +630,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314172/kamu-akademik-personel-akademik-personel-alimlari-batman%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314171",
@@ -599,7 +644,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314171/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2314170",
@@ -612,7 +658,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314170/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2314151",
@@ -625,7 +672,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2314151/kamu-akademik-personel-akademik-personel-alimlari-karadeniz-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312531",
@@ -638,7 +686,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312531/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312525",
@@ -651,7 +700,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312525/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312517",
@@ -664,7 +714,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "ou"
 },
 {
 "id": "2312500",
@@ -677,7 +728,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312500/kamu-akademik-personel-akademik-personel-alimlari-mersin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312496",
@@ -690,7 +742,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312495",
@@ -703,7 +756,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312495/kamu-akademik-personel-akademik-personel-alimlari-mersin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312494",
@@ -716,7 +770,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312494/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312491",
@@ -729,7 +784,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312491/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312490",
@@ -742,7 +798,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312490/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0medeniyet%C2%A0universitesi%C2%A0rektorlugunden-akademik-personel-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312484",
@@ -755,7 +812,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-izmir-ili-bergama-belediye-baskanligi-",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312483",
@@ -768,7 +826,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir%C2%A0ili%C2%A0mucur%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2312479",
@@ -781,7 +840,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312479/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312475",
@@ -794,7 +854,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312475/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0gedik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312464",
@@ -807,7 +868,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312464/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2312463",
@@ -820,7 +882,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0gedik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2312461",
@@ -833,7 +896,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2311090",
@@ -846,7 +910,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2311090/kamu-akademik-personel-akademik-personel-alimlari-acibadem-mehmet-ali-aydinlar-universitesi-iptal-ilani-",
 "c": "akademik",
 "p": "",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2310997",
@@ -859,7 +924,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2310993",
@@ -872,7 +938,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2310992",
@@ -885,7 +952,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2310991",
@@ -898,7 +966,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi%C2%A0turkler%C2%A0ve%C2%A0akraba%C2%A0topluluklar%C2%A0baskanligindan-alan-uzmani-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lu"
 },
 {
 "id": "2310973",
@@ -911,7 +980,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310973/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2310971",
@@ -924,7 +994,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310971/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-necmettin-erbakan-universitesi-rektorlugu-",
 "c": "akademik",
 "p": "",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2310970",
@@ -937,7 +1008,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2310970/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308661",
@@ -950,7 +1022,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2309357",
@@ -963,7 +1036,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2309338",
@@ -976,7 +1050,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2309337",
@@ -989,7 +1064,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308476",
@@ -1002,7 +1078,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2308111",
@@ -1015,7 +1092,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308111/kamu-akademik-personel-akademik-personel-alimlari-burdur%C2%A0mehmet%C2%A0akif%C2%A0ersoy%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308098",
@@ -1028,7 +1106,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "l"
 },
 {
 "id": "2308078",
@@ -1041,7 +1120,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2308046",
@@ -1054,7 +1134,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308046/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308019",
@@ -1067,7 +1148,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308019/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308011",
@@ -1080,7 +1162,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308011/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2308001",
@@ -1093,7 +1176,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2308001/kamu-akademik-personel-akademik-personel-alimlari-istiklal%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307986",
@@ -1106,7 +1190,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307986/kamu-akademik-personel-akademik-personel-alimlari-konya%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307985",
@@ -1119,7 +1204,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307985/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0muzik%C2%A0ve%C2%A0guzel%C2%A0sanatlar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307930",
@@ -1132,7 +1218,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307930/kamu-akademik-personel-akademik-personel-alimlari-ordu%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307925",
@@ -1145,7 +1232,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307925/kamu-akademik-personel-akademik-personel-alimlari-ordu%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307920",
@@ -1158,7 +1246,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307920/kamu-akademik-personel-akademik-personel-alimlari-saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "s",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307904",
@@ -1171,7 +1260,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307904/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "s",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307888",
@@ -1184,7 +1274,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307888/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "s",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307879",
@@ -1197,7 +1288,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307879/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0dumlupinar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307875",
@@ -1210,7 +1302,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307875/kamu-akademik-personel-akademik-personel-alimlari-bartin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307872",
@@ -1223,7 +1316,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307872/kamu-akademik-personel-akademik-personel-alimlari-bartin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307845",
@@ -1236,7 +1330,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307845/kamu-akademik-personel-akademik-personel-alimlari-halic%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307840",
@@ -1249,7 +1344,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307840/kamu-akademik-personel-akademik-personel-alimlari-halic%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307887",
@@ -1262,7 +1358,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307887/kamu-akademik-personel-akademik-personel-alimlari-istanbul-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307880",
@@ -1275,7 +1372,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2307876",
@@ -1288,7 +1386,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307876/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakimler-ve-savcilar-kurulu-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2307873",
@@ -1301,7 +1400,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2307847",
@@ -1314,7 +1414,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "l"
 },
 {
 "id": "2307846",
@@ -1327,7 +1428,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2307843",
@@ -1340,7 +1442,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2307839",
@@ -1353,7 +1456,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2307835",
@@ -1366,7 +1470,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307835/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-buyuksehir-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "ou"
 },
 {
 "id": "2307820",
@@ -1379,7 +1484,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2307844",
@@ -1392,7 +1498,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
 "c": "kamu",
 "p": "s",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2307824",
@@ -1405,7 +1512,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2307821",
@@ -1418,7 +1526,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2307821/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2305888",
@@ -1431,7 +1540,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2305887",
@@ -1444,7 +1554,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305887/kamu-akademik-personel-akademik-personel-alimlari-usak%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2305880",
@@ -1457,7 +1568,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye%C2%A0uluslararasi%C2%A0islam-%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2305879",
@@ -1470,7 +1582,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2305859",
@@ -1483,7 +1596,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2305858",
@@ -1496,7 +1610,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
 "c": "kamu",
 "p": "g",
-"x": 1
+"x": 1,
+"e": ""
 },
 {
 "id": "2305857",
@@ -1509,7 +1624,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305857/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-disisleri-bakanligi-avrupa-birligi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lo"
 },
 {
 "id": "2305856",
@@ -1522,7 +1638,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2305856/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304234",
@@ -1535,7 +1652,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2304216",
@@ -1548,7 +1666,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304216/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2304213",
@@ -1561,7 +1680,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304213/kamu-akademik-personel-akademik-personel-alimlari-kahramanmaras-sutcu-imam-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "d",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304212",
@@ -1574,7 +1694,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304212/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304210",
@@ -1587,7 +1708,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304210/kamu-akademik-personel-akademik-personel-alimlari-kahramanmaras-sutcu-imam-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "d",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304209",
@@ -1600,7 +1722,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304209/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0beykent%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304205",
@@ -1613,7 +1736,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304205/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "s",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304203",
@@ -1626,7 +1750,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304203/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "s",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304201",
@@ -1639,7 +1764,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304201/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2304191",
@@ -1652,7 +1778,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2304191/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2302683",
@@ -1665,7 +1792,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2302666",
@@ -1678,7 +1806,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2302666/kamu-akademik-personel-akademik-personel-alimlari-cag%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2302665",
@@ -1691,7 +1820,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2302665/kamu-akademik-personel-akademik-personel-alimlari-manisa-celal-bayar-universitesi-rektorlugu-akademik-personel-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2301151",
@@ -1704,7 +1834,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2299814",
@@ -1717,7 +1848,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "lou"
 },
 {
 "id": "2299680",
@@ -1730,7 +1862,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat%C2%A0bozok%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
-"x": 0
+"x": 0,
+"e": ""
 },
 {
 "id": "2293975",
@@ -1743,7 +1876,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2292490",
@@ -1756,7 +1890,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2290015",
@@ -1769,7 +1904,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2290015/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kalite-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2288341",
@@ -1782,7 +1918,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2283099",
@@ -1795,7 +1932,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2283099/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tanoba-belediye-baskanligi-personel-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2283096",
@@ -1808,7 +1946,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2283081",
@@ -1821,7 +1960,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2283208",
@@ -1834,7 +1974,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "o"
 },
 {
 "id": "2283105",
@@ -1847,7 +1988,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2277600",
@@ -1860,7 +2002,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2277600/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-zafer-kalkinma-ajansi-personel-alim-ilani",
 "c": "kamu",
 "p": "",
-"x": 0
+"x": 0,
+"e": "ou"
 },
 {
 "id": "2274518",
@@ -1873,7 +2016,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "ou"
 },
 {
 "id": "2274512",
@@ -1886,7 +2030,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2271463",
@@ -1899,7 +2044,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 },
 {
 "id": "2266555",
@@ -1912,7 +2058,8 @@
 "u": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
 "c": "kamu",
 "p": "g",
-"x": 0
+"x": 0,
+"e": "u"
 }
 ]
 }
