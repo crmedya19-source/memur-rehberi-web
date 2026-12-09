@@ -66,3 +66,13 @@ jobs:
           if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
           git commit -q -m "İlan botu: kamu alım ilanları"
           for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
+      - name: Siteyi güncelle
+        if: ${{ github.event.inputs.dene != '1' }}
+        env:
+          SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
+        run: |
+          if [ -z "$SITE_TOKEN" ]; then echo "SITE_TOKEN yok, site tetiklenmedi"; exit 0; fi
+          curl -sS -o /dev/null -w "site tetikleme: %{http_code}\n" -X POST \
+            -H "Authorization: Bearer $SITE_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/crmedya19-source/crmedya19-source.github.io/actions/workflows/alim.yml/dispatches \
+            -d '{"ref":"main"}'
