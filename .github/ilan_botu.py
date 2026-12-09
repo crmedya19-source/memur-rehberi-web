@@ -134,6 +134,21 @@ def son_basvuru(content, yayin):
         return yayin + datetime.timedelta(days=int(m.group(1)))
     return None
 
+EGT = [0]
+
+def egitim(content):
+    """İlan metninden öğrenim düzeylerini çıkarır: l=lise/ortaöğretim, o=önlisans, u=lisans."""
+    t = tr_lower(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", content or ""))))
+    e = ""
+    if re.search(r"ortaöğretim|\blise\b|lise ve dengi|lisesi|liseler|kpss ?p ?94|\bp94\b", t):
+        e += "l"
+    if re.search(r"ön ?lisans|kpss ?p ?93|\bp93\b|meslek yüksekokul", t):
+        e += "o"
+    if re.search(r"(?<!ön)(?<!ön )\blisans(?!üstü)|fakülte|kpss ?p ?3\b|\bp3\b|dört yıllık", t):
+        e += "u"
+    return e
+
+
 def main():
     dene = os.environ.get("DENE") == "1"
     ca = ca_bundle()
@@ -188,20 +203,34 @@ def main():
         if eski is not None and not tekrar:
             it = eski
             it["u"] = url
+            if tur == "kamu" and "e" not in it and EGT[0] < 80:
+                EGT[0] += 1
+                try:
+                    d = requests.get(API + "AdDetail/GetAdDetail", params={"id": aid}, headers=H, timeout=45, verify=ca)
+                    if d.ok:
+                        it["e"] = egitim(d.json().get("result", {}).get("content", ""))
+                    time.sleep(0.7)
+                except Exception as ex:
+                    print("detay alınamadı", aid, ex)
+            elif "e" not in it:
+                it["e"] = ""
         else:
             if tekrar:
                 TEKRAR[0] += 1
             sb = bb = None
+            eg = (eski or {}).get("e", "")
             try:
                 d = requests.get(API + "AdDetail/GetAdDetail", params={"id": aid}, headers=H, timeout=45, verify=ca)
                 if d.ok:
-                    sb = son_basvuru(d.json().get("result", {}).get("content", ""), yayin)
+                    icerik = d.json().get("result", {}).get("content", "")
+                    sb = son_basvuru(icerik, yayin)
                     bb = BAS[0]
+                    eg = egitim(icerik) if tur == "kamu" else ""
                 time.sleep(0.7)
             except Exception as e:
                 print("detay alınamadı", aid, e)
             it = {"id": aid, "t": t[:160], "k": k[:120], "il": str(a.get("addressCityName") or "")[:30], "d": yayin.isoformat(),
-                  "sb": sb.isoformat() if sb else "", "bb": bb.isoformat() if (sb and bb) else "", "u": url, "c": tur, "p": meslek(t, k), "x": 1 if "iptal" in tr_lower(t) else 0}
+                  "sb": sb.isoformat() if sb else "", "bb": bb.isoformat() if (sb and bb) else "", "u": url, "c": tur, "p": meslek(t, k), "x": 1 if "iptal" in tr_lower(t) else 0, "e": eg}
             if tekrar:
                 if it["sb"]:
                     print("son başvuru bulundu:", aid, it["sb"], t[:60])
@@ -217,6 +246,7 @@ def main():
     items = [x for x in items if aktif(x)]
     items.sort(key=lambda x: (x["d"], x["id"]), reverse=True)
     items = items[:300]
+    print("Öğrenim etiketi eklenen eski ilan:", EGT[0])
     print("Yeniden denenen:", TEKRAR[0], "son başvurusu yeni bulunan:", BULUNAN[0])
     print("Aktif:", len(items), "yeni:", yeni, "son başvurusu bulunan:", sum(1 for x in items if x["sb"]))
     for x in items[:12]:
