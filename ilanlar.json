@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-09",
-"kontrol": "2026-12-09 19:15",
+"updated": "2026-12-10",
+"kontrol": "2026-12-10 08:12",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1390,76 +1390,6 @@
 "e": "lou"
 },
 {
-"id": "2307873",
-"t": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-"k": "GELİR İDARESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-29",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "o"
-},
-{
-"id": "2307847",
-"t": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-"k": "GELİR İDARESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-29",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "l"
-},
-{
-"id": "2307846",
-"t": "Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alım İlanı",
-"k": "GELİR İDARESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-29",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "o"
-},
-{
-"id": "2307843",
-"t": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
-"k": "GELİR İDARESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-29",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "o"
-},
-{
-"id": "2307839",
-"t": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alım İlanı",
-"k": "GELİR İDARESİ BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-29",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "u"
-},
-{
 "id": "2307835",
 "t": "Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı",
 "k": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
@@ -1796,34 +1726,6 @@
 "e": "u"
 },
 {
-"id": "2302666",
-"t": "Çağ Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-"k": "ÇAĞ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MERSİN",
-"d": "2026-11-25",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2302666/kamu-akademik-personel-akademik-personel-alimlari-cag%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2302665",
-"t": "Manisa Celal Bayar Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
-"k": "MANİSA CELAL BAYAR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MANİSA",
-"d": "2026-11-25",
-"sb": "2026-12-09",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2302665/kamu-akademik-personel-akademik-personel-alimlari-manisa-celal-bayar-universitesi-rektorlugu-akademik-personel-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2301151",
 "t": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
 "k": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -2030,20 +1932,6 @@
 "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
 "c": "kamu",
 "p": "zg",
-"x": 0,
-"e": "u"
-},
-{
-"id": "2271463",
-"t": "Elazığ İl Özel İdaresi Sözleşmeli Personel Alım İlanı",
-"k": "ELAZIĞ İL ÖZEL İDARESİ",
-"il": "ELAZIĞ",
-"d": "2026-10-28",
-"sb": "2026-12-09",
-"bb": "2026-11-30",
-"u": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "g",
 "x": 0,
 "e": "u"
 },
