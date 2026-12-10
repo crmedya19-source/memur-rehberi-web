@@ -356,7 +356,21 @@
    "2319321",
    "2319318",
    "2319316",
-   "2318538"
+   "2318538",
+   "2321038",
+   "2321025",
+   "2320976",
+   "2320969",
+   "2320958",
+   "2320946",
+   "2320918",
+   "2320909",
+   "2320904",
+   "2320903",
+   "2320899",
+   "2320896",
+   "2320895",
+   "2320894"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -596,7 +610,9 @@
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.htm",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHBRT0FvZHlTa1BTWjNxU2dmRWJfRmZCSkExWXluM0hDZndTUTBxWTRPYVBfdUJVT2s1MmdtYW9jM1AxcUpoSzVlZkJlTnZEZFVMeXktb2xBazcza1dienFjSjN4RXc3ZzBmdFp5WlI3NzZOdE9VZmQ4T2xFZFFPeU1LY2d3czFVbzI4ZWpWNHB4TXNxRkU2TkU1VzlGWWJWVlgzeGVHYzZuSVNFOU5DeGFwdHpWYjZGNVE?oc=5",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c1aWpfRnYyeUlHN1puMGNwaXZLcHBaWHlhZkZ1Y09VQTh6V0EzUXVtaGJWZXBEY0dJVVk5V3o4ZkRqUktoanNyVkd6OTI0ZFJJNFRZX3l4Y1Nka3dwMTM5bEZNZFNmSnkzeS1iaElhNGF6V1oyMjhZR05pMy1UQW0xajdyeWlPYTRUVUVfdzhydnBiYm15UEswUQ?oc=5",
-   "https://www.memurlar.net/haber/1186683/koruma-altindaki-genclere-kamu-kapisi-3-708-kadroya-yerlestirme-yapilacak.html"
+   "https://www.memurlar.net/haber/1186683/koruma-altindaki-genclere-kamu-kapisi-3-708-kadroya-yerlestirme-yapilacak.html",
+   "https://www.memurlar.net/haber/1186746/ciftci-yeni-emniyet-teskilati-personel-kanunu-nda-son-asamaya-gelindi.html",
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm"
   ]
  },
  "kuyruk": [
@@ -667,19 +683,43 @@
   {
    "tur": "haber",
    "metin": "📰 <b>📋 9 Aralık: Günün memur gündemi</b>\n\nMEB Akademisi'ne 15 bin öğretmen adayı alımında başvurular bugün açıldı, 15 Aralık'ta kapanıyor. Koruma altındaki gençler için 3.708 kamu kadrosunda tercihler yarın başlıyor. Emekliye refah payı konuşuluyor; memur için karar yok, ocak zammını aralık enflasyonu belirleyecek.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1186683/koruma-altindaki-genclere-kamu-kapisi-3-708-kadroya-yerlestirme-yapilacak.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Nükleer Düzenleme Kurumundan Personel Alım İlanı</b>\n📍 Nükleer Düzenleme Kurumu · Ankara\n⏳ Son başvuru: <b>29 Ocak</b> (50 gün kaldı)\n🗓️ Yayın: 10 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer%C2%A0duzenleme%C2%A0kurumundan-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Niğde İli Bozköy Belediye Başkanlığından Zabıta Memuru Alım İlanı</b>\n📍 Bozköy Belediye Bşk. · Niğde\n👔 Zabıta, Belediye/İl idaresi\n⏳ Son başvuru: <b>20 Ocak</b> (41 gün kaldı)\n🗓️ Yayın: 10 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde%C2%A0ili%C2%A0bozkoy%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Karabük İli Safranbolu Belediye Başkanlığından Sözleşmeli Personel Alım İlanı</b>\n📍 Safranbolu Belediye Başkanlığı · Karabük\n👔 Belediye/İl idaresi\n⏳ Son başvuru: <b>27 Ocak</b> (48 gün kaldı)\n🗓️ Yayın: 10 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı</b>\n📍 Bursa Teknik Üniversitesi Rektörlüğü · Bursa\n⏳ Son başvuru: <b>28 Aralık</b> (18 gün kaldı)\n🗓️ Yayın: 10 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>📋 10 Aralık: Günün memur gündemi</b>\n\nİçişleri Bakanı Çiftçi, polislerin alım, terfi, çalışma saati ve mali haklarını kapsayacak yeni Emniyet Personel Kanunu'nun son aşamada olduğunu söyledi; Meclis'e geliş tarihi yok. Merkez Bankası faizi %36'da sabit tuttu. Ocak zammının kesin oranı aralık enflasyonuyla belli olacak.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1186746/ciftci-yeni-emniyet-teskilati-personel-kanunu-nda-son-asamaya-gelindi.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>☀️ 10 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de memurların maaş ve izin haklarını değiştiren bir düzenleme yok; 7599 sayılı Kanun polis ve jandarma okullarına giriş şartlarına dokunuyor, lojman değişikliği yalnızca Sayıştay'ı kapsıyor. İçişleri'nin 1.170 sözleşmeli personel alımında başvurular yarın bitiyor.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-10",
   "gonderilen": 4,
-  "kamu": 0,
-  "akademik": 0,
-  "haber": 3,
+  "kamu": 4,
+  "akademik": 8,
+  "haber": 5,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1796879527.6900735,
- "son_calisma": "2026-12-10T08:12+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2026-12-10T23:55+03:00",
  "sahip_x": "374577208810919338"
 }
