@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11",
-"kontrol": "2026-12-11 13:50",
+"updated": "2026-12-12",
+"kontrol": "2026-12-12 00:15",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1824,34 +1824,6 @@
 "e": ""
 },
 {
-"id": "2305880",
-"t": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-"il": "İSTANBUL",
-"d": "2026-11-27",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye%C2%A0uluslararasi%C2%A0islam-%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2305879",
-"t": "İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-27",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2305859",
 "t": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
 "k": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1948,34 +1920,6 @@
 "p": "",
 "x": 0,
 "e": "u"
-},
-{
-"id": "2299814",
-"t": "İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
-"k": "İÇİŞLERİ BAKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-23",
-"sb": "2026-12-11",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "lou"
-},
-{
-"id": "2299680",
-"t": "Yozgat Bozok Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "YOZGAT BOZOK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "YOZGAT",
-"d": "2026-11-23",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat%C2%A0bozok%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
 },
 {
 "id": "2293975",
@@ -2116,34 +2060,6 @@
 "p": "",
 "x": 0,
 "e": "ou"
-},
-{
-"id": "2274518",
-"t": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-"k": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI",
-"il": "İSTANBUL",
-"d": "2026-11-01",
-"sb": "2026-12-11",
-"bb": "2026-12-07",
-"u": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
-"c": "kamu",
-"p": "zg",
-"x": 0,
-"e": "ou"
-},
-{
-"id": "2266555",
-"t": "Manisa İli Akhisar Belediye Başkanlığından Memur Alım İlanı",
-"k": "AKHİSAR BELEDİYE BAŞKANLIĞI",
-"il": "MANİSA",
-"d": "2026-10-23",
-"sb": "2026-12-11",
-"bb": "2026-11-30",
-"u": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0,
-"e": "u"
 }
 ]
 }
