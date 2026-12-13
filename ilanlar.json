@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-12",
-"kontrol": "2026-12-12 00:15",
+"updated": "2026-12-13",
+"kontrol": "2026-12-13 05:51",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1766,34 +1766,6 @@
 "p": "s",
 "x": 0,
 "e": "u"
-},
-{
-"id": "2307824",
-"t": "Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-11-28",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2307821",
-"t": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ANKARA",
-"d": "2026-11-28",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2307821/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
 },
 {
 "id": "2305888",
