@@ -1,8 +1,50 @@
 {
 "updated": "2026-12-14",
-"kontrol": "2026-12-14 09:48",
+"kontrol": "2026-12-14 11:16",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
+{
+"id": "2324612",
+"t": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
+"k": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+"il": "ANKARA",
+"d": "2026-12-14",
+"sb": "2026-12-18",
+"bb": "2026-12-14",
+"u": "https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani",
+"c": "kamu",
+"p": "",
+"x": 0,
+"e": "lo"
+},
+{
+"id": "2324575",
+"t": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
+"k": "CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
+"il": "ANKARA",
+"d": "2026-12-14",
+"sb": "2026-12-25",
+"bb": "2026-12-14",
+"u": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
+"c": "kamu",
+"p": "",
+"x": 0,
+"e": "lou"
+},
+{
+"id": "2324522",
+"t": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
+"k": "İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ",
+"il": "GAZİANTEP",
+"d": "2026-12-14",
+"sb": "2027-01-20",
+"bb": "2027-01-06",
+"u": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
+"c": "kamu",
+"p": "",
+"x": 0,
+"e": "u"
+},
 {
 "id": "2324521",
 "t": "Şırnak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
