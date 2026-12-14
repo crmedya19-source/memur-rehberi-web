@@ -380,7 +380,23 @@
    "2322487",
    "2322486",
    "2322475",
-   "2322472"
+   "2322472",
+   "2324511",
+   "2324504",
+   "2324499",
+   "2324612",
+   "2324575",
+   "2324522",
+   "2324521",
+   "2324514",
+   "2324510",
+   "2324508",
+   "2324501",
+   "2324500",
+   "2324484",
+   "2324482",
+   "2324480",
+   "2324479"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -641,22 +657,6 @@
  },
  "kuyruk": [
   {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı</b>\n📍 Zeytinburnu Belediye Başkanlığı · İstanbul\n👔 Zabıta, Belediye/İl idaresi\n⏳ Son başvuru: <b>13 Ocak</b> (35 gün kaldı)\n🗓️ Yayın: 9 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Müfettiş Yardımcılığı Giriş Sınavı Duyurusu</b>\n📍 T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü Kurumsal İletişim Daire Başkanlığı · Ankara\n⏳ Son başvuru: <b>8 Ocak</b> (30 gün kaldı)\n🗓️ Yayın: 9 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu\">İlanın tamamı (ilan.gov.tr)</a>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>☀️ 9 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de (33455) memurları doğrudan ilgilendiren bir düzenleme yok. Kar nedeniyle Kars, Aksaray, Ordu, Şırnak ve Kastamonu'nun bazı bölgelerinde okullar tatil; bazı illerde hamile, engelli ve küçük çocuklu kadın personel idari izinli. Meclis'te bütçe görüşmeleri sürüyor.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.htm\">Haberin devamı</a> · Memur Rehberi"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Memur emeklilerine seyyanen zam davasında yeni gelişme! SGK'den Anayasa Mahkemesine yanıt</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHBRT0FvZHlTa1BTWjNxU2dmRWJfRmZCSkExWXluM0hDZndTUTBxWTRPYVBfdUJVT2s1MmdtYW9jM1AxcUpoSzVlZkJlTnZEZFVMeXktb2xBazcza1dienFjSjN4RXc3ZzBmdFp5WlI3NzZOdE9VZmQ4T2xFZFFPeU1LY2d3czFVbzI4ZWpWNHB4TXNxRkU2TkU1VzlGWWJWVlgzeGVHYzZuSVNFOU5DeGFwdHpWYjZGNVE?oc=5\">Haberin devamı</a> · Milli Gazete\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
    "tur": "haber",
    "metin": "📰 <b>MEB Akademisinde 15 bin öğretmen adayı için başvuru süreci başladı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c1aWpfRnYyeUlHN1puMGNwaXZLcHBaWHlhZkZ1Y09VQTh6V0EzUXVtaGJWZXBEY0dJVVk5V3o4ZkRqUktoanNyVkd6OTI0ZFJJNFRZX3l4Y1Nka3dwMTM5bEZNZFNmSnkzeS1iaElhNGF6V1oyMjhZR05pMy1UQW0xajdyeWlPYTRUVUVfdzhydnBiYm15UEswUQ?oc=5\">Haberin devamı</a> · Kamudanhaber\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   },
@@ -759,19 +759,47 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Tarım ve Orman Bakanlığı 128 sözleşmeli personel alacak: başvuru 14-20 Aralık</b>\n\nBakanlığın taşra birimlerine 4/B statüsünde veteriner hekim, ziraat mühendisi, avukat, büro ve destek personeli dahil 128 kişi alınacak. Mülakat yok, sıralama 2026 KPSS puanına göre; başvurular 14-20 Aralık'ta Kariyer Kapısı'ndan yapılıyor ve yalnızca bir il ile bir pozisyon seçilebiliyor.\n\n🔗 <a href=\"https://www.sabah.com.tr/memurlar/haberler/2026/12/13/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-il-ve-unvan-dagilimi-sabah-memurlarda\">Haberin devamı</a> · Sabah\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Süre Uzatımı İlanı ( İçişleri Bakanlığı )</b>\n📍 T.C. İçişleri Bakanlığı · Ankara\n⏳ Son başvuru: <b>18 Aralık</b> (4 gün kaldı)\n🗓️ Yayın: 12 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı</b>\n📍 TCDD İşletmesi Genel Müdürlüğü · Ankara\n⏳ Son başvuru: <b>18 Aralık</b> (4 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı</b>\n📍 Cumhurbaşkanlığı Siber Güvenlik Başkanlığı · Ankara\n⏳ Son başvuru: <b>25 Aralık</b> (11 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>İpekyolu Kalkınma Ajansı Personel Alım İlanı</b>\n📍 İpekyolu Kalkınma Ajansı Genel Sekreterliği · Gaziantep\n⏳ Son başvuru: <b>20 Ocak</b> (37 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı</b>\n📍 Gazi Üniversitesi Rektörlüğü · Ankara\n⏳ Son başvuru: <b>29 Aralık</b> (15 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Atatürk Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı</b>\n📍 Atatürk Üniversitesi Rektörlüğü · Erzurum\n⏳ Son başvuru: <b>28 Aralık</b> (14 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı</b>\n📍 Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü (Ogm) · Ankara\n⏳ Son başvuru: <b>28 Aralık</b> (14 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
   }
  ],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-14",
-  "gonderilen": 0,
-  "kamu": 0,
-  "akademik": 0,
+  "gonderilen": 4,
+  "kamu": 7,
+  "akademik": 8,
   "haber": 3,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 0,
- "son_calisma": "2026-12-14T02:48+03:00",
+ "son_kanal": 1797252576.0616634,
+ "son_calisma": "2026-12-14T15:49+03:00",
  "sahip_x": "374577208810919338"
 }
