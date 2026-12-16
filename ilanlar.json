@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-16",
-"kontrol": "2026-12-16 12:53",
+"updated": "2026-12-17",
+"kontrol": "2026-12-17 01:56",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1810,62 +1810,6 @@
 "e": ""
 },
 {
-"id": "2311090",
-"t": "Acıbadem Mehmet Ali Aydınlar Üniversitesi (İptal İlanı)",
-"k": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-12-02",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2311090/kamu-akademik-personel-akademik-personel-alimlari-acibadem-mehmet-ali-aydinlar-universitesi-iptal-ilani-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
-},
-{
-"id": "2310997",
-"t": "Çukurova Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "ÇUKUROVA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ADANA",
-"d": "2026-12-02",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2310993",
-"t": "Yalova Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "YALOVA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "YALOVA",
-"d": "2026-12-02",
-"sb": "2026-12-16",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2310992",
-"t": "Çukurova Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
-"k": "ÇUKUROVA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ADANA",
-"d": "2026-12-02",
-"sb": "2026-12-16",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2310991",
 "t": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı",
 "k": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
@@ -1878,34 +1822,6 @@
 "p": "",
 "x": 0,
 "e": "lu"
-},
-{
-"id": "2310973",
-"t": "İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
-"k": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "NİĞDE",
-"d": "2026-12-02",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2310973/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
-},
-{
-"id": "2310971",
-"t": "İptal İlanı (Necmettin Erbakan Üniversitesi Rektörlüğü)",
-"k": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KONYA",
-"d": "2026-12-02",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2310971/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-necmettin-erbakan-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
 },
 {
 "id": "2310970",
