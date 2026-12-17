@@ -2,33 +2,22 @@
  "updated": "2026-12-17",
  "items": [
   {
-   "d": "2026-12-16",
-   "t": "Emekli maaşı için 3 aşamalı zam formülü şekillendi: SSK, Bağ-Kur ve Emekli Sandığı'nın maaş tablosu değişecek",
-   "s": "",
-   "src": "Yeni Şafak",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVBzaEp4ZnYzSU9FaWhfRzJVZVJDMkVWdk1temJyRktTVFhYWGQzbVRJbTNsRXlqS3Q1alM1aU1UOE0zYkVaRzZfaGFaRHAtckhQdVFVeGhwcXo2NXpuNXBxNzJCcU9MS1laLVExS0JaVjJvWi13OXFPVHo2OTdrWkVwVEl5OG0yR0huNlJOSkEyVWFIMS0ydG9yQ3RYcWx3R3VCckRPdnFyTW9PQUtwZlp6T0d4VHRNQlFRdkpySUFoS015UUNLWnl1dUQwUnlERDZFY0lLYUV4X0RSLVdkb0dWbFJSWkxQNjdWbGxPMnhlb1ZGOTN1V3B0VUZUTjhTS3hmT2U4N0czQQ?oc=5",
-   "c": "maas",
-   "p": "",
-   "a": 1
-  },
-  {
-   "d": "2026-12-16",
-   "t": "MEMUR YAŞAR OKUYAN'I HEDEFE ALDI",
-   "s": "",
-   "src": "Yeni Şafak",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uMWdoWEpCTmNpeHV0aE1iR242OEFPekdxeW9Vd29wMXAwRnlrYUIzcHUyLUhuNHBSaTIybnA4aVNmR3FfVkRUTldvN3A5Z0EyMVRzQzlhSGxmdWtwNFZoQXRTVDkxTUlKcDZrSUE1ZDVuUF9Pd1RqSUVuWQ?oc=5",
-   "c": "gundem",
-   "p": "",
-   "a": 1
-  },
-  {
-   "d": "2026-12-16",
-   "t": "📋 16 Aralık: Günün memur gündemi",
-   "s": "Bakan Işıkhan Meclis'te memura ocakta %5 artış artı enflasyon farkı verileceğini, emekliye yasal artışın üzerine ilave iyileştirmenin ise hâlâ çalışıldığını söyledi. Sağlık Bakanlığı 38 bin alımın kadro dağılımını açıkladı. MEB norm kadro çalıştayı başladı.",
+   "d": "2026-12-17",
+   "t": "☀️ 17 Aralık: Bugün memurları neler bekliyor",
+   "s": "Bugünkü Resmî Gazete'de AYM'nin, nöbetine karşılık izin de ücret de verilmeyen hemşire için hak ihlali kararı yayımlandı. TSK, Jandarma ve Sahil Güvenlik'te ilk nasıp istihkakı yönetmeliği değişti. Kar nedeniyle bazı illerde okullar tatil edildi.",
    "src": "Memur Rehberi",
-   "u": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517",
+   "u": "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html",
    "c": "gundem",
    "p": ""
+  },
+  {
+   "d": "2026-12-17",
+   "t": "AYM: Nöbet tutan hemşireye izin ya da ücret verilmemesi hak ihlali",
+   "s": "Anayasa Mahkemesi, nöbetine karşılık ne izin ne ücret alan bir hemşirenin mülkiyet hakkının ihlal edildiğine hükmetti ve yeniden yargılama istedi. Bölge mahkemesinin nöbet ücretini uzman hekimlerle sınırlayan yorumu kabul görmedi.",
+   "src": "Resmî Gazete / Memurlar.net",
+   "u": "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html",
+   "c": "mevzuat",
+   "p": "s"
   },
   {
    "d": "2026-12-16",
@@ -46,15 +35,6 @@
    "src": "Kamudanhaber",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObF9ETTBHcWRzaC1GbkZNOFJQSG1CSDhxWDlNRTJBeFRrLVB1UWJJTUFRaUE4WC1QZGtkVTV0N1JqMEFSSjdqcEp6U1FHb0RSd01CMW9ZZjhLVGg2M2l2WjZHMDJTWHFnN1poVklieERuWTZEVGh5ZkxQbGRzTllOcFQtSC1xMlplb1R2aWlkQ2k0ZHRWV1E?oc=5",
    "c": "egitim",
-   "p": ""
-  },
-  {
-   "d": "2026-12-16",
-   "t": "☀️ 16 Aralık: Bugün memurları neler bekliyor",
-   "s": "Bugünkü Resmî Gazete'de kamu personelini doğrudan ilgilendiren bir düzenleme yok; ÖTV tutarları ve 2027 idari para cezaları güncellendi. MEB'in norm kadro çalıştayı bugün başlıyor. Meclis'te Çalışma ve Sosyal Güvenlik Bakanlığı ile Diyanet'in bütçeleri görüşülecek.",
-   "src": "Memur Rehberi",
-   "u": "https://www.memurlar.net/haber/1187323/meb-den-norm-kadro-hamlesi-calistay-yarin-basliyor.html",
-   "c": "gundem",
    "p": ""
   },
   {
