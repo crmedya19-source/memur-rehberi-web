@@ -430,7 +430,13 @@
    "2329060",
    "2329053",
    "2329050",
-   "2329035"
+   "2329035",
+   "2329463",
+   "2329458",
+   "2329288",
+   "2329141",
+   "2329137",
+   "2329129"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -705,26 +711,12 @@
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTGhoT3N2Ny01Tmk4RHZ2SUlvdklQYjV0TFdWUThocDZjVEZheDVTZWs2VHV0WU9jNzlpaVBJUnFBZDhVcjR4RVFmVUcyUTFOcjFTQ2Q3WVJDMEN1UjQ5YVhrVVlpdzNkSkdtbmVlWVhBcy05eDgzU0FyZDFycDhRZDllN3pvUi0xYUlxYmVSR0VQREF4eW1BaE5iRjQ3c0hyYzc4a1VRU0VxWmlMNTFCd2w1eTh3RGNPTC1raHhrbUJmWS04M3dhaUpmWGVWUEZIOHoyMXZrTGJrM0lXeUpKdmN6VF96Yl8xZWfSAewBQVVfeXFMTkZ1c29sOGpYU1lXdmhkSkdvLWlaY2o0N2hoU0p3YTQ5d2tfRTIwYVQwLWNJRmR6X0l2Z2NEM21vR0FNLTFEUlcwRXJFU0dERTFXZjA5VFVPa2txa0RCSmVKaHNyQ1JFTEFTT3hlMktxcEFRZG1fZ3AzaFVGSjJrX0RzZnZFbERJQUJMZ0x0a1NPOGVNNHM4ZXJ1dW9MTEtUVlZybzAyWEw5bWwxdTNPaS1OTEpNaDN4d3ZLUTlpXzZtNGszM013NElnRVVLbHg1N3lEVGlmNlZkSmdfZFZmNTlUbHFVZDJ4WUN3REg?oc=5",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN3NqWmNiZ1U0OHEyVlFUN3QzRzJXczRPZ0w3WDROYk5zNnpDRXNQN2JjTVRNdTltYVlXWmU4cVJlbjh1Y3F0UWxMbnNGNlBpSGRWYXRwWW53NlJ5OVhVaUg5QXdydlAxclNxNGNIcHBRRmVMcjd2T0ZUMWNYRFFBdVZzSnFMcWVKd1Fja9IBlAFBVV95cUxOSmtJcjlpaWZlZGhsd181UTRhY0xROGJhYVBsc3AxenE4eWtMZlgwZ2J5dVRzN3R6NWxKU2NybkZfR1lONUNlVnRHbGZXMXZhaXlTcmNoSlR6dHJoZTlnVXpfZXduTkk4SHE0TGE2cDJMM3ZUS2NVYXZhbkE4T3ByUWJRYlRCQTl3eVpabEFXek5lRk9D?oc=5",
    "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html",
-   "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html"
+   "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEZxcXFQMndJZXpqYzE5d2VqN1VhOFlESjVSd1NMcjNJR0xCZnE0RlRyWXZoZklYLUZfZHdiWmxFeFFWRThOMHpjVVZMZXE0Y2JUd2xuLTRVeTZzaVZNVW5tNXVSVXVHcG40b0h3dnRRa3VKeGRQNjlVcm5yZGhBQmdjVldEaXJJeDFkbjBaNXJHZlFtU2didGw5ZFFiaDNBbFJadUtnVmRRUUJv0gG0AUFVX3lxTE5BT1ZGNkwtb3l3RGtMM3hVamg0OEdyYXNQQ3VDbnkwRWx4YXE0a0VjSmszTkJ6eTd3eXZMcXVDamVMVV8xdEx5ZnVOYjNNR1ZNZG5wcl9HTUY0cXloSGpTWkZVeXloNmlZQ1ppU1hZNG84R3RqT2t2VWxtdDQ0UnN1T0gxWVYwTGx4Tk02YkVzTUR4dU0xall2NHNnZVJUdlo3WjVOeUhZM2pydU1FekVfVG1LcQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORU1ZSEw4bHRqUlFURXlJcF9RdVhnLWdUU2ZaRVYzSExFXy0zVHF4TFdoYk1wUVVLTWxVN2Z5Z2xNWndnNXRIck5VWmhYbGtoV3R4WGZ3dGUzek1LdkdGaW1tbFE5LXl1WTBMb2FMS1hUUW5XZE5hTlFKTG1ITXgtM2FBUXBFd1hzN1AtVVdzSnd5MmRFTF9KMGhFcldiQ3RYc1laWGZEUkNrYlZFM2pBMTg3b29kSkRxTmxWRkx0c2J2SXl0cWF6c1k1MTZxMGxjT29hem5xS2VxZkU4VnF2QXZYVWx3X2RoUkFDTk5XdUVHbExxYzY4NHZ2RWJCakE0OVIyNGZZQWdLenc?oc=5"
   ]
  },
  "kuyruk": [
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı</b>\n📍 Marmara Üniversitesi Rektörlüğü · İstanbul\n⏳ Son başvuru: <b>25 Aralık</b> (13 gün kaldı)\n🗓️ Yayın: 11 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı</b>\n📍 Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü · Çanakkale\n⏳ Son başvuru: <b>25 Aralık</b> (13 gün kaldı)\n🗓️ Yayın: 11 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Hazine ve Maliye Bakanlığı Sınav Duyurusu</b>\n📍 Ankara Maliye Bakanlığı Muhasebat Genel Müdürlüğü · Ankara\n⏳ Son başvuru: <b>8 Ocak</b> (27 gün kaldı)\n🗓️ Yayın: 11 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>MEB Duyurdu! Yurt Dışı Okullara 462 Öğretmen Ataması Yapılacak</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzBjRVVxWHBkNHlmOUR6aGl6enR6NGlUVlJNdlFhYlRDZTBvY3NaNnVWUTlseTBkSGh2SVlSQ1JyemdtQ0Uwb1h5NlVGNFhDNTgwZHQyeDU0N295SWdGb3o0UnM4U2hIZ0tOWGJHWGN0Zk1Ga044OEZZTkFMUmExUzQxaGZfWkQxVE9vOVp2NUtjemlF?oc=5\">Haberin devamı</a> · Kamudanhaber\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
   {
    "tur": "haber",
    "metin": "📰 <b>Emekliye yüzde 10,35, memura yüzde 8,29 zam! TCMB’den yeni ipucu: İşte Ocak 2027 için 3’lü hesap</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMTNVa2VHcDJDUl9uaWdYNTZXYmd4SzdBbV9NTktDaG5QMHg2T1NJSHo3MFA5dEIyamwwbjlIT25qV1JXR2xsb2tseFJLNGZfRGh6RVltdHZCaEo4MmxTU0EwOFRJUW96ZTJsZU5PUTZWVUhQYmtmODhKUERRRzZabXVKemF1M1gtV09mY2preUtZcXJSSnRNVGZDeFRGLVItckhJeXR2eTVyN2U1OTF6bnlxaU1vUVdTbEdKT1RseDJMcW40WnlUZzZEamxWakxQ0gHTAUFVX3lxTE93SVNTakNIOWNXNDJENldZNjN6N1ZQRFVhWGprQkR0LUVXdmlrcHo3NFNwdk9GaUFZbXdFdHhJN2V3T1RJeGNQclhFZkcwQXF0Tk5pN3JacF90ZFhPZzYyM0M1Y1BlcUxxSUNnZjNVNjlSNE5tV19WbG1HbGtlMUlOeEpBUnR5cXJhbmpWc2MxS0M1a0hsM19ZUXZKUHJMb2xVMnZWamJBaDEtX0Q4Q3pITWc1QTNfd0xRZWtfemRkUHpVVk8ta3hmeDRfVWQtY2YtNmM?oc=5\">Haberin devamı</a> · Sabah\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
@@ -920,19 +912,35 @@
   {
    "tur": "haber",
    "metin": "📰 <b>AYM: Nöbet tutan hemşireye izin ya da ücret verilmemesi hak ihlali</b>\n\nAnayasa Mahkemesi, nöbetine karşılık ne izin ne ücret alan bir hemşirenin mülkiyet hakkının ihlal edildiğine hükmetti ve yeniden yargılama istedi. Bölge mahkemesinin nöbet ücretini uzman hekimlerle sınırlayan yorumu kabul görmedi.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html\">Haberin devamı</a> · Resmî Gazete / Memurlar.net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı</b>\n📍 Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü · Ankara\n👔 Sağlık\n⏳ Son başvuru: <b>4 Ocak</b> (18 gün kaldı)\n🗓️ Yayın: 17 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı</b>\n📍 T.C. Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı · Ankara\n🗓️ Yayın: 17 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>KPSS 2026/2'de mezuniyetlere göre en çok alım yapılacak kadrolar</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEZxcXFQMndJZXpqYzE5d2VqN1VhOFlESjVSd1NMcjNJR0xCZnE0RlRyWXZoZklYLUZfZHdiWmxFeFFWRThOMHpjVVZMZXE0Y2JUd2xuLTRVeTZzaVZNVW5tNXVSVXVHcG40b0h3dnRRa3VKeGRQNjlVcm5yZGhBQmdjVldEaXJJeDFkbjBaNXJHZlFtU2didGw5ZFFiaDNBbFJadUtnVmRRUUJv0gG0AUFVX3lxTE5BT1ZGNkwtb3l3RGtMM3hVamg0OEdyYXNQQ3VDbnkwRWx4YXE0a0VjSmszTkJ6eTd3eXZMcXVDamVMVV8xdEx5ZnVOYjNNR1ZNZG5wcl9HTUY0cXloSGpTWkZVeXloNmlZQ1ppU1hZNG84R3RqT2t2VWxtdDQ0UnN1T0gxWVYwTGx4Tk02YkVzTUR4dU0xall2NHNnZVJUdlo3WjVOeUhZM2pydU1FekVfVG1LcQ?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Asgari ücret, emekliye refah payı, Bağ-Kur, 3600 ek gösterge ve staj mağdurları için kritik emeklilik düzenlem</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxORU1ZSEw4bHRqUlFURXlJcF9RdVhnLWdUU2ZaRVYzSExFXy0zVHF4TFdoYk1wUVVLTWxVN2Z5Z2xNWndnNXRIck5VWmhYbGtoV3R4WGZ3dGUzek1LdkdGaW1tbFE5LXl1WTBMb2FMS1hUUW5XZE5hTlFKTG1ITXgtM2FBUXBFd1hzN1AtVVdzSnd5MmRFTF9KMGhFcldiQ3RYc1laWGZEUkNrYlZFM2pBMTg3b29kSkRxTmxWRkx0c2J2SXl0cWF6c1k1MTZxMGxjT29hem5xS2VxZkU4VnF2QXZYVWx3X2RoUkFDTk5XdUVHbExxYzY4NHZ2RWJCakE0OVIyNGZZQWdLenc?oc=5\">Haberin devamı</a> · Yeni Şafak\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-17",
-  "gonderilen": 4,
-  "kamu": 3,
-  "akademik": 1,
-  "haber": 10,
+  "gonderilen": 8,
+  "kamu": 5,
+  "akademik": 5,
+  "haber": 12,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1797501109.236523,
- "son_calisma": "2026-12-17T12:51+03:00",
+ "son_kanal": 1797524383.065239,
+ "son_calisma": "2026-12-17T19:19+03:00",
  "sahip_x": "374577208810919338"
 }
