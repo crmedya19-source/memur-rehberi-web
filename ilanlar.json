@@ -1,8 +1,36 @@
 {
 "updated": "2026-12-17",
-"kontrol": "2026-12-17 12:52",
+"kontrol": "2026-12-17 13:30",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
+{
+"id": "2329463",
+"t": "Samsun Üniversitesi Öğretim Elemanı Alım İlanı",
+"k": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "SAMSUN",
+"d": "2026-12-17",
+"sb": "2026-12-31",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
+{
+"id": "2329458",
+"t": "Samsun Üniversitesi Öğretim Üyesi Alım İlanı",
+"k": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "SAMSUN",
+"d": "2026-12-17",
+"sb": "2027-01-01",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
 {
 "id": "2329288",
 "t": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
