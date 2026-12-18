@@ -715,7 +715,8 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEZxcXFQMndJZXpqYzE5d2VqN1VhOFlESjVSd1NMcjNJR0xCZnE0RlRyWXZoZklYLUZfZHdiWmxFeFFWRThOMHpjVVZMZXE0Y2JUd2xuLTRVeTZzaVZNVW5tNXVSVXVHcG40b0h3dnRRa3VKeGRQNjlVcm5yZGhBQmdjVldEaXJJeDFkbjBaNXJHZlFtU2didGw5ZFFiaDNBbFJadUtnVmRRUUJv0gG0AUFVX3lxTE5BT1ZGNkwtb3l3RGtMM3hVamg0OEdyYXNQQ3VDbnkwRWx4YXE0a0VjSmszTkJ6eTd3eXZMcXVDamVMVV8xdEx5ZnVOYjNNR1ZNZG5wcl9HTUY0cXloSGpTWkZVeXloNmlZQ1ppU1hZNG84R3RqT2t2VWxtdDQ0UnN1T0gxWVYwTGx4Tk02YkVzTUR4dU0xall2NHNnZVJUdlo3WjVOeUhZM2pydU1FekVfVG1LcQ?oc=5",
    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORU1ZSEw4bHRqUlFURXlJcF9RdVhnLWdUU2ZaRVYzSExFXy0zVHF4TFdoYk1wUVVLTWxVN2Z5Z2xNWndnNXRIck5VWmhYbGtoV3R4WGZ3dGUzek1LdkdGaW1tbFE5LXl1WTBMb2FMS1hUUW5XZE5hTlFKTG1ITXgtM2FBUXBFd1hzN1AtVVdzSnd5MmRFTF9KMGhFcldiQ3RYc1laWGZEUkNrYlZFM2pBMTg3b29kSkRxTmxWRkx0c2J2SXl0cWF6c1k1MTZxMGxjT29hem5xS2VxZkU4VnF2QXZYVWx3X2RoUkFDTk5XdUVHbExxYzY4NHZ2RWJCakE0OVIyNGZZQWdLenc?oc=5",
    "https://www.memurlar.net/haber/1187529/kpss-2026-2-tercihleri-basliyor-osym-kilavuzu-yayimladi.html",
-   "https://www.memurlar.net/haber/1187530/kpss-2026-2-de-mezuniyetlere-gore-en-cok-alim-yapilacak-kadrolar.html"
+   "https://www.memurlar.net/haber/1187530/kpss-2026-2-de-mezuniyetlere-gore-en-cok-alim-yapilacak-kadrolar.html",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT0ZIX1R6TGJYeG1YRFlEQ0lOeUFrR2l5c29MbUg5WFE5U1dSUkdzTDVFWlM2ZFpXSXBZZzNZRkpiUVZoVGhXcWw3RE5hNnN3MEF4Q0pqTTNtRGRaSjE5LUFpdnVGTlotaHdiT19TakExSU1lRk0yMzhlVnUyU2xOaFRvdU5LRkFsZnVxd2E1VGNJemdjMU0tOFBfUzRmVFRxODllMGMwUEs4UVBxSzRR?oc=5"
   ]
  },
  "kuyruk": [
@@ -938,6 +939,10 @@
   {
    "tur": "haber",
    "metin": "📰 <b>KPSS 2026/2'de mezuniyetlere göre en çok alım yapılacak kadrolar</b>\n\n3.778 kontenjanın 2.180'i lisans, 1.030'u ön lisans, 568'i ortaöğretim mezunlarına; en çok mühendis (816), hemşire (606), tekniker (494) ve destek personeli (370) alınacak. Tercihler 24 Aralık 23.59'a kadar ÖSYM AİS'ten yapılıyor.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1187530/kpss-2026-2-de-mezuniyetlere-gore-en-cok-alim-yapilacak-kadrolar.html\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNT0ZIX1R6TGJYeG1YRFlEQ0lOeUFrR2l5c29MbUg5WFE5U1dSUkdzTDVFWlM2ZFpXSXBZZzNZRkpiUVZoVGhXcWw3RE5hNnN3MEF4Q0pqTTNtRGRaSjE5LUFpdnVGTlotaHdiT19TakExSU1lRk0yMzhlVnUyU2xOaFRvdU5LRkFsZnVxd2E1VGNJemdjMU0tOFBfUzRmVFRxODllMGMwUEs4UVBxSzRR?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
@@ -946,11 +951,11 @@
   "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 0,
+  "haber": 1,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-18T02:54+03:00",
+ "son_calisma": "2026-12-18T07:14+03:00",
  "sahip_x": "374577208810919338"
 }
