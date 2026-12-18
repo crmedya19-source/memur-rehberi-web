@@ -1,8 +1,50 @@
 {
 "updated": "2026-12-18",
-"kontrol": "2026-12-18 10:22",
+"kontrol": "2026-12-18 13:01",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
+{
+"id": "2330586",
+"t": "Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı",
+"k": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "İSTANBUL",
+"d": "2026-12-18",
+"sb": "2027-01-02",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
+{
+"id": "2330543",
+"t": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı",
+"k": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
+"il": "İZMİR",
+"d": "2026-12-18",
+"sb": "",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
+{
+"id": "2330529",
+"t": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+"k": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+"il": "ANKARA",
+"d": "2026-12-18",
+"sb": "2027-01-15",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+"c": "kamu",
+"p": "",
+"x": 0,
+"e": "u"
+},
 {
 "id": "2330446",
 "t": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
