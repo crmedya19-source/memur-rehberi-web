@@ -737,22 +737,6 @@
  },
  "kuyruk": [
   {
-   "tur": "haber",
-   "metin": "📰 <b>📋 13 Aralık: Günün memur gündemi</b>\n\nAile ve Sosyal Hizmetler Bakanı Göktaş, bakanlığa 2027'de 7 bin personel atanacağını, ilk etapta 4 bin olacağını açıkladı. Tarım ve Orman Bakanlığı'nın 128 sözleşmeli personel başvurusu yarın açılıyor. 15 bin öğretmen adayının Akademi başvurusu 15 Aralık 16.00'da bitiyor.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1187081/bakan-goktas-duyurdu-2027-de-7-bin-personel-atamasi-yapilacak.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Tarım ve Orman Bakanlığı 128 sözleşmeli personel alacak: başvuru 14-20 Aralık</b>\n\nBakanlığın taşra birimlerine 4/B statüsünde veteriner hekim, ziraat mühendisi, avukat, büro ve destek personeli dahil 128 kişi alınacak. Mülakat yok, sıralama 2026 KPSS puanına göre; başvurular 14-20 Aralık'ta Kariyer Kapısı'ndan yapılıyor ve yalnızca bir il ile bir pozisyon seçilebiliyor.\n\n🔗 <a href=\"https://www.sabah.com.tr/memurlar/haberler/2026/12/13/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-il-ve-unvan-dagilimi-sabah-memurlarda\">Haberin devamı</a> · Sabah\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Süre Uzatımı İlanı ( İçişleri Bakanlığı )</b>\n📍 T.C. İçişleri Bakanlığı · Ankara\n⏳ Son başvuru: <b>18 Aralık</b> (4 gün kaldı)\n🗓️ Yayın: 12 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı</b>\n📍 TCDD İşletmesi Genel Müdürlüğü · Ankara\n⏳ Son başvuru: <b>18 Aralık</b> (4 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
    "tur": "ilan",
    "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı</b>\n📍 Cumhurbaşkanlığı Siber Güvenlik Başkanlığı · Ankara\n⏳ Son başvuru: <b>25 Aralık</b> (11 gün kaldı)\n🗓️ Yayın: 14 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
   },
@@ -972,14 +956,14 @@
  "offset": 575918231,
  "gun": {
   "t": "2026-12-19",
-  "gonderilen": 0,
+  "gonderilen": 4,
   "kamu": 0,
   "akademik": 0,
   "haber": 1,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 0,
- "son_calisma": "2026-12-19T03:08+03:00",
+ "son_kanal": 1797657245.69503,
+ "son_calisma": "2026-12-19T08:14+03:00",
  "sahip_x": "374577208810919338"
 }
