@@ -740,18 +740,6 @@
  },
  "kuyruk": [
   {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı</b>\n📍 Adalet Bakanlığı · Ankara\n👔 Adalet\n⏳ Son başvuru: <b>29 Aralık</b> (14 gün kaldı)\n🗓️ Yayın: 15 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>☀️ 15 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de (sayı 33461) memur haklarını doğrudan değiştiren düzenleme yok; Adli ve Önleme Aramaları Yönetmeliği değişikliği emniyet ve adalet personelini ilgilendirebilir. 15 bin sözleşmeli öğretmen atamasında tercih süreci sona eriyor. Ocak zammı için gözler aralık enflasyonunda.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.htm\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Öğretmen adayları dikkat: 15 bin atamada tercihler için son saatler, gözler sonuç ekranında</b>\n\n15 bin sözleşmeli öğretmen ataması için tercih süreci sona eriyor; adaylar tercihlerini kontrol edip sonuçların ilanını bekliyor.\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxPdGpVNXdaYU82dmRrNjZXdGktRERQTF82VHc1Z2MxLWwtNWZ3ZHVubl8yT1pXVjNvU1F6WUFIOVhxbDRzU0xhb1JxQzA3ZXJlSU5ISHpUQXhKdzdraGpYRWE4b2xxbEQ2ZVpKaTAxUTJZNWREODVIeVRlV0s2Rkp5VlhURlVYYjJaQkRESW42UVdzWk00RldOcV9WbHhpNDk5NTFYSWlCSHdKelZaSS1sSktFcS1VQzg2V1VYbFVHMWN6TUVoZTUxVmRVVVVwVTh4bUdsVjg0c2JnNm9VekE2UzdkTmU1RG5VUFFTcS1nSXRVX1hvMmlXVTFzVDdqOVBLSTM5VFBJLVVqdlFBdWNNQnh5NjEwZTJJdnBnMG53?oc=5\">Haberin devamı</a> · Yeni Şafak\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
    "tur": "haber",
    "metin": "📰 <b>Öğretmenlerin Mazerete Bağlı Yer Değiştirmesinde Eksik Hüküm İçin MEB’e Başvuru Yapıldı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWdscTIwaUctelhibWV4YmNYU1NyTXMtR240UndwQmNOcEJKWXRVOFBHTlhWX3RzWmFJd013UnByZ2RtU0o4U3NhT0cxUGRycmVFUlBfNjY5NDFDek4zbGxSR19DcWNnZkVaV0kwemN6UlJBNVpteVVVYlV3V1lmSjhHUGJtcWRDWkR1YVRiem15Z2VOeGFmNU9ydnF1UE84d2F5NU9wVkhZcmdIWjRfNWdlckU0UQ?oc=5\">Haberin devamı</a> · Kamudanhaber\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   },
@@ -939,14 +927,14 @@
  "offset": 575918231,
  "gun": {
   "t": "2026-12-19",
-  "gonderilen": 12,
+  "gonderilen": 16,
   "kamu": 0,
   "akademik": 0,
   "haber": 4,
-  "ozet": false
+  "ozet": true
  },
  "duraklat": false,
- "son_kanal": 1797694985.2072802,
- "son_calisma": "2026-12-19T18:43+03:00",
+ "son_kanal": 1797708089.2597425,
+ "son_calisma": "2026-12-19T22:21+03:00",
  "sahip_x": "374577208810919338"
 }
