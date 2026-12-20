@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-19",
-"kontrol": "2026-12-19 01:26",
+"updated": "2026-12-21",
+"kontrol": "2026-12-21 00:05",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1486,48 +1486,6 @@
 "p": "",
 "x": 0,
 "e": "u"
-},
-{
-"id": "2316169",
-"t": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
-"k": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-12-06",
-"sb": "2026-12-20",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2316165",
-"t": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-12-06",
-"sb": "2026-12-20",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2316154",
-"t": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ADANA",
-"d": "2026-12-06",
-"sb": "2026-12-20",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
 },
 {
 "id": "2316219",
