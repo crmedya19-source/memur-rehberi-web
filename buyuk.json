@@ -21,5 +21,36 @@
       "u": "https://www.saglik.gov.tr/",
       "e": "lou"
     }
-  ]
+  ],
+  "maas": {
+    "donem": "Temmuz–Aralık 2026",
+    "not": "Net görev aylığı, yaklaşık; aile yardımı ve kişisel durumlara göre değişir. Ocak 2027 zammıyla güncellenecek.",
+    "u": "https://www.hmb.gov.tr/",
+    "items": [
+      [
+        "En düşük memur maaşı",
+        70224
+      ],
+      [
+        "Memur (lisans, 9/1)",
+        73070
+      ],
+      [
+        "Teknisyen (lise, 11/1)",
+        75877
+      ],
+      [
+        "Öğretmen (1/4)",
+        83254
+      ],
+      [
+        "Hemşire (lisans, 5/1)",
+        84845
+      ],
+      [
+        "Polis memuru (8/1)",
+        92618
+      ]
+    ]
+  }
 }

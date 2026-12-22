@@ -1,0 +1,1686 @@
+{
+"updated": "2026-12-22",
+"not": "Sorular Memur Mevzuat için özgün olarak hazırlanmıştır; ÖSYM sorusu değildir.",
+"items": [
+{
+"id": "t001",
+"k": "tarih",
+"q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+"o": [
+"1 Kasım 1922",
+"29 Ekim 1923",
+"30 Ağustos 1922",
+"19 Mayıs 1919",
+"23 Nisan 1920"
+],
+"a": 4,
+"x": "TBMM 23 Nisan 1920’de Ankara’da açıldı. Bu gün Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır."
+},
+{
+"id": "t002",
+"k": "tarih",
+"q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+"o": [
+"23 Nisan 1920",
+"24 Temmuz 1923",
+"1 Kasım 1922",
+"29 Ekim 1923",
+"3 Mart 1924"
+],
+"a": 3,
+"x": "Cumhuriyet 29 Ekim 1923’te ilan edildi; Mustafa Kemal ilk cumhurbaşkanı seçildi."
+},
+{
+"id": "t003",
+"k": "tarih",
+"q": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+"o": [
+"10 Ağustos 1920",
+"3 Aralık 1920",
+"29 Ekim 1923",
+"11 Ekim 1922",
+"24 Temmuz 1923"
+],
+"a": 4,
+"x": "Lozan Antlaşması 24 Temmuz 1923’te imzalandı ve yeni Türk devleti uluslararası alanda tanındı."
+},
+{
+"id": "t004",
+"k": "tarih",
+"q": "Saltanat hangi tarihte kaldırılmıştır?",
+"o": [
+"29 Ekim 1923",
+"3 Mart 1924",
+"23 Nisan 1920",
+"17 Şubat 1926",
+"1 Kasım 1922"
+],
+"a": 4,
+"x": "TBMM 1 Kasım 1922’de saltanatı kaldırdı."
+},
+{
+"id": "t005",
+"k": "tarih",
+"q": "Halifeliğin kaldırıldığı gün çıkarılan ve eğitimi tek çatı altında toplayan kanun hangisidir?",
+"o": [
+"Türk Medeni Kanunu",
+"Kabotaj Kanunu",
+"Şapka Kanunu",
+"Soyadı Kanunu",
+"Tevhid-i Tedrisat Kanunu"
+],
+"a": 4,
+"x": "3 Mart 1924’te halifelik kaldırıldı; aynı gün Tevhid-i Tedrisat Kanunu ile eğitim birleştirildi."
+},
+{
+"id": "t006",
+"k": "tarih",
+"q": "Yeni Türk harflerinin kabulüne ilişkin kanun hangi yıl çıkarılmıştır?",
+"o": [
+"1926",
+"1928",
+"1931",
+"1924",
+"1934"
+],
+"a": 1,
+"x": "Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun 1 Kasım 1928’de kabul edildi."
+},
+{
+"id": "t007",
+"k": "tarih",
+"q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1926",
+"1934",
+"1937",
+"1930",
+"1928"
+],
+"a": 1,
+"x": "Soyadı Kanunu 21 Haziran 1934’te kabul edildi."
+},
+{
+"id": "t008",
+"k": "tarih",
+"q": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1946",
+"1926",
+"1923",
+"1934",
+"1930"
+],
+"a": 3,
+"x": "Kadınlar 1930’da belediye, 5 Aralık 1934’te milletvekili seçme ve seçilme hakkı kazandı."
+},
+{
+"id": "t009",
+"k": "tarih",
+"q": "Büyük Taarruz’un ardından Kurtuluş Savaşı’nın askerî safhasını sona erdiren ateşkes hangisidir?",
+"o": [
+"Mudanya Ateşkes Antlaşması",
+"Ankara Antlaşması",
+"Moskova Antlaşması",
+"Gümrü Antlaşması",
+"Mondros Ateşkes Antlaşması"
+],
+"a": 0,
+"x": "11 Ekim 1922’de imzalanan Mudanya Ateşkesi ile Kurtuluş Savaşı’nın askerî safhası sona erdi."
+},
+{
+"id": "t010",
+"k": "tarih",
+"q": "Mustafa Kemal’e Mareşal rütbesi ve Gazi unvanı hangi zaferden sonra verilmiştir?",
+"o": [
+"Büyük Taarruz",
+"Sakarya Meydan Muharebesi",
+"Kütahya-Eskişehir Muharebeleri",
+"I. İnönü Muharebesi",
+"II. İnönü Muharebesi"
+],
+"a": 1,
+"x": "Sakarya zaferinin ardından TBMM, 19 Eylül 1921’de Mustafa Kemal’e Mareşal rütbesi ve Gazi unvanı verdi."
+},
+{
+"id": "t011",
+"k": "tarih",
+"q": "Temsil Heyeti ilk kez hangi kongrede oluşturulmuştur?",
+"o": [
+"Erzurum Kongresi",
+"Sivas Kongresi",
+"Alaşehir Kongresi",
+"Balıkesir Kongresi",
+"Pozantı Kongresi"
+],
+"a": 0,
+"x": "Temsil Heyeti Erzurum Kongresi’nde seçildi, Sivas Kongresi’nde tüm yurdu temsil edecek şekilde genişletildi."
+},
+{
+"id": "t012",
+"k": "tarih",
+"q": "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi hangi belgede yer alır?",
+"o": [
+"Erzurum Kongresi kararları",
+"Havza Genelgesi",
+"Amasya Genelgesi",
+"Misak-ı Millî",
+"Teşkilat-ı Esasiye"
+],
+"a": 2,
+"x": "Amasya Genelgesi (22 Haziran 1919) Kurtuluş Savaşı’nın amacını, gerekçesini ve yöntemini ilk kez ortaya koydu."
+},
+{
+"id": "t013",
+"k": "tarih",
+"q": "Misak-ı Millî hangi meclis tarafından kabul edilmiştir?",
+"o": [
+"I. TBMM",
+"Âyan Meclisi",
+"Sivas Kongresi",
+"Son Osmanlı Mebusan Meclisi",
+"Erzurum Kongresi"
+],
+"a": 3,
+"x": "Misak-ı Millî 28 Ocak 1920’de son Osmanlı Mebusan Meclisi tarafından kabul edildi."
+},
+{
+"id": "t014",
+"k": "tarih",
+"q": "Türk karasularında taşımacılık hakkını Türk vatandaşlarına veren kanun hangisidir?",
+"o": [
+"Kabotaj Kanunu",
+"Aşar Vergisinin Kaldırılması",
+"Türk Ticaret Kanunu",
+"Teşvik-i Sanayi Kanunu",
+"Tevhid-i Tedrisat Kanunu"
+],
+"a": 0,
+"x": "1926 yılında çıkarılan Kabotaj Kanunu 1 Temmuz’da yürürlüğe girdi; bu gün Denizcilik ve Kabotaj Bayramı olarak kutlanır."
+},
+{
+"id": "t015",
+"k": "tarih",
+"q": "Türk Medeni Kanunu hangi ülkenin medeni kanunu örnek alınarak hazırlanmıştır?",
+"o": [
+"İsviçre",
+"İtalya",
+"Fransa",
+"Almanya",
+"İngiltere"
+],
+"a": 0,
+"x": "Türk Medeni Kanunu İsviçre Medeni Kanunu örnek alınarak hazırlandı ve 17 Şubat 1926’da kabul edildi."
+},
+{
+"id": "t016",
+"k": "tarih",
+"q": "İstanbul hangi padişah döneminde fethedilmiştir?",
+"o": [
+"Kanuni Sultan Süleyman",
+"I. Murat",
+"Yavuz Sultan Selim",
+"II. Mehmet (Fatih Sultan Mehmet)",
+"Yıldırım Bayezid"
+],
+"a": 3,
+"x": "İstanbul 1453’te II. Mehmet tarafından fethedildi."
+},
+{
+"id": "t017",
+"k": "tarih",
+"q": "1071 Malazgirt Meydan Muharebesi’nde Selçuklu ordusunun başında kim vardı?",
+"o": [
+"Sultan Sencer",
+"Çağrı Bey",
+"Alparslan",
+"Tuğrul Bey",
+"Melikşah"
+],
+"a": 2,
+"x": "Malazgirt Muharebesi’nde Sultan Alparslan Bizans’ı yendi ve Anadolu’nun kapıları Türklere açıldı."
+},
+{
+"id": "t018",
+"k": "tarih",
+"q": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+"o": [
+"III. Selim",
+"II. Mahmut",
+"Abdülmecid",
+"II. Abdülhamid",
+"Abdülaziz"
+],
+"a": 2,
+"x": "Tanzimat Fermanı 1839’da Sultan Abdülmecid döneminde ilan edildi."
+},
+{
+"id": "t019",
+"k": "tarih",
+"q": "Osmanlı Devleti’nin ilk anayasası olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?",
+"o": [
+"Abdülaziz",
+"Abdülmecid",
+"II. Abdülhamid",
+"V. Murat",
+"V. Mehmet Reşat"
+],
+"a": 2,
+"x": "Kanun-i Esasi 1876’da II. Abdülhamid döneminde ilan edildi; bununla I. Meşrutiyet başladı."
+},
+{
+"id": "t020",
+"k": "tarih",
+"q": "TBMM’nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+"o": [
+"Lozan Antlaşması",
+"Gümrü Antlaşması",
+"Ankara Antlaşması",
+"Moskova Antlaşması",
+"Kars Antlaşması"
+],
+"a": 1,
+"x": "Doğu Cephesi’ndeki zaferin ardından Ermenistan ile 3 Aralık 1920’de imzalanan Gümrü Antlaşması TBMM’nin ilk uluslararası antlaşmasıdır."
+},
+{
+"id": "t021",
+"k": "tarih",
+"q": "Egemenliğin kayıtsız şartsız millete ait olduğunu ilk kez belirten anayasa hangisidir?",
+"o": [
+"1924 Anayasası",
+"1921 Teşkilat-ı Esasiye Kanunu",
+"1876 Kanun-i Esasi",
+"1982 Anayasası",
+"1961 Anayasası"
+],
+"a": 1,
+"x": "1921 Teşkilat-ı Esasiye Kanunu millî egemenlik ilkesini ilk kez anayasal düzeyde açıkça kabul etti."
+},
+{
+"id": "t022",
+"k": "tarih",
+"q": "Cumhuriyet döneminin ilk muhalefet partisi hangisidir?",
+"o": [
+"Ahrar Fırkası",
+"Millî Kalkınma Partisi",
+"Terakkiperver Cumhuriyet Fırkası",
+"Demokrat Parti",
+"Serbest Cumhuriyet Fırkası"
+],
+"a": 2,
+"x": "Terakkiperver Cumhuriyet Fırkası 1924’te kurulan ilk muhalefet partisidir."
+},
+{
+"id": "t023",
+"k": "tarih",
+"q": "Laiklik ilkesi Anayasa’ya hangi yıl girmiştir?",
+"o": [
+"1937",
+"1924",
+"1934",
+"1928",
+"1961"
+],
+"a": 0,
+"x": "Laiklik, diğer Atatürk ilkeleriyle birlikte 5 Şubat 1937’de Anayasa’ya girdi."
+},
+{
+"id": "t024",
+"k": "tarih",
+"q": "Hatay hangi yıl Türkiye’ye katılmıştır?",
+"o": [
+"1939",
+"1923",
+"1926",
+"1936",
+"1945"
+],
+"a": 0,
+"x": "Hatay Meclisi’nin kararıyla Hatay 1939’da Türkiye’ye katıldı."
+},
+{
+"id": "t025",
+"k": "tarih",
+"q": "Türk Dil Kurumu hangi yıl kurulmuştur?",
+"o": [
+"1923",
+"1931",
+"1932",
+"1928",
+"1937"
+],
+"a": 2,
+"x": "Türk Dili Tetkik Cemiyeti adıyla 12 Temmuz 1932’de kuruldu; bugünkü adı Türk Dil Kurumu’dur."
+},
+{
+"id": "t026",
+"k": "tarih",
+"q": "Bilge Kağan, Kül Tigin ve Tonyukuk adına dikilen yazıtlar hangi Türk devletine aittir?",
+"o": [
+"Avarlar",
+"Karahanlılar",
+"Göktürkler (II. Göktürk Devleti)",
+"Uygurlar",
+"Hunlar"
+],
+"a": 2,
+"x": "Orhun Yazıtları II. Göktürk Devleti döneminden kalmıştır ve Türk adının geçtiği ilk Türkçe yazılı belgelerdendir."
+},
+{
+"id": "t027",
+"k": "tarih",
+"q": "Yerleşik hayata geçen ilk Türk devleti olarak kabul edilen devlet hangisidir?",
+"o": [
+"Hunlar",
+"Göktürkler",
+"Uygurlar",
+"Avarlar",
+"Hazarlar"
+],
+"a": 2,
+"x": "Uygurlar Manihaizm’in etkisiyle yerleşik hayata geçmiş, şehirler ve tapınaklar kurmuştur."
+},
+{
+"id": "t028",
+"k": "tarih",
+"q": "İslamiyet’i resmî din olarak kabul eden ilk Türk devleti hangisidir?",
+"o": [
+"Gazneliler",
+"Büyük Selçuklular",
+"Karahanlılar",
+"Tolunoğulları",
+"İhşidiler"
+],
+"a": 2,
+"x": "Karahanlılar Satuk Buğra Han döneminde İslamiyet’i kabul eden ilk Türk devletidir."
+},
+{
+"id": "t029",
+"k": "tarih",
+"q": "Büyük Selçuklu Devleti’nin kuruluşunu sağlayan 1040 tarihli savaş hangisidir?",
+"o": [
+"Miryokefalon Savaşı",
+"Malazgirt Savaşı",
+"Dandanakan Savaşı",
+"Pasinler Savaşı",
+"Katvan Savaşı"
+],
+"a": 2,
+"x": "Dandanakan’da Gaznelileri yenen Selçuklular devletlerini resmen kurdu."
+},
+{
+"id": "t030",
+"k": "tarih",
+"q": "İbrahim Müteferrika’nın ilk Türk matbaasını kurduğu dönem hangisidir?",
+"o": [
+"I. Meşrutiyet",
+"Tanzimat Dönemi",
+"Lale Devri",
+"Kuruluş Dönemi",
+"Duraklama Dönemi"
+],
+"a": 2,
+"x": "İlk Türk matbaası III. Ahmet’in saltanatına denk gelen Lale Devri’nde (1727) kuruldu."
+},
+{
+"id": "c001",
+"k": "cografya",
+"q": "Türkiye’nin en yüksek dağı hangisidir?",
+"o": [
+"Uludağ",
+"Süphan Dağı",
+"Erciyes Dağı",
+"Ağrı Dağı",
+"Kaçkar Dağı"
+],
+"a": 3,
+"x": "Ağrı Dağı yaklaşık 5.137 metre ile Türkiye’nin en yüksek dağıdır."
+},
+{
+"id": "c002",
+"k": "cografya",
+"q": "Türkiye’nin yüzölçümü en büyük gölü hangisidir?",
+"o": [
+"Atatürk Baraj Gölü",
+"Van Gölü",
+"Beyşehir Gölü",
+"Tuz Gölü",
+"Eğirdir Gölü"
+],
+"a": 1,
+"x": "Van Gölü Türkiye’nin en büyük gölüdür; suyu sodalıdır."
+},
+{
+"id": "c003",
+"k": "cografya",
+"q": "Tamamı Türkiye sınırları içinde olan en uzun akarsu hangisidir?",
+"o": [
+"Yeşilırmak",
+"Fırat",
+"Kızılırmak",
+"Dicle",
+"Sakarya"
+],
+"a": 2,
+"x": "Kızılırmak doğduğu ve döküldüğü yer Türkiye’de olan en uzun akarsudur."
+},
+{
+"id": "c004",
+"k": "cografya",
+"q": "Yüzölçümü en büyük ilimiz hangisidir?",
+"o": [
+"Konya",
+"Van",
+"Sivas",
+"Ankara",
+"Erzurum"
+],
+"a": 0,
+"x": "Konya yüzölçümü bakımından Türkiye’nin en büyük ilidir."
+},
+{
+"id": "c005",
+"k": "cografya",
+"q": "Her mevsim yağışlı iklim hangi bölgemizin kıyılarında görülür?",
+"o": [
+"Karadeniz",
+"İç Anadolu",
+"Güneydoğu Anadolu",
+"Ege",
+"Akdeniz"
+],
+"a": 0,
+"x": "Karadeniz ikliminde her mevsim yağış görülür; doğal bitki örtüsü ormandır."
+},
+{
+"id": "c006",
+"k": "cografya",
+"q": "Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
+"o": [
+"Tayga",
+"Çayır",
+"Bozkır",
+"Savan",
+"Maki"
+],
+"a": 4,
+"x": "Akdeniz ikliminde yazlar sıcak ve kurak geçer; doğal bitki örtüsü makidir."
+},
+{
+"id": "c007",
+"k": "cografya",
+"q": "Karasal iklimin görüldüğü İç Anadolu’nun doğal bitki örtüsü hangisidir?",
+"o": [
+"Garig",
+"Orman",
+"Tundra",
+"Bozkır (step)",
+"Maki"
+],
+"a": 3,
+"x": "Karasal iklimde yağışlar az olduğundan ilkbaharda yeşeren, yazın kuruyan bozkır görülür."
+},
+{
+"id": "c008",
+"k": "cografya",
+"q": "Türkiye kaç coğrafi bölgeye ayrılmıştır?",
+"o": [
+"6",
+"8",
+"9",
+"5",
+"7"
+],
+"a": 4,
+"x": "Türkiye 1941’deki Birinci Coğrafya Kongresi’nde yedi coğrafi bölgeye ayrıldı."
+},
+{
+"id": "c009",
+"k": "cografya",
+"q": "Türkiye’nin en kuzey ucu olan İnceburun hangi ildedir?",
+"o": [
+"Samsun",
+"Sinop",
+"Zonguldak",
+"Trabzon",
+"Kastamonu"
+],
+"a": 1,
+"x": "Türkiye’nin en kuzey noktası Sinop’taki İnceburun’dur."
+},
+{
+"id": "c010",
+"k": "cografya",
+"q": "Türkiye’nin en doğu ucu hangi ilimizdedir?",
+"o": [
+"Ağrı",
+"Hakkari",
+"Kars",
+"Van",
+"Iğdır"
+],
+"a": 4,
+"x": "Türkiye’nin en doğu noktası Iğdır’ın Aralık ilçesindedir."
+},
+{
+"id": "c011",
+"k": "cografya",
+"q": "Türkiye’nin kara sınırı bulunan komşu ülke sayısı kaçtır?",
+"o": [
+"6",
+"7",
+"8",
+"10",
+"9"
+],
+"a": 2,
+"x": "Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye ile kara sınırımız vardır."
+},
+{
+"id": "c012",
+"k": "cografya",
+"q": "İstanbul Boğazı hangi iki denizi birbirine bağlar?",
+"o": [
+"Ege Denizi ile Akdeniz",
+"Karadeniz ile Marmara Denizi",
+"Akdeniz ile Marmara Denizi",
+"Marmara Denizi ile Ege Denizi",
+"Karadeniz ile Ege Denizi"
+],
+"a": 1,
+"x": "İstanbul Boğazı Karadeniz’i Marmara’ya, Çanakkale Boğazı Marmara’yı Ege’ye bağlar."
+},
+{
+"id": "c013",
+"k": "cografya",
+"q": "Çay tarımının en yoğun yapıldığı ilimiz hangisidir?",
+"o": [
+"Trabzon",
+"Ordu",
+"Artvin",
+"Rize",
+"Giresun"
+],
+"a": 3,
+"x": "Çay bol yağış ve asitli toprak ister; üretimin büyük bölümü Rize’de yapılır."
+},
+{
+"id": "c014",
+"k": "cografya",
+"q": "Harran Ovası hangi ilimizdedir?",
+"o": [
+"Adıyaman",
+"Diyarbakır",
+"Gaziantep",
+"Şanlıurfa",
+"Mardin"
+],
+"a": 3,
+"x": "Harran Ovası Şanlıurfa’dadır ve GAP sulamasıyla pamuk üretiminin önemli merkezi olmuştur."
+},
+{
+"id": "c015",
+"k": "cografya",
+"q": "Atatürk Barajı hangi akarsu üzerine kurulmuştur?",
+"o": [
+"Seyhan",
+"Ceyhan",
+"Fırat",
+"Kızılırmak",
+"Dicle"
+],
+"a": 2,
+"x": "Atatürk Barajı Fırat Nehri üzerindedir ve GAP’ın en büyük barajıdır."
+},
+{
+"id": "c016",
+"k": "cografya",
+"q": "Peribacalarıyla tanınan Kapadokya bölgesinin merkezi sayılan il hangisidir?",
+"o": [
+"Kırşehir",
+"Nevşehir",
+"Kayseri",
+"Niğde",
+"Aksaray"
+],
+"a": 1,
+"x": "Peribacaları volkanik tüflerin rüzgâr ve akarsularla aşınmasıyla oluşmuştur; en bilinenleri Nevşehir’dedir."
+},
+{
+"id": "c017",
+"k": "cografya",
+"q": "Pamukkale travertenleri hangi ilimizdedir?",
+"o": [
+"Burdur",
+"Aydın",
+"Denizli",
+"Muğla",
+"Afyonkarahisar"
+],
+"a": 2,
+"x": "Pamukkale travertenleri kireçli sıcak su kaynaklarının çökelmesiyle oluşmuştur ve Denizli’dedir."
+},
+{
+"id": "c018",
+"k": "cografya",
+"q": "Türkiye’nin ikinci büyük gölü olan ve tuz üretimiyle bilinen göl hangisidir?",
+"o": [
+"Tuz Gölü",
+"Salda Gölü",
+"Van Gölü",
+"Burdur Gölü",
+"Acıgöl"
+],
+"a": 0,
+"x": "Tuz Gölü İç Anadolu’dadır; Türkiye’nin tuz ihtiyacının önemli bölümünü karşılar."
+},
+{
+"id": "c019",
+"k": "cografya",
+"q": "Türkiye’de yıllık yağış miktarı en fazla olan il hangisidir?",
+"o": [
+"Rize",
+"Muğla",
+"Antalya",
+"Trabzon",
+"Artvin"
+],
+"a": 0,
+"x": "Doğu Karadeniz’de dağların denize paralel uzanması nedeniyle en fazla yağış Rize’ye düşer."
+},
+{
+"id": "c020",
+"k": "cografya",
+"q": "Nüfus yoğunluğunun en az olduğu coğrafi bölgemiz hangisidir?",
+"o": [
+"Güneydoğu Anadolu",
+"Doğu Anadolu",
+"İç Anadolu",
+"Karadeniz",
+"Ege"
+],
+"a": 1,
+"x": "Engebeli arazi ve sert iklim nedeniyle Doğu Anadolu’nun nüfus yoğunluğu en düşüktür."
+},
+{
+"id": "c021",
+"k": "cografya",
+"q": "Türkiye dünya rezervlerinde hangi madende birinci sıradadır?",
+"o": [
+"Demir",
+"Krom",
+"Bor",
+"Kömür",
+"Bakır"
+],
+"a": 2,
+"x": "Türkiye dünya bor rezervlerinin büyük bölümüne sahiptir."
+},
+{
+"id": "c022",
+"k": "cografya",
+"q": "Kaçkar Dağları hangi bölgemizdedir?",
+"o": [
+"Doğu Anadolu",
+"Akdeniz",
+"İç Anadolu",
+"Marmara",
+"Karadeniz"
+],
+"a": 4,
+"x": "Kaçkar Dağları Doğu Karadeniz’de, Rize ve Artvin arasında uzanır."
+},
+{
+"id": "c023",
+"k": "cografya",
+"q": "Keban Barajı hangi ilimizdedir?",
+"o": [
+"Diyarbakır",
+"Malatya",
+"Elazığ",
+"Adıyaman",
+"Şanlıurfa"
+],
+"a": 2,
+"x": "Keban Barajı Fırat Nehri üzerinde, Elazığ’dadır."
+},
+{
+"id": "c024",
+"k": "cografya",
+"q": "Fındık üretiminde öne çıkan iller hangi bölgededir?",
+"o": [
+"Akdeniz",
+"İç Anadolu",
+"Ege",
+"Karadeniz",
+"Marmara"
+],
+"a": 3,
+"x": "Fındık üretiminin büyük bölümü Ordu, Giresun ve Samsun gibi Karadeniz illerinde yapılır."
+},
+{
+"id": "c025",
+"k": "cografya",
+"q": "Nüfusu en kalabalık ilimiz hangisidir?",
+"o": [
+"İstanbul",
+"İzmir",
+"Antalya",
+"Bursa",
+"Ankara"
+],
+"a": 0,
+"x": "İstanbul Türkiye’nin en kalabalık ilidir."
+},
+{
+"id": "v001",
+"k": "vatandaslik",
+"q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+"o": [
+"650",
+"600",
+"450",
+"550",
+"500"
+],
+"a": 1,
+"x": "Anayasa’ya göre TBMM 600 milletvekilinden oluşur."
+},
+{
+"id": "v002",
+"k": "vatandaslik",
+"q": "TBMM ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?",
+"o": [
+"6",
+"7",
+"5",
+"3",
+"4"
+],
+"a": 2,
+"x": "2017 Anayasa değişikliğiyle TBMM ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı gün yapılır."
+},
+{
+"id": "v003",
+"k": "vatandaslik",
+"q": "Milletvekili seçilebilmek için en az kaç yaşında olmak gerekir?",
+"o": [
+"21",
+"35",
+"25",
+"18",
+"30"
+],
+"a": 3,
+"x": "2017 değişikliğiyle milletvekili seçilme yaşı 18’e indirildi."
+},
+{
+"id": "v004",
+"k": "vatandaslik",
+"q": "Bir kişi en fazla kaç kez Cumhurbaşkanı seçilebilir?",
+"o": [
+"4",
+"1",
+"3",
+"Sınır yoktur",
+"2"
+],
+"a": 4,
+"x": "Cumhurbaşkanının görev süresi beş yıldır; bir kişi en fazla iki defa seçilebilir."
+},
+{
+"id": "v005",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanı adayı olabilmek için en az kaç yaşında olmak gerekir?",
+"o": [
+"40",
+"50",
+"35",
+"30",
+"45"
+],
+"a": 0,
+"x": "Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından seçilir."
+},
+{
+"id": "v006",
+"k": "vatandaslik",
+"q": "Anayasa’nın ilk üç maddesinin değiştirilemeyeceğini hangi madde düzenler?",
+"o": [
+"2. madde",
+"4. madde",
+"10. madde",
+"5. madde",
+"175. madde"
+],
+"a": 1,
+"x": "Anayasa’nın 4. maddesine göre ilk üç maddenin değiştirilmesi teklif dahi edilemez."
+},
+{
+"id": "v007",
+"k": "vatandaslik",
+"q": "Anayasa Mahkemesi kaç üyeden oluşur?",
+"o": [
+"11",
+"13",
+"21",
+"17",
+"15"
+],
+"a": 4,
+"x": "2017 değişikliğiyle askerî yargı kaldırıldı ve Anayasa Mahkemesi’nin üye sayısı 15 oldu."
+},
+{
+"id": "v008",
+"k": "vatandaslik",
+"q": "Hâkimler ve Savcılar Kurulu kaç üyeden oluşur?",
+"o": [
+"13",
+"11",
+"15",
+"7",
+"22"
+],
+"a": 0,
+"x": "Hâkimler ve Savcılar Kurulu 13 üyeden oluşur."
+},
+{
+"id": "v009",
+"k": "vatandaslik",
+"q": "Kanun teklif etme yetkisi kime aittir?",
+"o": [
+"Danıştaya",
+"Milletvekillerine",
+"Cumhurbaşkanına",
+"Bakanlara",
+"Anayasa Mahkemesine"
+],
+"a": 1,
+"x": "2017 değişikliğinden sonra kanun teklif etme yetkisi yalnızca milletvekillerine aittir."
+},
+{
+"id": "v010",
+"k": "vatandaslik",
+"q": "Merkezî yönetim bütçe kanun teklifini TBMM’ye kim sunar?",
+"o": [
+"TBMM Başkanı",
+"Hazine ve Maliye Bakanı",
+"Plan ve Bütçe Komisyonu",
+"Cumhurbaşkanı",
+"Sayıştay Başkanı"
+],
+"a": 3,
+"x": "Cumhurbaşkanı bütçe kanun teklifini mali yılbaşından en az 75 gün önce TBMM’ye sunar."
+},
+{
+"id": "v011",
+"k": "vatandaslik",
+"q": "Seçimlerin genel yönetim ve denetimini yapan kurum hangisidir?",
+"o": [
+"Anayasa Mahkemesi",
+"İçişleri Bakanlığı",
+"Sayıştay",
+"Yüksek Seçim Kurulu",
+"Danıştay"
+],
+"a": 3,
+"x": "Seçimlerin başlamasından bitimine kadar genel yönetim ve denetimi Yüksek Seçim Kurulu yapar."
+},
+{
+"id": "v012",
+"k": "vatandaslik",
+"q": "Kamu kaynaklarını TBMM adına denetleyen kurum hangisidir?",
+"o": [
+"Yargıtay",
+"Devlet Denetleme Kurulu",
+"Danıştay",
+"Sayıştay",
+"Kamu Denetçiliği Kurumu"
+],
+"a": 3,
+"x": "Sayıştay, kamu idarelerinin gelir, gider ve mallarını TBMM adına denetler."
+},
+{
+"id": "v013",
+"k": "vatandaslik",
+"q": "Kamu Denetçiliği Kurumu (Ombudsmanlık) hangi kuruma bağlıdır?",
+"o": [
+"Cumhurbaşkanlığı",
+"TBMM Başkanlığı",
+"Adalet Bakanlığı",
+"Anayasa Mahkemesi",
+"Danıştay"
+],
+"a": 1,
+"x": "Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlı olarak kurulmuştur."
+},
+{
+"id": "v014",
+"k": "vatandaslik",
+"q": "Eğitim ve öğrenim hakkı Anayasa’da hangi grupta yer alır?",
+"o": [
+"Olağanüstü haller",
+"Sosyal ve ekonomik haklar",
+"Kişinin hakları",
+"Siyasi haklar",
+"Usul güvenceleri"
+],
+"a": 1,
+"x": "Eğitim ve öğrenim hakkı Anayasa’nın “Sosyal ve Ekonomik Haklar ve Ödevler” bölümündedir."
+},
+{
+"id": "v015",
+"k": "vatandaslik",
+"q": "Dilekçe hakkı Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Siyasi haklar ve ödevler",
+"Yürütme",
+"Sosyal ve ekonomik haklar",
+"Kişinin hakları ve ödevleri",
+"Yasama"
+],
+"a": 0,
+"x": "Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı “Siyasi Haklar ve Ödevler” bölümündedir."
+},
+{
+"id": "v016",
+"k": "vatandaslik",
+"q": "Türkiye’de seçmen olabilmek için kaç yaşını doldurmak gerekir?",
+"o": [
+"21",
+"20",
+"16",
+"18",
+"19"
+],
+"a": 3,
+"x": "On sekiz yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir."
+},
+{
+"id": "v017",
+"k": "vatandaslik",
+"q": "Aşağıdakilerden hangisi mahallî idare değildir?",
+"o": [
+"Belediye",
+"İl özel idaresi",
+"Kaymakamlık",
+"Büyükşehir belediyesi",
+"Köy"
+],
+"a": 2,
+"x": "Kaymakamlık merkezî yönetimin taşra teşkilatıdır; mahallî idareler il özel idaresi, belediye ve köydür."
+},
+{
+"id": "v018",
+"k": "vatandaslik",
+"q": "İlde devletin ve hükümetin temsilcisi kimdir?",
+"o": [
+"Vali",
+"Belediye başkanı",
+"İl genel meclisi başkanı",
+"Kaymakam",
+"Emniyet müdürü"
+],
+"a": 0,
+"x": "İl İdaresi Kanunu’na göre vali ilde devletin ve hükümetin temsilcisidir."
+},
+{
+"id": "v019",
+"k": "vatandaslik",
+"q": "İdari yargının en üst mercii hangisidir?",
+"o": [
+"Danıştay",
+"Anayasa Mahkemesi",
+"Yargıtay",
+"Uyuşmazlık Mahkemesi",
+"Sayıştay"
+],
+"a": 0,
+"x": "Danıştay idari mahkemelerce verilen kararların son inceleme merciidir."
+},
+{
+"id": "v020",
+"k": "vatandaslik",
+"q": "Adli yargının en üst mercii hangisidir?",
+"o": [
+"Bölge adliye mahkemesi",
+"Anayasa Mahkemesi",
+"Danıştay",
+"Yargıtay",
+"Sayıştay"
+],
+"a": 3,
+"x": "Yargıtay adliye mahkemelerince verilen kararların son inceleme merciidir."
+},
+{
+"id": "v021",
+"k": "vatandaslik",
+"q": "Adli ve idari yargı arasındaki görev uyuşmazlıklarını hangi mahkeme çözer?",
+"o": [
+"Anayasa Mahkemesi",
+"Uyuşmazlık Mahkemesi",
+"Yargıtay",
+"Danıştay",
+"Yüce Divan"
+],
+"a": 1,
+"x": "Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözer."
+},
+{
+"id": "v022",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanı TBMM’nin kabul ettiği kanunları kaç gün içinde yayımlar?",
+"o": [
+"10",
+"15",
+"45",
+"30",
+"7"
+],
+"a": 1,
+"x": "Cumhurbaşkanı kabul edilen kanunları 15 gün içinde yayımlar ya da yeniden görüşülmek üzere TBMM’ye geri gönderir."
+},
+{
+"id": "v023",
+"k": "vatandaslik",
+"q": "Olağanüstü hâl bir defada en fazla ne kadar süre için ilan edilebilir?",
+"o": [
+"2 yıl",
+"1 yıl",
+"6 ay",
+"1 ay",
+"3 ay"
+],
+"a": 2,
+"x": "Olağanüstü hâl süresi altı ayı geçemez; TBMM her defasında en fazla dört ay uzatabilir."
+},
+{
+"id": "v024",
+"k": "vatandaslik",
+"q": "Millî Güvenlik Kurulu’na kim başkanlık eder?",
+"o": [
+"Cumhurbaşkanı",
+"TBMM Başkanı",
+"Millî Savunma Bakanı",
+"İçişleri Bakanı",
+"Genelkurmay Başkanı"
+],
+"a": 0,
+"x": "Millî Güvenlik Kurulu Cumhurbaşkanının başkanlığında toplanır."
+},
+{
+"id": "v025",
+"k": "vatandaslik",
+"q": "Türkiye Cumhuriyeti’nin başkenti Anayasa’nın hangi maddesinde belirtilmiştir?",
+"o": [
+"5. madde",
+"4. madde",
+"1. madde",
+"2. madde",
+"3. madde"
+],
+"a": 4,
+"x": "3. madde devletin bütünlüğünü, resmî dilini, bayrağını, millî marşını ve başkentini düzenler."
+},
+{
+"id": "t001",
+"k": "turkce",
+"q": "“Kitapçı” sözcüğündeki “-çı” eki hangi türdendir?",
+"o": [
+"Çoğul eki",
+"Çekim eki",
+"Yapım eki",
+"İyelik eki",
+"Hâl eki"
+],
+"a": 2,
+"x": "“-cı/-çı” eki yeni bir anlamda sözcük türettiği için yapım ekidir."
+},
+{
+"id": "t002",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uymaz?",
+"o": [
+"toprak",
+"masa",
+"okul",
+"çocuk",
+"kitap"
+],
+"a": 4,
+"x": "“Kitap” sözcüğünde ince “i” ünlüsünden sonra kalın “a” ünlüsü gelir; bu yüzden büyük ünlü uyumuna uymaz."
+},
+{
+"id": "t003",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz benzeşmesi (sertleşme) vardır?",
+"o": [
+"kapıda",
+"bahçede",
+"evde",
+"sokakta",
+"okulda"
+],
+"a": 3,
+"x": "“Sokak + da” birleşiminde sert “k”den sonra gelen “d” sertleşip “t” olmuştur."
+},
+{
+"id": "t004",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz yumuşaması vardır?",
+"o": [
+"kitabı",
+"kalemi",
+"defteri",
+"masayı",
+"evi"
+],
+"a": 0,
+"x": "“Kitap + ı” birleşiminde sözcük sonundaki “p”, ünlüyle başlayan ek alınca “b”ye dönüşmüştür."
+},
+{
+"id": "t005",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünlü düşmesi vardır?",
+"o": [
+"gözü",
+"eli",
+"başı",
+"ağzı",
+"kolu"
+],
+"a": 3,
+"x": "“Ağız” sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki “ı” düşmüştür: ağzı."
+},
+{
+"id": "t006",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi isim cümlesidir?",
+"o": [
+"Kapıyı yavaşça kapattı.",
+"Ali eve geldi.",
+"Kitabı dün okudum.",
+"Hava bugün çok güzel.",
+"Yarın yola çıkacağız."
+],
+"a": 3,
+"x": "Yüklemi isim soylu sözcük olan cümleler isim cümlesidir; “güzel” bir sıfattır."
+},
+{
+"id": "t007",
+"k": "turkce",
+"q": "“Cevap” sözcüğünün eş anlamlısı hangisidir?",
+"o": [
+"Karar",
+"Soru",
+"Sonuç",
+"Yanıt",
+"Görüş"
+],
+"a": 3,
+"x": "“Cevap” ve “yanıt” aynı anlamı taşır."
+},
+{
+"id": "t008",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+"o": [
+"herkez",
+"herkes",
+"yalnış",
+"eşortman",
+"şöför"
+],
+"a": 1,
+"x": "Doğru yazımlar: herkes, yanlış, şoför, eşofman."
+},
+{
+"id": "t009",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde “de” bağlaç olarak kullanılmıştır?",
+"o": [
+"Okulda tören var.",
+"Bahçede oynuyorlar.",
+"Sınıfta sessizlik vardı.",
+"Evde kimse yok.",
+"Ben de geleceğim."
+],
+"a": 4,
+"x": "Bağlaç olan “de” ayrı yazılır ve cümleden çıkarılınca anlam daralır; diğerlerinde “-de” hâl ekidir."
+},
+{
+"id": "t010",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde yazım yanlışı vardır?",
+"o": [
+"Hazır mısın?",
+"Gelecekmisin?",
+"Okudun mu?",
+"Bitti mi?",
+"Geliyor musun?"
+],
+"a": 1,
+"x": "Soru eki “mi” her zaman ayrı yazılır: “Gelecek misin?”"
+},
+{
+"id": "t011",
+"k": "turkce",
+"q": "“Eve koşarak geldi.” cümlesinde “koşarak” sözcüğü hangi türdendir?",
+"o": [
+"İsim-fiil",
+"Zarf-fiil (bağ-fiil)",
+"Çekimli fiil",
+"Sıfat-fiil",
+"Edat"
+],
+"a": 1,
+"x": "“-arak/-erek” eki fiilden zarf-fiil yapar; “koşarak” geliş biçimini bildirir."
+},
+{
+"id": "t012",
+"k": "turkce",
+"q": "“Gelen misafirler salona geçti.” cümlesinde “gelen” sözcüğü hangi türdendir?",
+"o": [
+"Zamir",
+"İsim-fiil",
+"Zarf-fiil",
+"Çekimli fiil",
+"Sıfat-fiil"
+],
+"a": 4,
+"x": "“-en/-an” eki fiilden sıfat-fiil yapar; “gelen” sözcüğü “misafirler”i niteler."
+},
+{
+"id": "t013",
+"k": "turkce",
+"q": "“Kitap okumak insanı geliştirir.” cümlesinde isim-fiil hangisidir?",
+"o": [
+"geliştirir",
+"kitap",
+"okumak",
+"Hiçbiri",
+"insanı"
+],
+"a": 2,
+"x": "“-mak/-mek” eki fiilden isim-fiil yapar."
+},
+{
+"id": "t014",
+"k": "turkce",
+"q": "“Etekleri zil çalmak” deyiminin anlamı nedir?",
+"o": [
+"Çok kızmak",
+"Çok utanmak",
+"Çok sevinmek",
+"Çok korkmak",
+"Çok yorulmak"
+],
+"a": 2,
+"x": "“Etekleri zil çalmak” büyük bir sevinç içinde olmak anlamına gelir."
+},
+{
+"id": "t015",
+"k": "turkce",
+"q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi anlatır?",
+"o": [
+"Küçük birikimler zamanla büyük sonuç verir.",
+"Acele işe şeytan karışır.",
+"Her işin bir zamanı vardır.",
+"Su uyur, düşman uyumaz.",
+"Komşu komşunun külüne muhtaçtır."
+],
+"a": 0,
+"x": "Atasözü azar azar biriken şeylerin zamanla büyük bir varlığa dönüşeceğini anlatır."
+},
+{
+"id": "t016",
+"k": "turkce",
+"q": "“Soğuk” sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+"o": [
+"Bu sabah hava çok soğuk.",
+"Bize karşı çok soğuk davrandı.",
+"Buzdolabından soğuk bir içecek aldı.",
+"Soğuk su içme, hasta olursun.",
+"Kışın evler soğuk olur."
+],
+"a": 1,
+"x": "“Soğuk davranmak” ilgisiz, sevimsiz davranmak anlamında mecazdır."
+},
+{
+"id": "t017",
+"k": "turkce",
+"q": "“Gözlükçü” sözcüğünün kökü hangisidir?",
+"o": [
+"-lük",
+"gözlükçü",
+"gö",
+"göz",
+"gözlük"
+],
+"a": 3,
+"x": "Sözcük “göz + lük + çü” şeklinde ayrılır; kök “göz”dür."
+},
+{
+"id": "t018",
+"k": "turkce",
+"q": "“Kitaplar” sözcüğündeki “-lar” eki hangi türdendir?",
+"o": [
+"Çekim eki",
+"Bağlaç",
+"Edat",
+"Kök",
+"Yapım eki"
+],
+"a": 0,
+"x": "Çoğul eki sözcüğün anlamını değiştirmez, çekim ekidir."
+},
+{
+"id": "t019",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz türemesi vardır?",
+"o": [
+"ağzı",
+"evi",
+"okulu",
+"hakkı",
+"kitabı"
+],
+"a": 3,
+"x": "“Hak” sözcüğü ünlüyle başlayan ek alınca sondaki “k” ikizleşir: hakkı."
+},
+{
+"id": "t020",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi “büyük” sözcüğünün zıt anlamlısıdır?",
+"o": [
+"küçük",
+"kocaman",
+"uzun",
+"geniş",
+"iri"
+],
+"a": 0,
+"x": "“Büyük” sözcüğünün zıt anlamlısı “küçük”tür."
+},
+{
+"id": "m001",
+"k": "matematik",
+"q": "3/4 + 1/8 işleminin sonucu kaçtır?",
+"o": [
+"1/2",
+"7/8",
+"1",
+"4/12",
+"5/8"
+],
+"a": 1,
+"x": "3/4 = 6/8 olduğundan 6/8 + 1/8 = 7/8."
+},
+{
+"id": "m002",
+"k": "matematik",
+"q": "240 sayısının %15’i kaçtır?",
+"o": [
+"40",
+"24",
+"48",
+"30",
+"36"
+],
+"a": 4,
+"x": "240 × 15 / 100 = 36."
+},
+{
+"id": "m003",
+"k": "matematik",
+"q": "2⁵ kaçtır?",
+"o": [
+"16",
+"10",
+"32",
+"64",
+"25"
+],
+"a": 2,
+"x": "2 × 2 × 2 × 2 × 2 = 32."
+},
+{
+"id": "m004",
+"k": "matematik",
+"q": "12 işçi bir işi 10 günde bitiriyor. Aynı hızda çalışan 15 işçi bu işi kaç günde bitirir?",
+"o": [
+"6",
+"9",
+"7",
+"8",
+"12"
+],
+"a": 3,
+"x": "İş miktarı 12 × 10 = 120 işçi-gündür; 120 / 15 = 8 gün."
+},
+{
+"id": "m005",
+"k": "matematik",
+"q": "Bir sayının 3 katının 5 fazlası 29’dur. Bu sayı kaçtır?",
+"o": [
+"8",
+"9",
+"6",
+"7",
+"10"
+],
+"a": 0,
+"x": "3x + 5 = 29 ise 3x = 24 ve x = 8."
+},
+{
+"id": "m006",
+"k": "matematik",
+"q": "Ardışık üç tek sayının toplamı 45’tir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"21",
+"15",
+"19",
+"13",
+"17"
+],
+"a": 4,
+"x": "Ortadaki sayı 45 / 3 = 15’tir; sayılar 13, 15 ve 17’dir."
+},
+{
+"id": "m007",
+"k": "matematik",
+"q": "70, 80 ve 90 sayılarının aritmetik ortalaması kaçtır?",
+"o": [
+"82",
+"80",
+"75",
+"78",
+"85"
+],
+"a": 1,
+"x": "(70 + 80 + 90) / 3 = 240 / 3 = 80."
+},
+{
+"id": "m008",
+"k": "matematik",
+"q": "1’den 20’ye kadar olan doğal sayıların toplamı kaçtır?",
+"o": [
+"220",
+"210",
+"190",
+"200",
+"400"
+],
+"a": 1,
+"x": "n(n + 1) / 2 formülüyle 20 × 21 / 2 = 210."
+},
+{
+"id": "m009",
+"k": "matematik",
+"q": "Saatte 60 km hızla giden bir araç 150 km’yi kaç saatte gider?",
+"o": [
+"3,5",
+"2,5",
+"3",
+"1,5",
+"2"
+],
+"a": 1,
+"x": "Süre = yol / hız = 150 / 60 = 2,5 saat."
+},
+{
+"id": "m010",
+"k": "matematik",
+"q": "Fiyatı önce %20 artırılan bir ürün, sonra %20 indirimle satılıyor. Son fiyat ilk fiyata göre nasıl değişmiştir?",
+"o": [
+"%10 azalmıştır",
+"%4 azalmıştır",
+"%2 azalmıştır",
+"Değişmemiştir",
+"%4 artmıştır"
+],
+"a": 1,
+"x": "100 TL → %20 zamla 120 TL → %20 indirimle 96 TL. Fiyat %4 azalmıştır."
+},
+{
+"id": "m011",
+"k": "matematik",
+"q": "x + 2y = 10 ve x − y = 1 ise x · y kaçtır?",
+"o": [
+"8",
+"12",
+"15",
+"10",
+"18"
+],
+"a": 1,
+"x": "İkinci denklemden x = y + 1; yerine yazınca 3y + 1 = 10, y = 3 ve x = 4. Çarpım 12."
+},
+{
+"id": "m012",
+"k": "matematik",
+"q": "4 ile 6’nın en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"6",
+"12",
+"24",
+"2",
+"18"
+],
+"a": 1,
+"x": "4’ün katları 4, 8, 12…; 6’nın katları 6, 12…; ortak en küçük kat 12’dir."
+},
+{
+"id": "m013",
+"k": "matematik",
+"q": "18 ile 24’ün en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"4",
+"2",
+"12",
+"3",
+"6"
+],
+"a": 4,
+"x": "18 = 2 · 3², 24 = 2³ · 3; ortak çarpanlar 2 · 3 = 6."
+},
+{
+"id": "m014",
+"k": "matematik",
+"q": "√144 kaçtır?",
+"o": [
+"12",
+"13",
+"11",
+"14",
+"72"
+],
+"a": 0,
+"x": "12 × 12 = 144 olduğundan √144 = 12."
+},
+{
+"id": "m015",
+"k": "matematik",
+"q": "Kenar uzunlukları 8 cm ve 5 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"26",
+"13",
+"30",
+"40",
+"45"
+],
+"a": 3,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 8 × 5 = 40 cm²."
+},
+{
+"id": "m016",
+"k": "matematik",
+"q": "Yarıçapı 7 cm olan dairenin çevresi kaç cm’dir? (π = 22/7 alınız)",
+"o": [
+"88",
+"22",
+"154",
+"49",
+"44"
+],
+"a": 4,
+"x": "Çevre = 2πr = 2 × 22/7 × 7 = 44 cm."
+},
+{
+"id": "m017",
+"k": "matematik",
+"q": "Ali 12, babası 40 yaşındadır. Kaç yıl sonra babanın yaşı Ali’nin yaşının 2 katı olur?",
+"o": [
+"20",
+"14",
+"16",
+"12",
+"8"
+],
+"a": 2,
+"x": "40 + t = 2(12 + t) ⇒ 40 + t = 24 + 2t ⇒ t = 16."
+},
+{
+"id": "m018",
+"k": "matematik",
+"q": "0,25 × 0,4 işleminin sonucu kaçtır?",
+"o": [
+"0,01",
+"0,025",
+"1",
+"0,1",
+"0,65"
+],
+"a": 3,
+"x": "25 × 4 = 100; virgülden sonra toplam 3 basamak olduğundan sonuç 0,100 = 0,1."
+},
+{
+"id": "m019",
+"k": "matematik",
+"q": "Bir sayının %30’u 45 ise bu sayı kaçtır?",
+"o": [
+"180",
+"135",
+"150",
+"120",
+"90"
+],
+"a": 2,
+"x": "x × 30 / 100 = 45 ⇒ x = 45 × 100 / 30 = 150."
+},
+{
+"id": "m020",
+"k": "matematik",
+"q": "Saat tam 3.00’te akrep ile yelkovan arasındaki dar açı kaç derecedir?",
+"o": [
+"60",
+"75",
+"90",
+"120",
+"45"
+],
+"a": 2,
+"x": "Kadranda her saat aralığı 30°’dir; 3 aralık 3 × 30 = 90°."
+}
+]
+}
