@@ -24,11 +24,11 @@
   ],
   "maas": {
     "donem": "Temmuz–Aralık 2026",
-    "not": "Net görev aylığı, yaklaşık; aile yardımı ve kişisel durumlara göre değişir. Ocak 2027 zammıyla güncellenecek.",
+    "not": "Haberlerdeki örnek hesaplardır; çoğu aile yardımı dahildir (eşi çalışmayan, 2 çocuklu). Bekâr ve yeni başlayan memurun maaşı daha düşük olur; kesin tutar kadroya, dereceye ve kuruma göre değişir. Ocak 2027 zammıyla güncellenecek.",
     "u": "https://www.hmb.gov.tr/",
     "items": [
       [
-        "En düşük memur maaşı",
+        "En düşük memur maaşı (evli, 2 çocuklu)",
         70224
       ],
       [
