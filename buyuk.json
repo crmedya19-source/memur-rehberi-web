@@ -1,56 +1,66 @@
 {
-  "updated": "2026-12-22",
-  "items": [
-    {
-      "id": "kpss-2026-2",
-      "t": "KPSS-2026/2 merkezi atama",
-      "k": "ÖSYM",
-      "a": "102 kurum, toplam 3.778 kontenjan: lise 568, ön lisans 1.030, lisans 2.180. Tercihler ÖSYM AİS üzerinden, en fazla 30 tercih.",
-      "sb": "2026-12-24",
-      "h": "2026-12-24",
-      "u": "https://www.osym.gov.tr/",
-      "e": "lou"
-    },
-    {
-      "id": "saglik-38bin",
-      "t": "Sağlık Bakanlığı 38.000 personel alımı",
-      "k": "Sağlık Bakanlığı",
-      "a": "29.061 sözleşmeli personel (KPSS ile) ve 8.939 sürekli işçi (İŞKUR ile) alınacak. Tercih kılavuzu ve başvuru tarihleri henüz açıklanmadı.",
-      "sb": "",
-      "h": "2027-03-31",
-      "u": "https://www.saglik.gov.tr/",
-      "e": "lou"
-    }
-  ],
-  "maas": {
-    "donem": "Temmuz–Aralık 2026",
-    "not": "Haberlerdeki örnek hesaplardır; çoğu aile yardımı dahildir (eşi çalışmayan, 2 çocuklu). Bekâr ve yeni başlayan memurun maaşı daha düşük olur; kesin tutar kadroya, dereceye ve kuruma göre değişir. Ocak 2027 zammıyla güncellenecek.",
-    "u": "https://www.hmb.gov.tr/",
-    "items": [
-      [
-        "En düşük memur maaşı (evli, 2 çocuklu)",
-        70224
-      ],
-      [
-        "Memur (lisans, 9/1)",
-        73070
-      ],
-      [
-        "Teknisyen (lise, 11/1)",
-        75877
-      ],
-      [
-        "Öğretmen (1/4)",
-        83254
-      ],
-      [
-        "Hemşire (lisans, 5/1)",
-        84845
-      ],
-      [
-        "Polis memuru (8/1)",
-        92618
-      ]
-    ]
+ "updated": "2026-12-22",
+ "items": [
+  {
+   "id": "kpss-2026-2",
+   "t": "KPSS-2026/2 merkezi atama",
+   "k": "ÖSYM",
+   "a": "102 kurum, toplam 3.778 kontenjan: lise 568, ön lisans 1.030, lisans 2.180. Tercihler ÖSYM AİS üzerinden, en fazla 30 tercih.",
+   "sb": "2026-12-24",
+   "h": "2026-12-24",
+   "u": "https://www.osym.gov.tr/",
+   "e": "lou"
+  },
+  {
+   "id": "saglik-8939-isci",
+   "t": "Sağlık Bakanlığı 8.939 sürekli işçi",
+   "k": "Sağlık Bakanlığı · İŞKUR",
+   "a": "7.209 temizlik görevlisi, 874 silahsız güvenlik görevlisi, 856 hastane klinik destek elemanı. Başvurular 22–28 Aralık’ta İŞKUR e-Şube’den; yalnızca 1 iş yeri ve 1 meslek seçilebilir.",
+   "sb": "2026-12-28",
+   "h": "2026-12-28",
+   "u": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
+   "e": "lou"
+  },
+  {
+   "id": "saglik-38bin",
+   "t": "Sağlık Bakanlığı 38.000 personel alımı",
+   "k": "Sağlık Bakanlığı",
+   "a": "29.061 sözleşmeli personel KPSS puanıyla alınacak; takvim için Bakanlık ve ÖSYM duyurularını takip et. 8.939 sürekli işçi başvuruları İŞKUR’da başladı.",
+   "sb": "",
+   "h": "2027-03-31",
+   "u": "https://www.saglik.gov.tr/",
+   "e": "lou"
   }
+ ],
+ "maas": {
+  "donem": "Temmuz–Aralık 2026",
+  "not": "Haberlerdeki örnek hesaplardır; çoğu aile yardımı dahildir (eşi çalışmayan, 2 çocuklu). Bekâr ve yeni başlayan memurun maaşı daha düşük olur; kesin tutar kadroya, dereceye ve kuruma göre değişir. Ocak 2027 zammıyla güncellenecek.",
+  "u": "https://www.hmb.gov.tr/",
+  "items": [
+   [
+    "En düşük memur maaşı (evli, 2 çocuklu)",
+    70224
+   ],
+   [
+    "Memur (lisans, 9/1)",
+    73070
+   ],
+   [
+    "Teknisyen (lise, 11/1)",
+    75877
+   ],
+   [
+    "Öğretmen (1/4)",
+    83254
+   ],
+   [
+    "Hemşire (lisans, 5/1)",
+    84845
+   ],
+   [
+    "Polis memuru (8/1)",
+    92618
+   ]
+  ]
+ }
 }
