@@ -3767,6 +3767,2890 @@
 ],
 "a": 3,
 "x": "100 TL → %40 zamla 140 TL → %40 indirimle 84 TL; fark %16."
+},
+{
+"id": "t061",
+"k": "tarih",
+"q": "Tarihte bilinen ilk Türk devleti hangisidir?",
+"o": [
+"Hazar Devleti",
+"Uygur Devleti",
+"Asya Hun Devleti",
+"Avar Devleti",
+"Göktürk Devleti"
+],
+"a": 2,
+"x": "Asya (Büyük) Hun Devleti bilinen ilk Türk devletidir."
+},
+{
+"id": "t062",
+"k": "tarih",
+"q": "Orduda onlu sistemi ilk kez uygulayan Türk hükümdarı kimdir?",
+"o": [
+"Attila",
+"Alparslan",
+"Bilge Kağan",
+"Mete Han",
+"Bumin Kağan"
+],
+"a": 3,
+"x": "Asya Hun hükümdarı Mete Han orduyu onluk, yüzlük, binlik ve onbinlik birliklere ayırdı."
+},
+{
+"id": "t063",
+"k": "tarih",
+"q": "Kavimler Göçü hangi yıl başlamıştır?",
+"o": [
+"1071",
+"395",
+"375",
+"751",
+"1453"
+],
+"a": 2,
+"x": "Hunların batıya ilerlemesiyle 375’te Kavimler Göçü başladı."
+},
+{
+"id": "t064",
+"k": "tarih",
+"q": "Avrupa Hun Devleti’nin en ünlü hükümdarı kimdir?",
+"o": [
+"Attila",
+"Bilge Kağan",
+"Kürşad",
+"Teoman",
+"Mete Han"
+],
+"a": 0,
+"x": "Attila döneminde Avrupa Hun Devleti en geniş sınırlarına ulaştı."
+},
+{
+"id": "t065",
+"k": "tarih",
+"q": "Türklerin İslamiyet’e geçişini hızlandıran 751 tarihli savaş hangisidir?",
+"o": [
+"Pasinler Savaşı",
+"Dandanakan Savaşı",
+"Katvan Savaşı",
+"Malazgirt Savaşı",
+"Talas Savaşı"
+],
+"a": 4,
+"x": "Talas Savaşı’nda Türkler Çinlilere karşı Abbasileri destekledi; Türk-Arap yakınlaşması İslamiyet’e geçişi hızlandırdı."
+},
+{
+"id": "t066",
+"k": "tarih",
+"q": "Kutadgu Bilig adlı eserin yazarı kimdir?",
+"o": [
+"Edip Ahmet Yükneki",
+"Ahmet Yesevi",
+"Yusuf Has Hacib",
+"Nizamülmülk",
+"Kaşgarlı Mahmud"
+],
+"a": 2,
+"x": "Kutadgu Bilig Karahanlılar döneminde Yusuf Has Hacib tarafından yazıldı."
+},
+{
+"id": "t067",
+"k": "tarih",
+"q": "Divanü Lügati’t-Türk adlı eserin yazarı kimdir?",
+"o": [
+"Edip Ahmet Yükneki",
+"Ahmet Yesevi",
+"Farabi",
+"Kaşgarlı Mahmud",
+"Yusuf Has Hacib"
+],
+"a": 3,
+"x": "Divanü Lügati’t-Türk, Türkçenin Arapça kadar zengin olduğunu göstermek için Kaşgarlı Mahmud tarafından yazıldı."
+},
+{
+"id": "t068",
+"k": "tarih",
+"q": "Atabetü’l-Hakayık adlı eserin yazarı kimdir?",
+"o": [
+"Yunus Emre",
+"Yusuf Has Hacib",
+"Ahmet Yesevi",
+"Edip Ahmet Yükneki",
+"Kaşgarlı Mahmud"
+],
+"a": 3,
+"x": "Atabetü’l-Hakayık Karahanlılar döneminde Edip Ahmet Yükneki tarafından yazılan öğüt kitabıdır."
+},
+{
+"id": "t069",
+"k": "tarih",
+"q": "Divan-ı Hikmet adlı eser kime aittir?",
+"o": [
+"Kaşgarlı Mahmud",
+"Yunus Emre",
+"Mevlana",
+"Ahmet Yesevi",
+"Hacı Bektaş-ı Veli"
+],
+"a": 3,
+"x": "Divan-ı Hikmet Ahmet Yesevi’nin hikmetlerinden oluşur."
+},
+{
+"id": "t070",
+"k": "tarih",
+"q": "Siyasetname adlı devlet yönetimi kitabını yazan Selçuklu veziri kimdir?",
+"o": [
+"Yusuf Has Hacib",
+"Ömer Hayyam",
+"Nizamülmülk",
+"Gazali",
+"Kaşgarlı Mahmud"
+],
+"a": 2,
+"x": "Siyasetname Büyük Selçuklu veziri Nizamülmülk tarafından Melikşah’a sunuldu."
+},
+{
+"id": "t071",
+"k": "tarih",
+"q": "Nizamiye Medreseleri hangi devlet döneminde kurulmuştur?",
+"o": [
+"Osmanlı Devleti",
+"Karahanlılar",
+"Gazneliler",
+"Büyük Selçuklu Devleti",
+"Anadolu Selçuklu Devleti"
+],
+"a": 3,
+"x": "Nizamiye Medreseleri vezir Nizamülmülk tarafından Büyük Selçuklu döneminde kuruldu."
+},
+{
+"id": "t072",
+"k": "tarih",
+"q": "Anadolu’nun Türk yurdu olduğunu kesinleştiren 1176 tarihli savaş hangisidir?",
+"o": [
+"Dandanakan Savaşı",
+"Pasinler Savaşı",
+"Miryokefalon Savaşı",
+"Malazgirt Savaşı",
+"Kösedağ Savaşı"
+],
+"a": 2,
+"x": "Türkiye Selçuklu Sultanı II. Kılıçarslan Miryokefalon’da Bizans’ı yendi."
+},
+{
+"id": "t073",
+"k": "tarih",
+"q": "Anadolu Selçuklu Devleti’nin Moğollara yenildiği 1243 tarihli savaş hangisidir?",
+"o": [
+"Ankara Savaşı",
+"Yassıçimen Savaşı",
+"Malazgirt Savaşı",
+"Kösedağ Savaşı",
+"Miryokefalon Savaşı"
+],
+"a": 3,
+"x": "Kösedağ yenilgisiyle Anadolu Selçuklu Devleti Moğol egemenliğine girdi."
+},
+{
+"id": "t074",
+"k": "tarih",
+"q": "Erzurum merkezli kurulan ilk dönem Türk beyliği hangisidir?",
+"o": [
+"Çaka Beyliği",
+"Mengücekliler",
+"Saltuklular",
+"Artuklular",
+"Danişmentliler"
+],
+"a": 2,
+"x": "Saltuklular Malazgirt sonrası Erzurum çevresinde kuruldu."
+},
+{
+"id": "t075",
+"k": "tarih",
+"q": "Osmanlı Devleti’nin ilk medresesi hangi şehirde açılmıştır?",
+"o": [
+"Söğüt",
+"İznik",
+"Bursa",
+"İstanbul",
+"Edirne"
+],
+"a": 1,
+"x": "İlk Osmanlı medresesi Orhan Bey döneminde İznik’te açıldı."
+},
+{
+"id": "t076",
+"k": "tarih",
+"q": "Yeniçeri Ocağı hangi padişah döneminde kurulmuştur?",
+"o": [
+"Yıldırım Bayezid",
+"I. Murat",
+"Fatih Sultan Mehmet",
+"II. Murat",
+"Orhan Bey"
+],
+"a": 1,
+"x": "Devşirme sistemi ve Yeniçeri Ocağı I. Murat döneminde kuruldu."
+},
+{
+"id": "t077",
+"k": "tarih",
+"q": "1396 Niğbolu Savaşı’nı kazanan Osmanlı padişahı kimdir?",
+"o": [
+"Orhan Bey",
+"I. Murat",
+"II. Murat",
+"Yıldırım Bayezid",
+"Çelebi Mehmet"
+],
+"a": 3,
+"x": "Yıldırım Bayezid Niğbolu’da Haçlı ordusunu yendi."
+},
+{
+"id": "t078",
+"k": "tarih",
+"q": "1444 Varna Savaşı hangi padişah döneminde yapılmıştır?",
+"o": [
+"Fatih Sultan Mehmet",
+"II. Murat",
+"Yıldırım Bayezid",
+"Çelebi Mehmet",
+"I. Murat"
+],
+"a": 1,
+"x": "II. Murat Varna’da Haçlı ordusunu yendi."
+},
+{
+"id": "t079",
+"k": "tarih",
+"q": "1514 Çaldıran Savaşı kimler arasında yapılmıştır?",
+"o": [
+"Kanuni ile Şah Tahmasb",
+"II. Bayezid ile Cem Sultan",
+"Yavuz Sultan Selim ile Şah İsmail",
+"Fatih ile Uzun Hasan",
+"Yıldırım Bayezid ile Timur"
+],
+"a": 2,
+"x": "Çaldıran’da Yavuz Sultan Selim Safevi hükümdarı Şah İsmail’i yendi."
+},
+{
+"id": "t080",
+"k": "tarih",
+"q": "Osmanlı’nın Viyana’yı ilk kez kuşattığı yıl hangisidir?",
+"o": [
+"1683",
+"1526",
+"1529",
+"1453",
+"1699"
+],
+"a": 2,
+"x": "Kanuni Sultan Süleyman 1529’da Viyana’yı ilk kez kuşattı."
+},
+{
+"id": "t081",
+"k": "tarih",
+"q": "1683’teki II. Viyana Kuşatması’nda Osmanlı ordusunun komutanı kimdir?",
+"o": [
+"Merzifonlu Kara Mustafa Paşa",
+"Nevşehirli Damat İbrahim Paşa",
+"Köprülü Mehmet Paşa",
+"Sokullu Mehmet Paşa",
+"Kemankeş Mustafa Paşa"
+],
+"a": 0,
+"x": "II. Viyana Kuşatması Merzifonlu Kara Mustafa Paşa komutasında yapıldı ve başarısız oldu."
+},
+{
+"id": "t082",
+"k": "tarih",
+"q": "Kırım’ın Osmanlı’dan ayrılarak bağımsız olduğu 1774 tarihli antlaşma hangisidir?",
+"o": [
+"Belgrat Antlaşması",
+"Karlofça Antlaşması",
+"Yaş Antlaşması",
+"Pasarofça Antlaşması",
+"Küçük Kaynarca Antlaşması"
+],
+"a": 4,
+"x": "Küçük Kaynarca Antlaşması ile Kırım bağımsız oldu; bu, Kırım’ın kaybının ilk adımıdır."
+},
+{
+"id": "t083",
+"k": "tarih",
+"q": "Nizam-ı Cedit ordusunu kuran padişah kimdir?",
+"o": [
+"III. Ahmet",
+"II. Mahmut",
+"Abdülmecid",
+"I. Abdülhamid",
+"III. Selim"
+],
+"a": 4,
+"x": "III. Selim yeni düzen anlamına gelen Nizam-ı Cedit ıslahatlarını yaptı."
+},
+{
+"id": "t084",
+"k": "tarih",
+"q": "Yeniçeri Ocağı hangi padişah döneminde kaldırılmıştır?",
+"o": [
+"II. Abdülhamid",
+"II. Mahmut",
+"Abdülaziz",
+"Abdülmecid",
+"III. Selim"
+],
+"a": 1,
+"x": "Yeniçeri Ocağı 1826’da II. Mahmut tarafından kaldırıldı (Vaka-i Hayriye)."
+},
+{
+"id": "t085",
+"k": "tarih",
+"q": "Islahat Fermanı hangi yıl ilan edilmiştir?",
+"o": [
+"1839",
+"1876",
+"1826",
+"1908",
+"1856"
+],
+"a": 4,
+"x": "Islahat Fermanı 1856’da Abdülmecid döneminde ilan edildi."
+},
+{
+"id": "t086",
+"k": "tarih",
+"q": "Osmanlı Devleti’nin ilk resmî gazetesi hangisidir?",
+"o": [
+"Tasvir-i Efkâr",
+"Muhbir",
+"Takvim-i Vekayi",
+"Tercüman-ı Ahval",
+"Ceride-i Havadis"
+],
+"a": 2,
+"x": "Takvim-i Vekayi 1831’de II. Mahmut döneminde yayımlandı."
+},
+{
+"id": "t087",
+"k": "tarih",
+"q": "İlk özel Türk gazetesi hangisidir?",
+"o": [
+"Tercüman-ı Ahval",
+"Ceride-i Havadis",
+"Hürriyet",
+"Tasvir-i Efkâr",
+"Takvim-i Vekayi"
+],
+"a": 0,
+"x": "Tercüman-ı Ahval 1860’ta Agâh Efendi ve Şinasi tarafından çıkarıldı."
+},
+{
+"id": "t088",
+"k": "tarih",
+"q": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+"o": [
+"1913",
+"1876",
+"1839",
+"1908",
+"1909"
+],
+"a": 3,
+"x": "II. Meşrutiyet 1908’de ilan edildi ve Kanun-i Esasi yeniden yürürlüğe girdi."
+},
+{
+"id": "t089",
+"k": "tarih",
+"q": "1909’da çıkan ve Hareket Ordusu tarafından bastırılan ayaklanma hangisidir?",
+"o": [
+"Şeyh Said İsyanı",
+"31 Mart Olayı",
+"Patrona Halil İsyanı",
+"Kabakçı Mustafa İsyanı",
+"Menemen Olayı"
+],
+"a": 1,
+"x": "31 Mart Olayı Selanik’ten gelen Hareket Ordusu tarafından bastırıldı."
+},
+{
+"id": "t090",
+"k": "tarih",
+"q": "Trablusgarp Savaşı Osmanlı Devleti ile hangi devlet arasında yapılmıştır?",
+"o": [
+"İngiltere",
+"Yunanistan",
+"İtalya",
+"Fransa",
+"Rusya"
+],
+"a": 2,
+"x": "1911’de başlayan Trablusgarp Savaşı İtalya ile yapıldı."
+},
+{
+"id": "t091",
+"k": "tarih",
+"q": "Çanakkale Deniz Savaşları’nda kazanılan zaferin tarihi hangisidir?",
+"o": [
+"9 Eylül 1922",
+"29 Ekim 1915",
+"18 Mart 1915",
+"25 Nisan 1915",
+"30 Ağustos 1922"
+],
+"a": 2,
+"x": "18 Mart 1915’te İtilaf donanması Çanakkale Boğazı’nı geçemedi."
+},
+{
+"id": "t092",
+"k": "tarih",
+"q": "Osmanlı Devleti I. Dünya Savaşı’na hangi grupta katılmıştır?",
+"o": [
+"Tarafsız devletler",
+"İttifak Devletleri",
+"Balkan Antantı",
+"İtilaf Devletleri",
+"Milletler Cemiyeti"
+],
+"a": 1,
+"x": "Osmanlı Devleti Almanya ve Avusturya-Macaristan’ın yanında İttifak Devletleri grubunda savaşa girdi."
+},
+{
+"id": "t093",
+"k": "tarih",
+"q": "Sarıkamış Harekâtı I. Dünya Savaşı’nın hangi cephesinde yapılmıştır?",
+"o": [
+"Kanal Cephesi",
+"Çanakkale Cephesi",
+"Irak Cephesi",
+"Suriye-Filistin Cephesi",
+"Kafkas Cephesi"
+],
+"a": 4,
+"x": "Sarıkamış Harekâtı Kafkas Cephesi’nde Ruslara karşı yapıldı."
+},
+{
+"id": "t094",
+"k": "tarih",
+"q": "Kut’ül-Amare Zaferi I. Dünya Savaşı’nın hangi cephesinde kazanılmıştır?",
+"o": [
+"Kafkas Cephesi",
+"Irak Cephesi",
+"Kanal Cephesi",
+"Hicaz Cephesi",
+"Çanakkale Cephesi"
+],
+"a": 1,
+"x": "1916’da Irak Cephesi’nde İngilizlere karşı Kut’ül-Amare Zaferi kazanıldı."
+},
+{
+"id": "t095",
+"k": "tarih",
+"q": "I. Dünya Savaşı sonunda Wilson İlkeleri’ni yayımlayan ülke hangisidir?",
+"o": [
+"İngiltere",
+"Fransa",
+"Rusya",
+"İtalya",
+"ABD"
+],
+"a": 4,
+"x": "Wilson İlkeleri ABD Başkanı Woodrow Wilson tarafından 1918’de açıklandı."
+},
+{
+"id": "t096",
+"k": "tarih",
+"q": "İzmir’in işgali sırasında düşmana ilk kurşunu atan gazeteci kimdir?",
+"o": [
+"Hasan Tahsin",
+"Mehmet Âkif",
+"Falih Rıfkı",
+"Yunus Nadi",
+"Halide Edip"
+],
+"a": 0,
+"x": "Hasan Tahsin 15 Mayıs 1919’da İzmir’e çıkan Yunan askerlerine ilk kurşunu attı."
+},
+{
+"id": "t097",
+"k": "tarih",
+"q": "Mustafa Kemal Atatürk hangi şehirde doğmuştur?",
+"o": [
+"İstanbul",
+"Selanik",
+"Edirne",
+"Ankara",
+"Manastır"
+],
+"a": 1,
+"x": "Mustafa Kemal 1881’de Selanik’te doğdu."
+},
+{
+"id": "t098",
+"k": "tarih",
+"q": "Fatih Sultan Mehmet’in İstanbul’u fethettiği yıl hangisidir?",
+"o": [
+"1299",
+"1517",
+"1453",
+"1402",
+"1529"
+],
+"a": 2,
+"x": "İstanbul 29 Mayıs 1453’te fethedildi."
+},
+{
+"id": "t099",
+"k": "tarih",
+"q": "Osmanlı Devleti’nin kurucusu kimdir?",
+"o": [
+"Ertuğrul Gazi",
+"Osman Bey",
+"I. Murat",
+"Orhan Bey",
+"Süleyman Şah"
+],
+"a": 1,
+"x": "Osmanlı Devleti’ne adını veren kurucusu Osman Bey’dir."
+},
+{
+"id": "c051",
+"k": "cografya",
+"q": "Türkiye’den doğan ve toplam uzunluğu en fazla olan akarsu hangisidir?",
+"o": [
+"Sakarya",
+"Kızılırmak",
+"Dicle",
+"Yeşilırmak",
+"Fırat"
+],
+"a": 4,
+"x": "Fırat Türkiye’de doğar, Suriye ve Irak’tan geçerek Basra Körfezi’ne ulaşır."
+},
+{
+"id": "c052",
+"k": "cografya",
+"q": "Seyhan Barajı hangi ilimizdedir?",
+"o": [
+"Adana",
+"Osmaniye",
+"Mersin",
+"Kahramanmaraş",
+"Hatay"
+],
+"a": 0,
+"x": "Seyhan Barajı Adana’dadır."
+},
+{
+"id": "c053",
+"k": "cografya",
+"q": "Akarsuların denize ulaşamadığı havzalara ne ad verilir?",
+"o": [
+"Kapalı havza",
+"Delta",
+"Haliç",
+"Açık havza",
+"Kanyon"
+],
+"a": 0,
+"x": "Denize ulaşamayan akarsuların oluşturduğu havzalar kapalı havzadır; Konya Havzası buna örnektir."
+},
+{
+"id": "c054",
+"k": "cografya",
+"q": "Aşağıdakilerden hangisi tektonik bir göldür?",
+"o": [
+"Abant Gölü",
+"Nemrut Krater Gölü",
+"Tortum Gölü",
+"Burdur Gölü",
+"Van Gölü"
+],
+"a": 3,
+"x": "Burdur Gölü yer kabuğu hareketleriyle oluşmuş tektonik bir göldür."
+},
+{
+"id": "c055",
+"k": "cografya",
+"q": "Nemrut Krater Gölü hangi ilimizdedir?",
+"o": [
+"Bitlis",
+"Adıyaman",
+"Ağrı",
+"Muş",
+"Van"
+],
+"a": 0,
+"x": "Nemrut Krater Gölü Bitlis’in Tatvan ilçesindedir; volkanik bir göldür."
+},
+{
+"id": "c056",
+"k": "cografya",
+"q": "Heyelan sonucu oluşmuş set gölüne örnek hangisidir?",
+"o": [
+"Tortum Gölü",
+"Tuz Gölü",
+"Van Gölü",
+"Eğirdir Gölü",
+"Burdur Gölü"
+],
+"a": 0,
+"x": "Tortum Gölü (Erzurum) heyelan setiyle oluşmuştur."
+},
+{
+"id": "c057",
+"k": "cografya",
+"q": "Orman alanlarının en geniş olduğu bölgemiz hangisidir?",
+"o": [
+"Doğu Anadolu",
+"Karadeniz",
+"Güneydoğu Anadolu",
+"Ege",
+"İç Anadolu"
+],
+"a": 1,
+"x": "Her mevsim yağış alan Karadeniz Bölgesi ormanlarla kaplıdır."
+},
+{
+"id": "c058",
+"k": "cografya",
+"q": "Nüfus yoğunluğu en fazla olan bölgemiz hangisidir?",
+"o": [
+"Marmara",
+"Karadeniz",
+"İç Anadolu",
+"Ege",
+"Akdeniz"
+],
+"a": 0,
+"x": "Sanayi ve ticaretin geliştiği Marmara Bölgesi en yoğun nüfuslu bölgedir."
+},
+{
+"id": "c059",
+"k": "cografya",
+"q": "Türkiye’nin en batı ucu hangi ilimizdedir?",
+"o": [
+"İzmir",
+"Balıkesir",
+"Edirne",
+"Kırklareli",
+"Çanakkale"
+],
+"a": 4,
+"x": "En batı noktası Gökçeada’daki Avlaka Burnu’dur; Gökçeada Çanakkale’ye bağlıdır."
+},
+{
+"id": "c060",
+"k": "cografya",
+"q": "Türkiye’nin en güney ucu hangi ilimizdedir?",
+"o": [
+"Hatay",
+"Kilis",
+"Mersin",
+"Antalya",
+"Gaziantep"
+],
+"a": 0,
+"x": "Türkiye’nin en güney noktası Hatay’ın Yayladağı ilçesindedir."
+},
+{
+"id": "c061",
+"k": "cografya",
+"q": "Türkiye’nin en uzun kara sınırı hangi ülkeyledir?",
+"o": [
+"Gürcistan",
+"Irak",
+"Suriye",
+"Yunanistan",
+"İran"
+],
+"a": 2,
+"x": "Suriye sınırı yaklaşık 900 km ile en uzun kara sınırımızdır."
+},
+{
+"id": "c062",
+"k": "cografya",
+"q": "Türkiye’nin en kısa kara sınırı hangisiyledir?",
+"o": [
+"Azerbaycan (Nahçıvan)",
+"Bulgaristan",
+"Yunanistan",
+"Gürcistan",
+"Ermenistan"
+],
+"a": 0,
+"x": "Nahçıvan sınırı yaklaşık 17 km ile en kısa kara sınırımızdır."
+},
+{
+"id": "c063",
+"k": "cografya",
+"q": "Rüzgâr santrallerinin en yoğun olduğu kıyılar hangi bölgemizdedir?",
+"o": [
+"Karadeniz",
+"Doğu Anadolu",
+"Güneydoğu Anadolu",
+"İç Anadolu",
+"Ege"
+],
+"a": 4,
+"x": "Ege kıyıları (özellikle İzmir ve Çanakkale) rüzgâr enerjisi bakımından en elverişli alanlardandır."
+},
+{
+"id": "c064",
+"k": "cografya",
+"q": "Türkiye’nin ilk jeotermal santrali hangi ilde kurulmuştur?",
+"o": [
+"Aydın",
+"Manisa",
+"Kütahya",
+"Afyonkarahisar",
+"Denizli"
+],
+"a": 4,
+"x": "İlk jeotermal santral Denizli Sarayköy-Kızıldere’de kuruldu."
+},
+{
+"id": "c065",
+"k": "cografya",
+"q": "Türkiye’de petrol çıkarılan önemli ilimiz hangisidir?",
+"o": [
+"Zonguldak",
+"Rize",
+"Batman",
+"Trabzon",
+"Kars"
+],
+"a": 2,
+"x": "Türkiye’de petrol en çok Batman ve çevresinden çıkarılır."
+},
+{
+"id": "c066",
+"k": "cografya",
+"q": "Ayçiçeği üretiminin en fazla yapıldığı yer hangisidir?",
+"o": [
+"Harran Ovası",
+"Çukurova",
+"Trakya (Ergene Bölümü)",
+"Konya Ovası",
+"Bafra Ovası"
+],
+"a": 2,
+"x": "Ayçiçeği en çok Trakya’da, Ergene havzasında yetiştirilir."
+},
+{
+"id": "c067",
+"k": "cografya",
+"q": "Şeker pancarı üretiminin en fazla olduğu bölgemiz hangisidir?",
+"o": [
+"Akdeniz",
+"Ege",
+"İç Anadolu",
+"Karadeniz",
+"Güneydoğu Anadolu"
+],
+"a": 2,
+"x": "Şeker pancarı en çok Konya başta olmak üzere İç Anadolu’da yetiştirilir."
+},
+{
+"id": "c068",
+"k": "cografya",
+"q": "İncir üretimiyle bilinen ilimiz hangisidir?",
+"o": [
+"Erzurum",
+"Rize",
+"Konya",
+"Aydın",
+"Malatya"
+],
+"a": 3,
+"x": "Kuru incir üretiminin büyük bölümü Aydın’da yapılır."
+},
+{
+"id": "c069",
+"k": "cografya",
+"q": "Kayısı üretimiyle bilinen ilimiz hangisidir?",
+"o": [
+"Aydın",
+"Rize",
+"Edirne",
+"Malatya",
+"Giresun"
+],
+"a": 3,
+"x": "Malatya Türkiye ve dünya kuru kayısı üretiminde öne çıkar."
+},
+{
+"id": "c070",
+"k": "cografya",
+"q": "Antep fıstığının en çok yetiştirildiği bölgemiz hangisidir?",
+"o": [
+"Doğu Anadolu",
+"Karadeniz",
+"Ege",
+"Güneydoğu Anadolu",
+"Marmara"
+],
+"a": 3,
+"x": "Antep fıstığı başta Gaziantep ve Şanlıurfa olmak üzere Güneydoğu Anadolu’da yetişir."
+},
+{
+"id": "c071",
+"k": "cografya",
+"q": "Turunçgil (portakal, limon, mandalina) üretiminin en fazla olduğu bölgemiz hangisidir?",
+"o": [
+"İç Anadolu",
+"Akdeniz",
+"Marmara",
+"Karadeniz",
+"Doğu Anadolu"
+],
+"a": 1,
+"x": "Turunçgiller kışları ılık geçen Akdeniz kıyılarında yetişir."
+},
+{
+"id": "c072",
+"k": "cografya",
+"q": "Haliç hangi kıyı tipine örnektir?",
+"o": [
+"Dalmaçya tipi kıyı",
+"Boyuna kıyı",
+"Ria tipi kıyı",
+"Limanlı kıyı",
+"Fiyort tipi kıyı"
+],
+"a": 2,
+"x": "Akarsu vadilerinin deniz suları altında kalmasıyla ria tipi kıyılar oluşur; Haliç buna örnektir."
+},
+{
+"id": "c073",
+"k": "cografya",
+"q": "Dağların kıyıya paralel uzandığı kıyı tipine ne ad verilir?",
+"o": [
+"Boyuna kıyı",
+"Haliç",
+"Fiyort kıyı",
+"Ria kıyı",
+"Enine kıyı"
+],
+"a": 0,
+"x": "Karadeniz ve Akdeniz’de dağlar kıyıya paralel uzandığından boyuna kıyı tipi görülür."
+},
+{
+"id": "c074",
+"k": "cografya",
+"q": "Dağların kıyıya dik uzandığı enine kıyı tipi hangi bölgemizde görülür?",
+"o": [
+"Ege",
+"Doğu Anadolu",
+"Karadeniz",
+"İç Anadolu",
+"Akdeniz"
+],
+"a": 0,
+"x": "Ege’de dağlar kıyıya dik uzandığı için enine kıyı tipi görülür."
+},
+{
+"id": "c075",
+"k": "cografya",
+"q": "Yüzölçümü bakımından Türkiye’nin en büyük ovası hangisidir?",
+"o": [
+"Bafra Ovası",
+"Konya Ovası",
+"Harran Ovası",
+"Muş Ovası",
+"Çukurova"
+],
+"a": 1,
+"x": "Konya Ovası Türkiye’nin en geniş ovasıdır."
+},
+{
+"id": "c076",
+"k": "cografya",
+"q": "Türkiye’de yıllık yağışın en az olduğu yer hangisidir?",
+"o": [
+"Artvin",
+"Tuz Gölü çevresi",
+"Muğla",
+"Rize",
+"Antalya"
+],
+"a": 1,
+"x": "Dağlarla çevrili, deniz etkisinden uzak Tuz Gölü çevresi en az yağış alan yerdir."
+},
+{
+"id": "c077",
+"k": "cografya",
+"q": "Karadeniz’den esen kuzeydoğu yönlü rüzgâra ne ad verilir?",
+"o": [
+"Kıble",
+"Poyraz",
+"Keşişleme",
+"Karayel",
+"Lodos"
+],
+"a": 1,
+"x": "Poyraz kuzeydoğudan eser, soğuk ve sert bir rüzgârdır."
+},
+{
+"id": "c078",
+"k": "cografya",
+"q": "Güneybatıdan esen ve ılık olan rüzgâra ne ad verilir?",
+"o": [
+"Lodos",
+"Yıldız",
+"Poyraz",
+"Gündoğusu",
+"Karayel"
+],
+"a": 0,
+"x": "Lodos güneybatıdan eser; ılıktır ve özellikle Marmara’da etkilidir."
+},
+{
+"id": "c079",
+"k": "cografya",
+"q": "Uludağ hangi ilimizdedir?",
+"o": [
+"Balıkesir",
+"Sakarya",
+"Bursa",
+"Bilecik",
+"Kocaeli"
+],
+"a": 2,
+"x": "Uludağ Bursa’dadır; kayak merkeziyle bilinir."
+},
+{
+"id": "c080",
+"k": "cografya",
+"q": "Palandöken Dağı hangi ilimizdedir?",
+"o": [
+"Van",
+"Erzurum",
+"Erzincan",
+"Ağrı",
+"Kars"
+],
+"a": 1,
+"x": "Palandöken Erzurum’dadır ve kayak merkeziyle bilinir."
+},
+{
+"id": "c081",
+"k": "cografya",
+"q": "Sakarya Nehri hangi denize dökülür?",
+"o": [
+"Akdeniz",
+"Marmara Denizi",
+"Basra Körfezi",
+"Ege Denizi",
+"Karadeniz"
+],
+"a": 4,
+"x": "Sakarya Nehri Karadeniz’e dökülür."
+},
+{
+"id": "c082",
+"k": "cografya",
+"q": "Gediz Nehri hangi denize dökülür?",
+"o": [
+"Akdeniz",
+"Marmara Denizi",
+"Ege Denizi",
+"Karadeniz",
+"Basra Körfezi"
+],
+"a": 2,
+"x": "Gediz Nehri İzmir Körfezi’nin kuzeyinde Ege Denizi’ne dökülür."
+},
+{
+"id": "c083",
+"k": "cografya",
+"q": "Seyhan Nehri hangi denize dökülür?",
+"o": [
+"Akdeniz",
+"Karadeniz",
+"Marmara Denizi",
+"Ege Denizi",
+"Basra Körfezi"
+],
+"a": 0,
+"x": "Seyhan Nehri Adana’dan geçerek Akdeniz’e dökülür."
+},
+{
+"id": "c084",
+"k": "cografya",
+"q": "Türkiye’nin yüzölçümü yaklaşık kaç km²’dir?",
+"o": [
+"1.200.000",
+"650.000",
+"500.000",
+"780.000",
+"920.000"
+],
+"a": 3,
+"x": "Türkiye’nin yüzölçümü göller dahil yaklaşık 783.500 km²’dir."
+},
+{
+"id": "c085",
+"k": "cografya",
+"q": "Kapadokya’nın da bulunduğu peri bacalarının oluşumunda temel etken nedir?",
+"o": [
+"Volkanik tüflerin aşınması",
+"Buzulların aşındırması",
+"Heyelanlar",
+"Kireç taşının erimesi",
+"Dalgaların aşındırması"
+],
+"a": 0,
+"x": "Volkanik tüfler rüzgâr ve akarsularla aşınınca sert kapaklı peri bacaları oluşmuştur."
+},
+{
+"id": "c086",
+"k": "cografya",
+"q": "Türkiye’nin başkenti hangisidir?",
+"o": [
+"İzmir",
+"İstanbul",
+"Ankara",
+"Konya",
+"Bursa"
+],
+"a": 2,
+"x": "Ankara 13 Ekim 1923’ten beri Türkiye’nin başkentidir."
+},
+{
+"id": "c087",
+"k": "cografya",
+"q": "Fındık üretiminin en fazla olduğu il hangisidir?",
+"o": [
+"Ordu",
+"Trabzon",
+"Bursa",
+"Rize",
+"Kastamonu"
+],
+"a": 0,
+"x": "Ordu Türkiye fındık üretiminde ilk sıradadır."
+},
+{
+"id": "c088",
+"k": "cografya",
+"q": "Fırat Nehri üzerindeki barajlardan biri hangisidir?",
+"o": [
+"Karakaya Barajı",
+"Sarıyar Barajı",
+"Altınkaya Barajı",
+"Hirfanlı Barajı",
+"Seyhan Barajı"
+],
+"a": 0,
+"x": "Fırat üzerinde Keban, Karakaya, Atatürk ve Birecik barajları vardır."
+},
+{
+"id": "c089",
+"k": "cografya",
+"q": "Kızılırmak üzerindeki barajlardan biri hangisidir?",
+"o": [
+"Atatürk Barajı",
+"Seyhan Barajı",
+"Keban Barajı",
+"Karakaya Barajı",
+"Hirfanlı Barajı"
+],
+"a": 4,
+"x": "Hirfanlı ve Altınkaya barajları Kızılırmak üzerindedir."
+},
+{
+"id": "v046",
+"k": "vatandaslik",
+"q": "Anayasa’nın 2. maddesinde sayılan Cumhuriyetin niteliklerinden biri değildir?",
+"o": [
+"Laik",
+"Federal devlet",
+"İnsan haklarına saygılı",
+"Demokratik",
+"Sosyal hukuk devleti"
+],
+"a": 1,
+"x": "Türkiye Cumhuriyeti demokratik, laik ve sosyal bir hukuk devletidir; federal bir yapı yoktur, devlet üniterdir."
+},
+{
+"id": "v047",
+"k": "vatandaslik",
+"q": "“Egemenlik, kayıtsız şartsız Milletindir.” hükmü Anayasa’nın hangi maddesindedir?",
+"o": [
+"6. madde",
+"3. madde",
+"2. madde",
+"10. madde",
+"7. madde"
+],
+"a": 0,
+"x": "Egemenliğe ilişkin hüküm Anayasa’nın 6. maddesindedir."
+},
+{
+"id": "v048",
+"k": "vatandaslik",
+"q": "Yasama yetkisi kime aittir?",
+"o": [
+"Danıştaya",
+"Cumhurbaşkanına",
+"Anayasa Mahkemesine",
+"TBMM’ye",
+"Bakanlara"
+],
+"a": 3,
+"x": "Anayasa’nın 7. maddesine göre yasama yetkisi Türk Milleti adına TBMM’nindir ve devredilemez."
+},
+{
+"id": "v049",
+"k": "vatandaslik",
+"q": "Yürütme yetkisi ve görevi kime aittir?",
+"o": [
+"Anayasa Mahkemesine",
+"Danıştaya",
+"Cumhurbaşkanına",
+"TBMM Başkanına",
+"TBMM’ye"
+],
+"a": 2,
+"x": "Anayasa’nın 8. maddesine göre yürütme yetkisi ve görevi Cumhurbaşkanı tarafından kullanılır."
+},
+{
+"id": "v050",
+"k": "vatandaslik",
+"q": "Yargı yetkisi kimler tarafından kullanılır?",
+"o": [
+"Bağımsız ve tarafsız mahkemeler",
+"TBMM",
+"Valilikler",
+"Cumhurbaşkanı",
+"Bakanlıklar"
+],
+"a": 0,
+"x": "Anayasa’nın 9. maddesine göre yargı yetkisi Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır."
+},
+{
+"id": "v051",
+"k": "vatandaslik",
+"q": "Normlar hiyerarşisinin en üstünde hangisi yer alır?",
+"o": [
+"Cumhurbaşkanlığı kararnamesi",
+"Kanun",
+"Anayasa",
+"Genelge",
+"Yönetmelik"
+],
+"a": 2,
+"x": "Anayasa normlar hiyerarşisinin en üstündedir; kanunlar Anayasa’ya aykırı olamaz."
+},
+{
+"id": "v052",
+"k": "vatandaslik",
+"q": "Kanunların Anayasa’ya uygunluğunu denetleyen kurum hangisidir?",
+"o": [
+"Anayasa Mahkemesi",
+"Sayıştay",
+"Danıştay",
+"TBMM",
+"Yargıtay"
+],
+"a": 0,
+"x": "Kanunların ve Cumhurbaşkanlığı kararnamelerinin Anayasa’ya uygunluğunu Anayasa Mahkemesi denetler."
+},
+{
+"id": "v053",
+"k": "vatandaslik",
+"q": "Anayasa Mahkemesi üyeleri kaç yıl için seçilir?",
+"o": [
+"7",
+"15",
+"5",
+"12",
+"10"
+],
+"a": 3,
+"x": "Anayasa Mahkemesi üyeleri 12 yıllık süre için seçilir; bir kişi iki defa seçilemez."
+},
+{
+"id": "v054",
+"k": "vatandaslik",
+"q": "Hâkimler ve Savcılar Kurulunun başkanı kimdir?",
+"o": [
+"TBMM Başkanı",
+"Adalet Bakanı",
+"Cumhurbaşkanı",
+"Anayasa Mahkemesi Başkanı",
+"Yargıtay Başkanı"
+],
+"a": 1,
+"x": "Hâkimler ve Savcılar Kurulunun başkanı Adalet Bakanıdır."
+},
+{
+"id": "v055",
+"k": "vatandaslik",
+"q": "Yargıtay üyelerini kim seçer?",
+"o": [
+"Cumhurbaşkanı",
+"Anayasa Mahkemesi",
+"TBMM",
+"Hâkimler ve Savcılar Kurulu",
+"Adalet Bakanlığı"
+],
+"a": 3,
+"x": "Yargıtay üyeleri Hâkimler ve Savcılar Kurulu tarafından seçilir."
+},
+{
+"id": "v056",
+"k": "vatandaslik",
+"q": "Aşağıdakilerden hangisi 2017 Anayasa değişikliğinden sonra TBMM’nin denetim yollarından değildir?",
+"o": [
+"Genel görüşme",
+"Gensoru",
+"Yazılı soru",
+"Meclis soruşturması",
+"Meclis araştırması"
+],
+"a": 1,
+"x": "2017 değişikliğiyle gensoru kaldırıldı; diğerleri TBMM’nin bilgi edinme ve denetim yollarıdır."
+},
+{
+"id": "v057",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanının yeniden görüşülmek üzere geri gönderdiği bir kanunu TBMM’nin aynen kabul edebilmesi için en az kaç oy gerekir?",
+"o": [
+"200",
+"151",
+"360",
+"400",
+"301"
+],
+"a": 4,
+"x": "Geri gönderilen kanunun aynen kabulü için üye tamsayısının salt çoğunluğu (301) gerekir."
+},
+{
+"id": "v058",
+"k": "vatandaslik",
+"q": "TBMM’de karar yeter sayısı hiçbir durumda kaçtan az olamaz?",
+"o": [
+"101",
+"151",
+"201",
+"301",
+"200"
+],
+"a": 1,
+"x": "TBMM toplantıya katılanların salt çoğunluğuyla karar verir; karar yeter sayısı üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz."
+},
+{
+"id": "v059",
+"k": "vatandaslik",
+"q": "TBMM yılda en fazla ne kadar süre tatil yapabilir?",
+"o": [
+"3 ay",
+"2 ay",
+"1 ay",
+"6 ay",
+"4 ay"
+],
+"a": 0,
+"x": "TBMM bir yasama yılında en çok üç ay tatil yapabilir."
+},
+{
+"id": "v060",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanlığı seçiminde ilk turda kimse salt çoğunluğu alamazsa ikinci tura kaç aday katılır?",
+"o": [
+"5",
+"Tüm adaylar",
+"4",
+"2",
+"3"
+],
+"a": 3,
+"x": "İlk turda en çok oy alan iki aday ikinci tura katılır."
+},
+{
+"id": "v061",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanı adayı gösterebilmek için en az kaç seçmenin imzası gerekir?",
+"o": [
+"50.000",
+"500.000",
+"100.000",
+"10.000",
+"250.000"
+],
+"a": 2,
+"x": "En az 100.000 seçmen bir kişiyi Cumhurbaşkanı adayı gösterebilir."
+},
+{
+"id": "v062",
+"k": "vatandaslik",
+"q": "Temel hak ve özgürlükler hangi yolla sınırlandırılabilir?",
+"o": [
+"Genelgeyle",
+"Yönetmelikle",
+"Cumhurbaşkanlığı kararnamesiyle",
+"Ancak kanunla",
+"Valilik kararıyla"
+],
+"a": 3,
+"x": "Anayasa’nın 13. maddesine göre temel hak ve özgürlükler yalnızca kanunla sınırlanabilir."
+},
+{
+"id": "v063",
+"k": "vatandaslik",
+"q": "Aşağıdakilerden hangisi Anayasa’da “kişinin hakları ve ödevleri” bölümünde yer alır?",
+"o": [
+"Konut dokunulmazlığı",
+"Dilekçe hakkı",
+"Seçme hakkı",
+"Sendika kurma hakkı",
+"Çalışma hakkı"
+],
+"a": 0,
+"x": "Konut dokunulmazlığı kişinin haklarındandır; seçme ve dilekçe siyasi, çalışma ve sendika sosyal ve ekonomik haklardandır."
+},
+{
+"id": "v064",
+"k": "vatandaslik",
+"q": "Çalışma hakkı Anayasa’da hangi bölümde yer alır?",
+"o": [
+"Yasama",
+"Kişinin hakları",
+"Siyasi haklar",
+"Yargı",
+"Sosyal ve ekonomik haklar"
+],
+"a": 4,
+"x": "Çalışma hakkı ve ödevi sosyal ve ekonomik haklar bölümündedir."
+},
+{
+"id": "v065",
+"k": "vatandaslik",
+"q": "Sendika kurma hakkı Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Usul güvenceleri",
+"Yürütme",
+"Sosyal ve ekonomik haklar",
+"Siyasi haklar",
+"Kişinin hakları"
+],
+"a": 2,
+"x": "Sendika kurma hakkı sosyal ve ekonomik haklar bölümündedir."
+},
+{
+"id": "v066",
+"k": "vatandaslik",
+"q": "Kamu görevlileri toplu sözleşmesinde uzlaşma sağlanamazsa kim karar verir?",
+"o": [
+"Sayıştay",
+"Kamu Görevlileri Hakem Kurulu",
+"TBMM",
+"Danıştay",
+"Anayasa Mahkemesi"
+],
+"a": 1,
+"x": "Uzlaşma sağlanamazsa Kamu Görevlileri Hakem Kurulu karar verir; kararları kesin ve kanun hükmündedir."
+},
+{
+"id": "v067",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre adaylık süresi en çok kaç yıldır?",
+"o": [
+"3",
+"1",
+"5",
+"4",
+"2"
+],
+"a": 4,
+"x": "Adaylık süresi bir yıldan az, iki yıldan fazla olamaz."
+},
+{
+"id": "v068",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre hizmet süresi 10 yıldan fazla olan memurun yıllık izni kaç gündür?",
+"o": [
+"40",
+"20",
+"25",
+"30",
+"35"
+],
+"a": 3,
+"x": "Hizmeti 1–10 yıl olanlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir."
+},
+{
+"id": "v069",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre memurların haftalık çalışma süresi genel olarak kaç saattir?",
+"o": [
+"45",
+"35",
+"48",
+"37,5",
+"40"
+],
+"a": 4,
+"x": "Memurların haftalık çalışma süresi genel olarak 40 saattir."
+},
+{
+"id": "v070",
+"k": "vatandaslik",
+"q": "Memurların ticaret ve kazanç getirici faaliyette bulunamayacağı 657 sayılı Kanun’un hangi maddesinde düzenlenmiştir?",
+"o": [
+"48. madde",
+"125. madde",
+"102. madde",
+"4. madde",
+"28. madde"
+],
+"a": 4,
+"x": "Ticaret ve diğer kazanç getirici faaliyet yasağı 657 sayılı Kanun’un 28. maddesindedir."
+},
+{
+"id": "v071",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre memur genel kural olarak kaç kademe ilerlemesiyle bir derece yükselir?",
+"o": [
+"5",
+"3",
+"4",
+"1",
+"2"
+],
+"a": 1,
+"x": "Her yıl bir kademe ilerlenir; üç kademe bir dereceye eşittir."
+},
+{
+"id": "v072",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre memura kendisinin evlenmesi hâlinde kaç gün mazeret izni verilir?",
+"o": [
+"15",
+"3",
+"10",
+"5",
+"7"
+],
+"a": 4,
+"x": "Memura kendisinin evlenmesi, eşinin, çocuğunun, anne, baba veya kardeşinin ölümü hâlinde 7 gün izin verilir."
+},
+{
+"id": "v073",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre eşi doğum yapan memura kaç gün babalık izni verilir?",
+"o": [
+"15",
+"3",
+"5",
+"7",
+"10"
+],
+"a": 4,
+"x": "Eşi doğum yapan memura isteği üzerine 10 gün babalık izni verilir."
+},
+{
+"id": "v074",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre devlet memurlarının disiplin cezalarını hangi madde düzenler?",
+"o": [
+"28. madde",
+"108. madde",
+"125. madde",
+"102. madde",
+"4. madde"
+],
+"a": 2,
+"x": "Disiplin cezaları ve bunları gerektiren durumlar 657 sayılı Kanun’un 125. maddesindedir."
+},
+{
+"id": "v075",
+"k": "vatandaslik",
+"q": "Bir kamu görevlisinin “sözleşmeli personel” olarak çalıştırılmasını düzenleyen 657 sayılı Kanun maddesi hangisidir?",
+"o": [
+"4/D",
+"4/A",
+"4/B",
+"4/C",
+"48"
+],
+"a": 2,
+"x": "657 sayılı Kanun’un 4/B maddesi sözleşmeli personeli düzenler; 4/A memur, 4/C geçici personel, 4/D işçidir."
+},
+{
+"id": "v076",
+"k": "vatandaslik",
+"q": "657 sayılı Kanun’a göre işçi statüsünde çalışanları düzenleyen bent hangisidir?",
+"o": [
+"4/D",
+"4/C",
+"4/A",
+"4/B",
+"48/A"
+],
+"a": 0,
+"x": "4/D bendi işçileri ifade eder; iş ilişkileri iş kanunlarına tabidir."
+},
+{
+"id": "v077",
+"k": "vatandaslik",
+"q": "Belediyenin karar organı hangisidir?",
+"o": [
+"Vali",
+"Belediye meclisi",
+"Belediye zabıtası",
+"Belediye başkanı",
+"Kaymakam"
+],
+"a": 1,
+"x": "Belediyenin karar organı belediye meclisidir; belediye başkanı yürütme organının başıdır."
+},
+{
+"id": "v078",
+"k": "vatandaslik",
+"q": "Türkiye’de genel seçimlerde ülke barajı yüzde kaçtır?",
+"o": [
+"%5",
+"%10",
+"%15",
+"%7",
+"%3"
+],
+"a": 3,
+"x": "2022’de yapılan değişiklikle milletvekili genel seçimlerinde ülke barajı %7’dir."
+},
+{
+"id": "v079",
+"k": "vatandaslik",
+"q": "Türkiye Cumhuriyeti vatandaşlığı Anayasa’nın hangi maddesinde düzenlenmiştir?",
+"o": [
+"24. madde",
+"66. madde",
+"90. madde",
+"42. madde",
+"10. madde"
+],
+"a": 1,
+"x": "“Türk Devletine vatandaşlık bağı ile bağlı olan herkes Türktür.” hükmü 66. maddededir."
+},
+{
+"id": "v080",
+"k": "vatandaslik",
+"q": "Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar için Anayasa ne öngörür?",
+"o": [
+"Yalnız kamu kurumlarını bağlar",
+"Genelge hükmündedir",
+"Bağlayıcı değildir",
+"Yönetmelik hükmündedir",
+"Kanun hükmündedir"
+],
+"a": 4,
+"x": "Anayasa’nın 90. maddesine göre usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar kanun hükmündedir."
+},
+{
+"id": "d046",
+"k": "turkce",
+"q": "Aşağıdaki meslek adlarının hangisinde ek alırken ünsüz benzeşmesi olmuştur?",
+"o": [
+"arabacı",
+"kitapçı",
+"yolcu",
+"boyacı",
+"kalemci"
+],
+"a": 1,
+"x": "“Kitap + cı” birleşiminde sert “p”den sonra gelen “c” sertleşerek “ç” olmuştur."
+},
+{
+"id": "d047",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde kaynaştırma ünsüzü kullanılmıştır?",
+"o": [
+"masaya",
+"yola",
+"kitaba",
+"okula",
+"eve"
+],
+"a": 0,
+"x": "Ünlüyle biten “masa” sözcüğüne ünlüyle başlayan ek gelince araya “y” kaynaştırma ünsüzü girer."
+},
+{
+"id": "d048",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi pekiştirme sıfatıdır?",
+"o": [
+"mavimsi",
+"mavicik",
+"mavilik",
+"mavili",
+"masmavi"
+],
+"a": 4,
+"x": "Pekiştirme sıfatları sözcüğün anlamını kuvvetlendirir: masmavi, sapsarı, kıpkırmızı."
+},
+{
+"id": "d049",
+"k": "turkce",
+"q": "“Biri kapıyı çaldı.” cümlesinde “biri” sözcüğü hangi türdendir?",
+"o": [
+"Kişi zamiri",
+"İşaret zamiri",
+"Sayı sıfatı",
+"Soru zamiri",
+"Belgisiz zamir"
+],
+"a": 4,
+"x": "“Biri” kimin olduğu belli olmayan birinin yerini tuttuğu için belgisiz zamirdir."
+},
+{
+"id": "d050",
+"k": "turkce",
+"q": "“Bu kitap çok güzel.” cümlesinde “bu” sözcüğü hangi türdendir?",
+"o": [
+"Niteleme sıfatı",
+"Sayı sıfatı",
+"Belgisiz sıfat",
+"Soru sıfatı",
+"İşaret sıfatı"
+],
+"a": 4,
+"x": "“Bu” bir ismi işaret yoluyla belirttiği için işaret sıfatıdır."
+},
+{
+"id": "d051",
+"k": "turkce",
+"q": "“Hangi kitabı okudun?” cümlesinde “hangi” sözcüğü hangi türdendir?",
+"o": [
+"Soru zamiri",
+"Zarf",
+"Belgisiz zamir",
+"İşaret sıfatı",
+"Soru sıfatı"
+],
+"a": 4,
+"x": "“Hangi” bir ismi soru yoluyla belirttiği için soru sıfatıdır."
+},
+{
+"id": "d052",
+"k": "turkce",
+"q": "“Çocuklara üçer elma verdi.” cümlesinde “üçer” sözcüğü hangi tür sayı sıfatıdır?",
+"o": [
+"Topluluk sayı sıfatı",
+"Üleştirme sayı sıfatı",
+"Asıl sayı sıfatı",
+"Sıra sayı sıfatı",
+"Kesir sayı sıfatı"
+],
+"a": 1,
+"x": "“-er/-ar” ekiyle yapılan sayılar eşit paylaştırma bildirir; üleştirme sayı sıfatıdır."
+},
+{
+"id": "d053",
+"k": "turkce",
+"q": "“Birinci sınıfa yeni başladı.” cümlesinde “birinci” sözcüğü hangi tür sayı sıfatıdır?",
+"o": [
+"Asıl sayı sıfatı",
+"Üleştirme sayı sıfatı",
+"Kesir sayı sıfatı",
+"Belgisiz sıfat",
+"Sıra sayı sıfatı"
+],
+"a": 4,
+"x": "“-ıncı/-inci” ekiyle yapılan sayılar sıra bildirir."
+},
+{
+"id": "d054",
+"k": "turkce",
+"q": "“Yarın geleceğim.” cümlesinde “yarın” sözcüğü hangi tür zarftır?",
+"o": [
+"Yer-yön zarfı",
+"Zaman zarfı",
+"Durum zarfı",
+"Soru zarfı",
+"Miktar zarfı"
+],
+"a": 1,
+"x": "“Yarın” eylemin ne zaman yapılacağını bildirir."
+},
+{
+"id": "d055",
+"k": "turkce",
+"q": "“Çok çalıştı.” cümlesinde “çok” sözcüğü hangi tür zarftır?",
+"o": [
+"Zaman zarfı",
+"Miktar (azlık-çokluk) zarfı",
+"Durum zarfı",
+"Soru zarfı",
+"Yer-yön zarfı"
+],
+"a": 1,
+"x": "“Çok” eylemin miktarını bildirir."
+},
+{
+"id": "d056",
+"k": "turkce",
+"q": "“İçeri girdi.” cümlesinde “içeri” sözcüğü hangi tür zarftır?",
+"o": [
+"Yer-yön zarfı",
+"Miktar zarfı",
+"Soru zarfı",
+"Zaman zarfı",
+"Durum zarfı"
+],
+"a": 0,
+"x": "Yalın hâldeki “içeri” eylemin yönünü bildirir."
+},
+{
+"id": "d057",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi belirtili ad tamlamasıdır?",
+"o": [
+"kırmızı kalem",
+"evin kapısı",
+"yaz tatili",
+"güzel gün",
+"okul bahçesi"
+],
+"a": 1,
+"x": "Tamlayanı ilgi eki (-ın), tamlananı iyelik eki alan tamlamalar belirtili ad tamlamasıdır."
+},
+{
+"id": "d058",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi belirtisiz ad tamlamasıdır?",
+"o": [
+"kırmızı kalem",
+"büyük ev",
+"evin kapısı",
+"okul bahçesi",
+"ağacın dalı"
+],
+"a": 3,
+"x": "Tamlayanı ek almayan, tamlananı iyelik eki alan tamlamalar belirtisizdir."
+},
+{
+"id": "d059",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
+"o": [
+"okul bahçesi",
+"kırmızı kalem",
+"ağacın dalı",
+"evin kapısı",
+"kapı kolu"
+],
+"a": 1,
+"x": "Bir sıfat ile bir isimden oluşan tamlamaya sıfat tamlaması denir."
+},
+{
+"id": "d060",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi devrik cümledir?",
+"o": [
+"Bahar geldi.",
+"Sonunda bahar geldi.",
+"Kuşlar ötüyor.",
+"Bahar sonunda geldi.",
+"Geldi sonunda bahar."
+],
+"a": 4,
+"x": "Yüklemi sonda olmayan cümleler devrik cümledir."
+},
+{
+"id": "d061",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi yapıca olumsuz bir cümledir?",
+"o": [
+"Yarın gelecek.",
+"Kitabı okudu.",
+"Okula gitti.",
+"Hava güzel.",
+"Okula gitmedi."
+],
+"a": 4,
+"x": "Yüklemi olumsuzluk eki (-me) ya da “değil” ile kurulan cümleler olumsuzdur."
+},
+{
+"id": "d062",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde neden-sonuç ilişkisi vardır?",
+"o": [
+"Maçı izlemek için erken çıktı.",
+"Bugün dünden soğuk.",
+"Aslan gibi güçlüdür.",
+"Yağmur yağarsa maç ertelenir.",
+"Yağmur yağdığı için maç ertelendi."
+],
+"a": 4,
+"x": "Maçın ertelenmesinin nedeni yağmurdur; bu bir neden-sonuç ilişkisidir."
+},
+{
+"id": "d063",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde amaç-sonuç ilişkisi vardır?",
+"o": [
+"Kar yağınca yollar kapandı.",
+"Ev, okuldan daha uzak.",
+"Hastalandığı için gelmedi.",
+"Çalışırsan kazanırsın.",
+"Sınavı kazanmak için çok çalıştı."
+],
+"a": 4,
+"x": "Çalışmanın amacı sınavı kazanmaktır."
+},
+{
+"id": "d064",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde koşul (şart) anlamı vardır?",
+"o": [
+"Erken gelmek için koştu.",
+"Erken gelmesine rağmen geç kaldık.",
+"Her gün erken gelir.",
+"Erken geldiği için bekledi.",
+"Erken gelirsen birlikte gideriz."
+],
+"a": 4,
+"x": "“-se/-sa” eki birlikte gitmenin erken gelme şartına bağlı olduğunu gösterir."
+},
+{
+"id": "d065",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde benzetme yapılmıştır?",
+"o": [
+"Ayda bir kez gelir.",
+"Ayın on beşinde maaş yatar.",
+"Ay tutulması yaşandı.",
+"Ay bu gece çok parlak.",
+"Ay gibi parlayan bir yüzü vardı."
+],
+"a": 4,
+"x": "“Gibi” edatıyla yüz aya benzetilmiştir."
+},
+{
+"id": "d066",
+"k": "turkce",
+"q": "“İhtiyar” sözcüğünün eş anlamlısı hangisidir?",
+"o": [
+"Güçlü",
+"Yaşlı",
+"Yeni",
+"Çocuk",
+"Genç"
+],
+"a": 1,
+"x": "“İhtiyar” ile “yaşlı” aynı anlamdadır."
+},
+{
+"id": "d067",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi yansıma bir sözcüktür?",
+"o": [
+"koşmak",
+"şırıl",
+"güzel",
+"mavi",
+"masa"
+],
+"a": 1,
+"x": "Doğadaki seslerden türeyen sözcüklere yansıma denir: şırıl, gürül, miyav."
+},
+{
+"id": "d068",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi ikilemedir?",
+"o": [
+"büyük ev",
+"deniz kenarı",
+"kitap okumak",
+"kara kalem",
+"çoluk çocuk"
+],
+"a": 4,
+"x": "Anlamca ilgili iki sözcüğün art arda kullanılmasıyla ikileme oluşur."
+},
+{
+"id": "d069",
+"k": "turkce",
+"q": "Aşağıdaki sayılardan hangisinin yazımı doğrudur?",
+"o": [
+"otuzyedi",
+"on beş",
+"ikibin",
+"onbeş",
+"yüzelli"
+],
+"a": 1,
+"x": "Birden çok kelimeden oluşan sayılar ayrı yazılır: on beş, yüz elli, iki bin, otuz yedi."
+},
+{
+"id": "d070",
+"k": "turkce",
+"q": "Taşıtlarda yanmış gazın dışarı atıldığı borunun adı hangi seçenekte doğru yazılmıştır?",
+"o": [
+"egsoz",
+"egzoz",
+"eksoz",
+"ekzoz",
+"egzos"
+],
+"a": 1,
+"x": "Türk Dil Kurumu yazım kılavuzuna göre doğru yazım “egzoz”dur."
+},
+{
+"id": "d071",
+"k": "turkce",
+"q": "“Özgün” anlamına gelen yabancı kökenli sözcük hangi seçenekte doğru yazılmıştır?",
+"o": [
+"orijinal",
+"orijnal",
+"orjinal",
+"orjinel",
+"orijinel"
+],
+"a": 0,
+"x": "Doğru yazım “orijinal”dir."
+},
+{
+"id": "d072",
+"k": "turkce",
+"q": "“Doktor” sözcüğünün doğru kısaltması hangisidir?",
+"o": [
+"DR.",
+"Dr.",
+"Dok",
+"Dr",
+"dr."
+],
+"a": 1,
+"x": "Unvan kısaltmalarında büyük harfle başlanır ve sonuna nokta konur: Dr., Prof."
+},
+{
+"id": "d073",
+"k": "turkce",
+"q": "“Hava soğuktu.” cümlesinde “-tu” eki neyi bildirir?",
+"o": [
+"İyelik ekini",
+"Şart kipini",
+"Çokluk ekini",
+"Gelecek zamanı",
+"Ek fiilin hikâye (görülen geçmiş zaman) kipini"
+],
+"a": 4,
+"x": "“Soğuk idi” anlamındaki “-tu” ek fiilin hikâye kipidir."
+},
+{
+"id": "d074",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde geçişli bir fiil vardır?",
+"o": [
+"Kuşlar uçtu.",
+"Bebek güldü.",
+"Ali koştu.",
+"Mektubu yazdı.",
+"Çocuk uyudu."
+],
+"a": 3,
+"x": "Nesne alabilen fiiller geçişlidir: “Neyi yazdı?” — mektubu."
+},
+{
+"id": "d075",
+"k": "turkce",
+"q": "“Kapıyı açtırdı.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"İşteş",
+"Dönüşlü",
+"Ettirgen",
+"Edilgen",
+"Geçişsiz"
+],
+"a": 2,
+"x": "İşi başkasına yaptırma anlamı taşıyan fiiller ettirgendir."
+},
+{
+"id": "d076",
+"k": "turkce",
+"q": "“Ali ile Veli tartıştılar.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"Ettirgen",
+"Dönüşlü",
+"Edilgen",
+"İşteş",
+"Oldurgan"
+],
+"a": 3,
+"x": "Eylemin birlikte ya da karşılıklı yapıldığını bildiren fiiller işteştir."
+},
+{
+"id": "d077",
+"k": "turkce",
+"q": "“Ayşe giyindi.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"Geçişli",
+"Ettirgen",
+"Edilgen",
+"Dönüşlü",
+"İşteş"
+],
+"a": 3,
+"x": "Eylemi yapan ile ondan etkilenen aynı kişiyse fiil dönüşlüdür."
+},
+{
+"id": "d078",
+"k": "turkce",
+"q": "“Kitapçık” sözcüğündeki “-çık” eki hangi anlamı katar?",
+"o": [
+"Soru",
+"Olumsuzluk",
+"Küçültme",
+"Çokluk",
+"Yön"
+],
+"a": 2,
+"x": "“-cık/-çık” eki küçültme anlamı katan bir yapım ekidir."
+},
+{
+"id": "d079",
+"k": "turkce",
+"q": "“Etekleri tutuşmak” deyiminin anlamı nedir?",
+"o": [
+"Çok üşümek",
+"Çok sevinmek",
+"Çok telaşlanmak",
+"Çok kızmak",
+"Çok yorulmak"
+],
+"a": 2,
+"x": "“Etekleri tutuşmak” büyük bir telaşa kapılmak demektir."
+},
+{
+"id": "d080",
+"k": "turkce",
+"q": "“Burnu havada olmak” deyiminin anlamı nedir?",
+"o": [
+"Çok mutlu olmak",
+"Hasta olmak",
+"Çok yorgun olmak",
+"Çok çalışkan olmak",
+"Kendini beğenmiş olmak"
+],
+"a": 4,
+"x": "Deyim kibirli, kendini beğenmiş olmak anlamındadır."
+},
+{
+"id": "d081",
+"k": "turkce",
+"q": "“Sakla samanı, gelir zamanı.” atasözü hangi düşünceyi anlatır?",
+"o": [
+"Komşuya yardım etmek gerekir.",
+"Önemsiz görünen şeyler bir gün işe yarayabilir.",
+"Acele işe şeytan karışır.",
+"Zaman çabuk geçer.",
+"Tarım çok önemlidir."
+],
+"a": 1,
+"x": "Atasözü değersiz görünen şeylerin bir gün gerekebileceğini öğütler."
+},
+{
+"id": "m070",
+"k": "matematik",
+"q": "3⁴ işleminin sonucu kaçtır?",
+"o": [
+"81",
+"78",
+"84",
+"12",
+"27"
+],
+"a": 0,
+"x": "3 sayısı kendisiyle 4 kez çarpılır: 81."
+},
+{
+"id": "m071",
+"k": "matematik",
+"q": "5³ işleminin sonucu kaçtır?",
+"o": [
+"25",
+"125",
+"120",
+"130",
+"15"
+],
+"a": 1,
+"x": "5 sayısı kendisiyle 3 kez çarpılır: 125."
+},
+{
+"id": "m072",
+"k": "matematik",
+"q": "4³ işleminin sonucu kaçtır?",
+"o": [
+"60",
+"64",
+"16",
+"12",
+"68"
+],
+"a": 1,
+"x": "4 sayısı kendisiyle 3 kez çarpılır: 64."
+},
+{
+"id": "m073",
+"k": "matematik",
+"q": "2⁷ işleminin sonucu kaçtır?",
+"o": [
+"130",
+"128",
+"14",
+"64",
+"126"
+],
+"a": 1,
+"x": "2 sayısı kendisiyle 7 kez çarpılır: 128."
+},
+{
+"id": "m074",
+"k": "matematik",
+"q": "10⁴ işleminin sonucu kaçtır?",
+"o": [
+"1.000",
+"9.990",
+"10.000",
+"40",
+"10.010"
+],
+"a": 2,
+"x": "10 sayısı kendisiyle 4 kez çarpılır: 10000."
+},
+{
+"id": "m075",
+"k": "matematik",
+"q": "6² işleminin sonucu kaçtır?",
+"o": [
+"42",
+"12",
+"36",
+"6",
+"30"
+],
+"a": 2,
+"x": "6 sayısı kendisiyle 2 kez çarpılır: 36."
+},
+{
+"id": "m076",
+"k": "matematik",
+"q": "√169 kaçtır?",
+"o": [
+"84",
+"12",
+"13",
+"15",
+"14"
+],
+"a": 2,
+"x": "13 × 13 = 169 olduğundan √169 = 13."
+},
+{
+"id": "m077",
+"k": "matematik",
+"q": "√225 kaçtır?",
+"o": [
+"112",
+"16",
+"14",
+"15",
+"17"
+],
+"a": 3,
+"x": "15 × 15 = 225 olduğundan √225 = 15."
+},
+{
+"id": "m078",
+"k": "matematik",
+"q": "√196 kaçtır?",
+"o": [
+"98",
+"14",
+"13",
+"16",
+"15"
+],
+"a": 1,
+"x": "14 × 14 = 196 olduğundan √196 = 14."
+},
+{
+"id": "m079",
+"k": "matematik",
+"q": "√400 kaçtır?",
+"o": [
+"200",
+"19",
+"21",
+"20",
+"22"
+],
+"a": 3,
+"x": "20 × 20 = 400 olduğundan √400 = 20."
+},
+{
+"id": "m080",
+"k": "matematik",
+"q": "√625 kaçtır?",
+"o": [
+"25",
+"27",
+"24",
+"312",
+"26"
+],
+"a": 0,
+"x": "25 × 25 = 625 olduğundan √625 = 25."
+},
+{
+"id": "m081",
+"k": "matematik",
+"q": "250 TL’lik bir ürüne %20 zam yapılırsa yeni fiyatı kaç TL olur?",
+"o": [
+"288",
+"50",
+"325",
+"270",
+"300"
+],
+"a": 4,
+"x": "Zam tutarı 250 × 20 / 100 = 50 TL; yeni fiyat 300 TL."
+},
+{
+"id": "m082",
+"k": "matematik",
+"q": "1.200 TL’lik bir ürüne %15 zam yapılırsa yeni fiyatı kaç TL olur?",
+"o": [
+"1.215",
+"180",
+"1.380",
+"1.500",
+"1.320"
+],
+"a": 2,
+"x": "Zam tutarı 1.200 × 15 / 100 = 180 TL; yeni fiyat 1.380 TL."
+},
+{
+"id": "m083",
+"k": "matematik",
+"q": "480 TL’lik bir ürüne %25 zam yapılırsa yeni fiyatı kaç TL olur?",
+"o": [
+"505",
+"648",
+"576",
+"120",
+"600"
+],
+"a": 4,
+"x": "Zam tutarı 480 × 25 / 100 = 120 TL; yeni fiyat 600 TL."
+},
+{
+"id": "m084",
+"k": "matematik",
+"q": "3.500 TL’lik bir ürüne %10 zam yapılırsa yeni fiyatı kaç TL olur?",
+"o": [
+"3.850",
+"3.675",
+"4.200",
+"3.510",
+"350"
+],
+"a": 0,
+"x": "Zam tutarı 3.500 × 10 / 100 = 350 TL; yeni fiyat 3.850 TL."
+},
+{
+"id": "m085",
+"k": "matematik",
+"q": "400 TL’lik bir ürün %25 indirimle kaç TL’ye satılır?",
+"o": [
+"260",
+"100",
+"300",
+"340",
+"375"
+],
+"a": 2,
+"x": "İndirim tutarı 100 TL; indirimli fiyat 400 − 100 = 300 TL."
+},
+{
+"id": "m086",
+"k": "matematik",
+"q": "1.500 TL’lik bir ürün %30 indirimle kaç TL’ye satılır?",
+"o": [
+"1.470",
+"1.050",
+"450",
+"1.200",
+"900"
+],
+"a": 1,
+"x": "İndirim tutarı 450 TL; indirimli fiyat 1.500 − 450 = 1.050 TL."
+},
+{
+"id": "m087",
+"k": "matematik",
+"q": "800 TL’lik bir ürün %15 indirimle kaç TL’ye satılır?",
+"o": [
+"785",
+"120",
+"760",
+"600",
+"680"
+],
+"a": 4,
+"x": "İndirim tutarı 120 TL; indirimli fiyat 800 − 120 = 680 TL."
+},
+{
+"id": "m088",
+"k": "matematik",
+"q": "2.400 TL’lik bir ürün %40 indirimle kaç TL’ye satılır?",
+"o": [
+"2.360",
+"1.200",
+"1.680",
+"960",
+"1.440"
+],
+"a": 4,
+"x": "İndirim tutarı 960 TL; indirimli fiyat 2.400 − 960 = 1.440 TL."
+},
+{
+"id": "m089",
+"k": "matematik",
+"q": "İki sayının oranı 3/5, toplamları 64’tür. Birinci sayı kaçtır?",
+"o": [
+"32",
+"24",
+"27",
+"40",
+"21"
+],
+"a": 1,
+"x": "Toplam 8 parça; bir parça 64/8 = 8. Birinci sayı 3 × 8 = 24."
+},
+{
+"id": "m090",
+"k": "matematik",
+"q": "İki sayının oranı 2/7, toplamları 81’dir. Birinci sayı kaçtır?",
+"o": [
+"63",
+"18",
+"20",
+"40",
+"16"
+],
+"a": 1,
+"x": "Toplam 9 parça; bir parça 81/9 = 9. Birinci sayı 2 × 9 = 18."
+},
+{
+"id": "m091",
+"k": "matematik",
+"q": "İki sayının oranı 4/5, toplamları 72’dir. Birinci sayı kaçtır?",
+"o": [
+"40",
+"32",
+"36",
+"28",
+"37"
+],
+"a": 1,
+"x": "Toplam 9 parça; bir parça 72/9 = 8. Birinci sayı 4 × 8 = 32."
+},
+{
+"id": "m092",
+"k": "matematik",
+"q": "İki sayının oranı 5/3, toplamları 96’dır. Birinci sayı kaçtır?",
+"o": [
+"48",
+"36",
+"60",
+"65",
+"55"
+],
+"a": 2,
+"x": "Toplam 8 parça; bir parça 96/8 = 12. Birinci sayı 5 × 12 = 60."
+},
+{
+"id": "m093",
+"k": "matematik",
+"q": "Bir sayının 2/5’i 30 ise bu sayı kaçtır?",
+"o": [
+"60",
+"12",
+"80",
+"75",
+"70"
+],
+"a": 3,
+"x": "Sayı = 30 ÷ 2/5 = 30 × 5/2 = 75."
+},
+{
+"id": "m094",
+"k": "matematik",
+"q": "Bir sayının 3/4’ü 45 ise bu sayı kaçtır?",
+"o": [
+"56",
+"90",
+"60",
+"50",
+"64"
+],
+"a": 2,
+"x": "Sayı = 45 ÷ 3/4 = 45 × 4/3 = 60."
+},
+{
+"id": "m095",
+"k": "matematik",
+"q": "Bir sayının 5/8’i 40 ise bu sayı kaçtır?",
+"o": [
+"56",
+"64",
+"80",
+"72",
+"25"
+],
+"a": 1,
+"x": "Sayı = 40 ÷ 5/8 = 40 × 8/5 = 64."
+},
+{
+"id": "m096",
+"k": "matematik",
+"q": "Bir sayının 2/3’ü 56 ise bu sayı kaçtır?",
+"o": [
+"87",
+"61",
+"84",
+"81",
+"112"
+],
+"a": 2,
+"x": "Sayı = 56 ÷ 2/3 = 56 × 3/2 = 84."
+},
+{
+"id": "m097",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 6 saatte, B musluğu tek başına 3 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+"o": [
+"3",
+"4",
+"5",
+"9",
+"2"
+],
+"a": 4,
+"x": "Bir saatte birlikte 1/6 + 1/3 = 1/2 kadarını doldururlar; süre 2 saattir."
+},
+{
+"id": "m098",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 12 saatte, B musluğu tek başına 6 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+"o": [
+"18",
+"6",
+"4",
+"9",
+"5"
+],
+"a": 2,
+"x": "Bir saatte birlikte 1/12 + 1/6 = 1/4 kadarını doldururlar; süre 4 saattir."
+},
+{
+"id": "m099",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 10 saatte, B musluğu tek başına 15 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+"o": [
+"8",
+"12",
+"25",
+"7",
+"6"
+],
+"a": 4,
+"x": "Bir saatte birlikte 1/10 + 1/15 = 1/6 kadarını doldururlar; süre 6 saattir."
+},
+{
+"id": "m100",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 20 saatte, B musluğu tek başına 30 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+"o": [
+"12",
+"13",
+"25",
+"14",
+"50"
+],
+"a": 0,
+"x": "Bir saatte birlikte 1/20 + 1/30 = 1/12 kadarını doldururlar; süre 12 saattir."
+},
+{
+"id": "m101",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 4 saatte, B musluğu tek başına 12 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+"o": [
+"4",
+"5",
+"8",
+"3",
+"16"
+],
+"a": 3,
+"x": "Bir saatte birlikte 1/4 + 1/12 = 1/3 kadarını doldururlar; süre 3 saattir."
+},
+{
+"id": "m102",
+"k": "matematik",
+"q": "Aralarında 360 km bulunan iki araç saatte 50 km ve 70 km hızla birbirine doğru aynı anda yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+"o": [
+"3",
+"4",
+"5",
+"2",
+"7"
+],
+"a": 0,
+"x": "Birbirlerine yaklaşma hızı 50 + 70 = 120 km/sa; 360 / 120 = 3 saat."
+},
+{
+"id": "m103",
+"k": "matematik",
+"q": "Aralarında 450 km bulunan iki araç saatte 40 km ve 50 km hızla birbirine doğru aynı anda yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+"o": [
+"9",
+"6",
+"4",
+"5",
+"7"
+],
+"a": 3,
+"x": "Birbirlerine yaklaşma hızı 40 + 50 = 90 km/sa; 450 / 90 = 5 saat."
+},
+{
+"id": "m104",
+"k": "matematik",
+"q": "Aralarında 600 km bulunan iki araç saatte 70 km ve 80 km hızla birbirine doğru aynı anda yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+"o": [
+"8",
+"4",
+"3",
+"6",
+"5"
+],
+"a": 1,
+"x": "Birbirlerine yaklaşma hızı 70 + 80 = 150 km/sa; 600 / 150 = 4 saat."
+},
+{
+"id": "m105",
+"k": "matematik",
+"q": "Aralarında 280 km bulunan iki araç saatte 30 km ve 40 km hızla birbirine doğru aynı anda yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+"o": [
+"6",
+"5",
+"8",
+"4",
+"3"
+],
+"a": 3,
+"x": "Birbirlerine yaklaşma hızı 30 + 40 = 70 km/sa; 280 / 70 = 4 saat."
+},
+{
+"id": "m106",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 54’tür. Bu sayıların en küçüğü kaçtır?",
+"o": [
+"18",
+"20",
+"16",
+"14",
+"22"
+],
+"a": 2,
+"x": "Ortadaki sayı 54 / 3 = 18; sayılar 16, 18, 20."
+},
+{
+"id": "m107",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 78’dir. Bu sayıların en küçüğü kaçtır?",
+"o": [
+"28",
+"22",
+"30",
+"24",
+"26"
+],
+"a": 3,
+"x": "Ortadaki sayı 78 / 3 = 26; sayılar 24, 26, 28."
+},
+{
+"id": "m108",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 90’dır. Bu sayıların en küçüğü kaçtır?",
+"o": [
+"32",
+"26",
+"28",
+"34",
+"30"
+],
+"a": 2,
+"x": "Ortadaki sayı 90 / 3 = 30; sayılar 28, 30, 32."
+},
+{
+"id": "m109",
+"k": "matematik",
+"q": "Dört sayının aritmetik ortalaması 70’tir. Bu sayılardan üçü 60, 75 ve 80 ise dördüncü sayı kaçtır?",
+"o": [
+"65",
+"71",
+"60",
+"75",
+"70"
+],
+"a": 0,
+"x": "Dört sayının toplamı 4 × 70 = 280; dördüncü sayı 280 − 215 = 65."
+},
+{
+"id": "m110",
+"k": "matematik",
+"q": "Dört sayının aritmetik ortalaması 85’tir. Bu sayılardan üçü 90, 80 ve 82 ise dördüncü sayı kaçtır?",
+"o": [
+"88",
+"98",
+"83",
+"93",
+"85"
+],
+"a": 0,
+"x": "Dört sayının toplamı 4 × 85 = 340; dördüncü sayı 340 − 252 = 88."
+},
+{
+"id": "m111",
+"k": "matematik",
+"q": "Dört sayının aritmetik ortalaması 50’dir. Bu sayılardan üçü 40, 55 ve 45 ise dördüncü sayı kaçtır?",
+"o": [
+"50",
+"65",
+"70",
+"60",
+"55"
+],
+"a": 3,
+"x": "Dört sayının toplamı 4 × 50 = 200; dördüncü sayı 200 − 140 = 60."
+},
+{
+"id": "m112",
+"k": "matematik",
+"q": "Kenarları 12 cm ve 7 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"19",
+"84",
+"38",
+"36",
+"40"
+],
+"a": 2,
+"x": "Çevre = 2 × (12 + 7) = 38 cm."
+},
+{
+"id": "m113",
+"k": "matematik",
+"q": "Kenarları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"24",
+"26",
+"28",
+"13",
+"36"
+],
+"a": 1,
+"x": "Çevre = 2 × (9 + 4) = 26 cm."
+},
+{
+"id": "m114",
+"k": "matematik",
+"q": "Kenarları 15 cm ve 10 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"25",
+"52",
+"150",
+"50",
+"48"
+],
+"a": 3,
+"x": "Çevre = 2 × (15 + 10) = 50 cm."
+},
+{
+"id": "m115",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısının ölçüleri 50° ve 60° olarak veriliyor. Üçüncü açısı kaç derecedir?",
+"o": [
+"70",
+"250",
+"60",
+"80",
+"110"
+],
+"a": 0,
+"x": "Üçgenin iç açıları toplamı 180°; 180 − 50 − 60 = 70°."
+},
+{
+"id": "m116",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısının ölçüleri 35° ve 85° olarak veriliyor. Üçüncü açısı kaç derecedir?",
+"o": [
+"70",
+"60",
+"240",
+"120",
+"50"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°; 180 − 35 − 85 = 60°."
+},
+{
+"id": "m117",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısının ölçüleri 90° ve 45° olarak veriliyor. Üçüncü açısı kaç derecedir?",
+"o": [
+"55",
+"135",
+"225",
+"35",
+"45"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°; 180 − 90 − 45 = 45°."
+},
+{
+"id": "m118",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısının ölçüleri 72° ve 48° olarak veriliyor. Üçüncü açısı kaç derecedir?",
+"o": [
+"50",
+"120",
+"240",
+"60",
+"70"
+],
+"a": 3,
+"x": "Üçgenin iç açıları toplamı 180°; 180 − 72 − 48 = 60°."
+},
+{
+"id": "m119",
+"k": "matematik",
+"q": "2x − 7 = 15 ise x kaçtır?",
+"o": [
+"13",
+"4",
+"11",
+"12",
+"10"
+],
+"a": 2,
+"x": "2x = 15 + 7 = 22 ⇒ x = 11."
+},
+{
+"id": "m120",
+"k": "matematik",
+"q": "3x − 5 = 25 ise x kaçtır?",
+"o": [
+"11",
+"9",
+"10",
+"12",
+"13"
+],
+"a": 2,
+"x": "3x = 25 + 5 = 30 ⇒ x = 10."
+},
+{
+"id": "m121",
+"k": "matematik",
+"q": "5x − 8 = 47 ise x kaçtır?",
+"o": [
+"12",
+"14",
+"13",
+"10",
+"11"
+],
+"a": 4,
+"x": "5x = 47 + 8 = 55 ⇒ x = 11."
+},
+{
+"id": "m122",
+"k": "matematik",
+"q": "4x − 9 = 35 ise x kaçtır?",
+"o": [
+"12",
+"14",
+"13",
+"11",
+"10"
+],
+"a": 3,
+"x": "4x = 35 + 9 = 44 ⇒ x = 11."
+},
+{
+"id": "m123",
+"k": "matematik",
+"q": "Bir sınıftaki öğrencilerin %40’ı kızdır. Sınıfta 30 kız öğrenci olduğuna göre sınıf mevcudu kaçtır?",
+"o": [
+"75",
+"70",
+"150",
+"85",
+"80"
+],
+"a": 0,
+"x": "Mevcut × 40 / 100 = 30 ⇒ mevcut = 30 × 100 / 40 = 75."
+},
+{
+"id": "m124",
+"k": "matematik",
+"q": "Bir sınıftaki öğrencilerin %25’i kızdır. Sınıfta 12 kız öğrenci olduğuna göre sınıf mevcudu kaçtır?",
+"o": [
+"58",
+"37",
+"48",
+"53",
+"43"
+],
+"a": 2,
+"x": "Mevcut × 25 / 100 = 12 ⇒ mevcut = 12 × 100 / 25 = 48."
+},
+{
+"id": "m125",
+"k": "matematik",
+"q": "Bir sınıftaki öğrencilerin %60’ı kızdır. Sınıfta 27 kız öğrenci olduğuna göre sınıf mevcudu kaçtır?",
+"o": [
+"55",
+"50",
+"87",
+"45",
+"40"
+],
+"a": 3,
+"x": "Mevcut × 60 / 100 = 27 ⇒ mevcut = 27 × 100 / 60 = 45."
+},
+{
+"id": "m126",
+"k": "matematik",
+"q": "Bir sınıftaki öğrencilerin %35’i kızdır. Sınıfta 14 kız öğrenci olduğuna göre sınıf mevcudu kaçtır?",
+"o": [
+"50",
+"40",
+"35",
+"45",
+"49"
+],
+"a": 1,
+"x": "Mevcut × 35 / 100 = 14 ⇒ mevcut = 14 × 100 / 35 = 40."
 }
 ]
 }
