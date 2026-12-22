@@ -466,7 +466,17 @@
    "2332195",
    "2332192",
    "2332189",
-   "2331332"
+   "2331332",
+   "2333858",
+   "2333837",
+   "2333826",
+   "2333795",
+   "2333787",
+   "2333786",
+   "2333783",
+   "2333782",
+   "2333781",
+   "2333779"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -763,26 +773,12 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PdFpiNnNFVzhpd1lTVE1OWmUzY2dvSEdxc2gzRjZic0ZIaE1JNEVEc1g2eWVROGNUbUJHU1U1X0ZTeWFpLTNoTUdzNmUxSldydjFSTnFFcFlWdXY3VXFld1ZOT3F0TjFqOHJxeg?oc=5",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXNJeVBueWZMOVgwSnNOeUQ4TTVHOXgyd0JONDNqcE9pYXFkOVJSa2hGQk5rbHQtSkhWLWdlTExxYnp6Y3lEZWxKODY2YlpvU0dRRjI2Vi1HWFk3Q09lekJzcnBtTHhrLXlqenROTUhqZVFwZkpKbk9BYjVhenI1MzlsemE3WGVkYVdTYTlVNEplbTRQMkplQm4tczZkS1NXNzFlbWpR0gGrAUFVX3lxTE1CeEZhcElyTE5JTDNGMGVIbUVFM0JDdFlhemc3enAzM2dzVlhVUHVpc2xGZW1iQWxHalRWdHFvdW5yTU1GeHhCTnVZY0V2a3VTS1ozbzY4UVhxbGhVcW5qTjN0Qm1JZWc5X2NiNGxFcGx5LUNnc1FNMjJocllhMzBoS3FrQzg4MU95NTJ6Z0pmdHhXLTFqZ05RdTRJLXIzaUJ5cHNXMU1USW1yOA?oc=5",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDRUMFMzVS1DdjdFbGRKNUpMbEt5T0RwdThKYzdGTEMxaHpKb2RlVm9zb05IcHE0WU42Z2w1X05UUS1aT1l4elZuamVFNUZLMlFUTm9BcnNwRFd0QmU3YVVna2pmT0hOV3M4WG9waXctOGlYNW5oQy1IX3hTbVZPYVBSbVF5dmNWRkkzT213?oc=5",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0ZSYW5EZk05NUZiOEpnUTlzaUV6dFE3OHNwaTFEaGZfNlpDQktncnhSeFJzZmZTemkxeWdTS3VSRUJZUm94SkhVSmZwUDM0SUZoaEdDTnF5TjVsYjZ1OUFSTkdiZm9XSi1CMzk3Uk9pZDNWZmw3VGx2M3dSM3dXbEdIYTR2VmM4aVlPUHJvLXBCM1NjcFBmNzg3X3dQb3AxZi1TSFI4TGZHQ0FB0gGyAUFVX3lxTE52bjFsWVdaWWc4dEpTellCd1lqMzdmc1UzSHY5bjFGcnFLUllzd3J6alJXemduWWd1YkMyV28wM2RycmlwY0dVbVl2elJ6Nl9EUW1QbDdPSEdhaGFneHpCTjdRcTRkbDc1VHNnZkV5a2ZYNG93Z0JuWFJMc2JRTEUyM2EzNVhXdTk2SzJvZXRfMjR5aGpvRmZJSDIxY05BZDdRRmdETDlCc2syVVhXNzQ3NHc?oc=5"
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0ZSYW5EZk05NUZiOEpnUTlzaUV6dFE3OHNwaTFEaGZfNlpDQktncnhSeFJzZmZTemkxeWdTS3VSRUJZUm94SkhVSmZwUDM0SUZoaEdDTnF5TjVsYjZ1OUFSTkdiZm9XSi1CMzk3Uk9pZDNWZmw3VGx2M3dSM3dXbEdIYTR2VmM4aVlPUHJvLXBCM1NjcFBmNzg3X3dQb3AxZi1TSFI4TGZHQ0FB0gGyAUFVX3lxTE52bjFsWVdaWWc4dEpTellCd1lqMzdmc1UzSHY5bjFGcnFLUllzd3J6alJXemduWWd1YkMyV28wM2RycmlwY0dVbVl2elJ6Nl9EUW1QbDdPSEdhaGFneHpCTjdRcTRkbDc1VHNnZkV5a2ZYNG93Z0JuWFJMc2JRTEUyM2EzNVhXdTk2SzJvZXRfMjR5aGpvRmZJSDIxY05BZDdRRmdETDlCc2syVVhXNzQ3NHc?oc=5",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTRLNDJUQ25LVXo1dDJGcFJ5cWhOd0txWV85OVVBendTSWd3blV5SGdWMWdsdUxzTnJmRldETkFsNHpJRWJCMXNnSk9lcmhfRkd3RENJcEIxanpac3hFRHZrcTJYZFR3S29ZNEhqamhzYTV0U2NlT2NPZWpnajR1MVc3TUk?oc=5",
+   "https://www.bugunkocaeli.com.tr/22-aralik-2026-resmi-gazete-kararlari-8-bin-939-isci-alimi-yapilacak"
   ]
  },
  "kuyruk": [
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı</b>\n📍 T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı · Ankara\n👔 Diyanet\n⏳ Son başvuru: <b>28 Aralık</b> (11 gün kaldı)\n🗓️ Yayın: 17 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı</b>\n📍 T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı · Ankara\n👔 Diyanet\n⏳ Son başvuru: <b>28 Aralık</b> (11 gün kaldı)\n🗓️ Yayın: 17 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı</b>\n📍 T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı · Ankara\n👔 Diyanet\n⏳ Son başvuru: <b>28 Aralık</b> (11 gün kaldı)\n🗓️ Yayın: 17 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>SON DAKİKA | Emekli zammında 60-30-10 formülü gündemde! 2027 maaşları için 3 aşamalı plan: İşte yeni zam tablo</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTGhoT3N2Ny01Tmk4RHZ2SUlvdklQYjV0TFdWUThocDZjVEZheDVTZWs2VHV0WU9jNzlpaVBJUnFBZDhVcjR4RVFmVUcyUTFOcjFTQ2Q3WVJDMEN1UjQ5YVhrVVlpdzNkSkdtbmVlWVhBcy05eDgzU0FyZDFycDhRZDllN3pvUi0xYUlxYmVSR0VQREF4eW1BaE5iRjQ3c0hyYzc4a1VRU0VxWmlMNTFCd2w1eTh3RGNPTC1raHhrbUJmWS04M3dhaUpmWGVWUEZIOHoyMXZrTGJrM0lXeUpKdmN6VF96Yl8xZWfSAewBQVVfeXFMTkZ1c29sOGpYU1lXdmhkSkdvLWlaY2o0N2hoU0p3YTQ5d2tfRTIwYVQwLWNJRmR6X0l2Z2NEM21vR0FNLTFEUlcwRXJFU0dERTFXZjA5VFVPa2txa0RCSmVKaHNyQ1JFTEFTT3hlMktxcEFRZG1fZ3AzaFVGSjJrX0RzZnZFbERJQUJMZ0x0a1NPOGVNNHM4ZXJ1dW9MTEtUVlZybzAyWEw5bWwxdTNPaS1OTEpNaDN4d3ZLUTlpXzZtNGszM013NElnRVVLbHg1N3lEVGlmNlZkSmdfZFZmNTlUbHFVZDJ4WUN3REg?oc=5\">Haberin devamı</a> · Sabah\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
   {
    "tur": "haber",
    "metin": "📰 <b>Hemşirelerin nöbet ücretinde emsal karar</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPN3NqWmNiZ1U0OHEyVlFUN3QzRzJXczRPZ0w3WDROYk5zNnpDRXNQN2JjTVRNdTltYVlXWmU4cVJlbjh1Y3F0UWxMbnNGNlBpSGRWYXRwWW53NlJ5OVhVaUg5QXdydlAxclNxNGNIcHBRRmVMcjd2T0ZUMWNYRFFBdVZzSnFMcWVKd1Fja9IBlAFBVV95cUxOSmtJcjlpaWZlZGhsd181UTRhY0xROGJhYVBsc3AxenE4eWtMZlgwZ2J5dVRzN3R6NWxKU2NybkZfR1lONUNlVnRHbGZXMXZhaXlTcmNoSlR6dHJoZTlnVXpfZXduTkk4SHE0TGE2cDJMM3ZUS2NVYXZhbkE4T3ByUWJRYlRCQTl3eVpabEFXek5lRk9D?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
@@ -950,19 +946,39 @@
   {
    "tur": "haber",
    "metin": "📰 <b>696 Sayılı KHK ile kadroya geçen işçilere tayin yasağı olmayacak</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0ZSYW5EZk05NUZiOEpnUTlzaUV6dFE3OHNwaTFEaGZfNlpDQktncnhSeFJzZmZTemkxeWdTS3VSRUJZUm94SkhVSmZwUDM0SUZoaEdDTnF5TjVsYjZ1OUFSTkdiZm9XSi1CMzk3Uk9pZDNWZmw3VGx2M3dSM3dXbEdIYTR2VmM4aVlPUHJvLXBCM1NjcFBmNzg3X3dQb3AxZi1TSFI4TGZHQ0FB0gGyAUFVX3lxTE52bjFsWVdaWWc4dEpTellCd1lqMzdmc1UzSHY5bjFGcnFLUllzd3J6alJXemduWWd1YkMyV28wM2RycmlwY0dVbVl2elJ6Nl9EUW1QbDdPSEdhaGFneHpCTjdRcTRkbDc1VHNnZkV5a2ZYNG93Z0JuWFJMc2JRTEUyM2EzNVhXdTk2SzJvZXRfMjR5aGpvRmZJSDIxY05BZDdRRmdETDlCc2syVVhXNzQ3NHc?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak</b>\n📍 Sağlık Bakanlığı · Ankara\n👔 Sağlık\n⏳ Son başvuru: <b>28 Aralık</b> (6 gün kaldı)\n🗓️ Yayın: 22 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı</b>\n📍 Vakıflar Genel Müdürlüğü · Ankara\n⏳ Son başvuru: <b>15 Ocak</b> (24 gün kaldı)\n🗓️ Yayın: 22 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı</b>\n📍 Vakıflar Genel Müdürlüğü · Ankara\n⏳ Son başvuru: <b>15 Ocak</b> (24 gün kaldı)\n🗓️ Yayın: 22 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Memur Darülaceze'ye bile kabul edilmedi</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTRLNDJUQ25LVXo1dDJGcFJ5cWhOd0txWV85OVVBendTSWd3blV5SGdWMWdsdUxzTnJmRldETkFsNHpJRWJCMXNnSk9lcmhfRkd3RENJcEIxanpac3hFRHZrcTJYZFR3S29ZNEhqamhzYTV0U2NlT2NPZWpnajR1MVc3TUk?oc=5\">Haberin devamı</a> · Yeni Şafak\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>☀️ 22 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de memur haklarını değiştiren bir düzenleme yok; Sağlık Bakanlığı'nın 8.939 sürekli işçi alım ilanı çıktı, başvurular 22-28 Aralık'ta İŞKUR'dan. Sivil memurların orduevi yasağı AYM'ye taşındı. Ocak zammı için gözler aralık enflasyonunda.\n\n🔗 <a href=\"https://www.bugunkocaeli.com.tr/22-aralik-2026-resmi-gazete-kararlari-8-bin-939-isci-alimi-yapilacak\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
  "gun": {
   "t": "2026-12-22",
-  "gonderilen": 0,
-  "kamu": 0,
-  "akademik": 0,
-  "haber": 3,
+  "gonderilen": 4,
+  "kamu": 3,
+  "akademik": 5,
+  "haber": 5,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 0,
- "son_calisma": "2026-12-22T06:32+03:00",
+ "son_kanal": 1797936618.6944993,
+ "son_calisma": "2026-12-22T13:50+03:00",
  "sahip_x": "374577208810919338"
 }
