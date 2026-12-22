@@ -1,0 +1,4318 @@
+{
+"updated": "2026-12-22",
+"not": "GYS ortak konular için özgün sorular; ÖSYM veya kurum sınav sorusu değildir. Mevzuat sorularının altında dayanak maddesi yazar.",
+"items": [
+{
+"id": "k001",
+"k": "dmk",
+"q": "657 sayılı Devlet Memurları Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1982",
+"1950",
+"1961",
+"1965",
+"1971"
+],
+"a": 3,
+"x": "657 sayılı Kanun 14 Temmuz 1965’te kabul edildi. (Dayanak: 657 s. Kanun)"
+},
+{
+"id": "k002",
+"k": "dmk",
+"q": "657 sayılı Kanun’un 4. maddesine göre aşağıdakilerden hangisi kamu hizmetlerinin yürütülmesinde sayılan istihdam şekillerinden değildir?",
+"o": [
+"Gönüllü personel",
+"İşçi",
+"Geçici personel",
+"Memur",
+"Sözleşmeli personel"
+],
+"a": 0,
+"x": "657/4’e göre istihdam şekilleri memur, sözleşmeli personel, geçici personel ve işçidir. (Dayanak: 657 md.4)"
+},
+{
+"id": "k003",
+"k": "dmk",
+"q": "Devlet memurlarının siyasi partilere üye olamaması 657 sayılı Kanun’da hangi ödev başlığıyla ilgilidir?",
+"o": [
+"Sadakat",
+"Hizmet kusuru",
+"Mal bildirimi",
+"Tarafsızlık ve devlete bağlılık",
+"Davranış ve işbirliği"
+],
+"a": 3,
+"x": "Memurlar görevlerini yerine getirirken siyasi parti ayrımı yapamaz ve siyasi partilere üye olamaz (md.7). (Dayanak: 657 md.7)"
+},
+{
+"id": "k004",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre amirden aldığı emri kanuna aykırı gören memur ne yapar?",
+"o": [
+"Emri verenin amirine dava açar",
+"Görevden çekilir",
+"Emri hemen yerine getirir",
+"Emri yerine getirip sonra şikâyet eder",
+"Emri yerine getirmez ve aykırılığı emri verene bildirir"
+],
+"a": 4,
+"x": "Memur kanuna aykırı gördüğü emri yerine getirmez ve aykırılığı emri verene bildirir. Amir emrinde ısrar eder ve yazıyla yenilerse emir yerine getirilir; ancak konusu suç teşkil eden emir hiçbir şekilde yerine getirilmez. (Dayanak: 657 md.11)"
+},
+{
+"id": "k005",
+"k": "dmk",
+"q": "Amir, kanuna aykırı bulunan emrinde ısrar edip emri yazıyla yenilerse hangi emir yine de yerine getirilmez?",
+"o": [
+"Sözlü verilen emir",
+"Konusu suç teşkil eden emir",
+"Mesai dışı verilen emir",
+"Bütçeyle ilgili emir",
+"Başka birimi ilgilendiren emir"
+],
+"a": 1,
+"x": "657/11’e göre konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; yerine getiren sorumluluktan kurtulamaz. (Dayanak: 657 md.11)"
+},
+{
+"id": "k006",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre kişiler, kamu görevinden doğan zararlar için kime karşı dava açar?",
+"o": [
+"Memurun amirine",
+"Görevin ifa edildiği kuruma (idareye)",
+"Doğrudan ilgili memura",
+"Memurun sendikasına",
+"Sayıştaya"
+],
+"a": 1,
+"x": "Kişiler kamu hukukuna ilişkin görevden doğan zararlardan dolayı memur aleyhine değil, kurum aleyhine dava açar; kurum genel hükümlere göre memura rücu eder. (Dayanak: 657 md.13)"
+},
+{
+"id": "k007",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre devlet memurlarının basına bilgi veya demeç vermesi hakkında hangisi doğrudur?",
+"o": [
+"Her memur serbestçe demeç verebilir",
+"Yalnızca hafta sonu verilebilir",
+"Hiçbir koşulda bilgi verilemez",
+"Ancak bu konuda yetkili kılınanlar bilgi verebilir",
+"Yalnızca sendika temsilcileri verebilir"
+],
+"a": 3,
+"x": "Memurlar kamu hizmetleriyle ilgili olarak basına bilgi veya demeç veremez; bu yetki mevzuatta belirlenen görevlilere aittir. (Dayanak: 657 md.15)"
+},
+{
+"id": "k008",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurlar görevlerini yaptıkları sırada veya görevleri sebebiyle hediye isteyebilir mi?",
+"o": [
+"Yalnızca yabancılardan kabul edebilir",
+"Evet, değeri düşükse isteyebilir",
+"Evet, amirin izniyle her türlü hediyeyi alabilir",
+"Hayır, doğrudan veya aracı eliyle hediye isteyemez ve kabul edemez",
+"Yalnızca bayramlarda kabul edebilir"
+],
+"a": 3,
+"x": "Memurların görevleri sebebiyle doğrudan veya aracı eliyle hediye istemeleri ve kabul etmeleri yasaktır. (Dayanak: 657 md.29)"
+},
+{
+"id": "k009",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre devlet memurluğuna alınmada aranan genel yaş şartı nedir?",
+"o": [
+"20 yaşını doldurmuş olmak",
+"18 yaşını doldurmuş olmak",
+"25 yaşını doldurmuş olmak",
+"21 yaşını doldurmuş olmak",
+"16 yaşını doldurmuş olmak"
+],
+"a": 1,
+"x": "Memurluğa alınmada genel şartlardan biri 18 yaşını doldurmuş olmaktır. (Dayanak: 657 md.48)"
+},
+{
+"id": "k010",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre devlet memurluğuna alınacaklarda aranan genel şartlardan biri hangisidir?",
+"o": [
+"Lisans mezunu olmak",
+"Askerliğini yedek subay olarak yapmış olmak",
+"Türk vatandaşı olmak",
+"Ehliyet sahibi olmak",
+"Evli olmak"
+],
+"a": 2,
+"x": "Türk vatandaşı olmak memurluğa alınmada aranan genel şartlardandır. (Dayanak: 657 md.48)"
+},
+{
+"id": "k011",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre çekilmek isteyen memurun yerine atanan kişi ne kadar süre içinde gelmez ve vekil de atanmazsa memur üstüne haber vererek görevini bırakabilir?",
+"o": [
+"3 ay",
+"2 ay",
+"1 ay",
+"15 gün",
+"6 ay"
+],
+"a": 2,
+"x": "Çekilmek isteyen memur yerine atanan kişinin gelmesine veya çekilme isteğinin kabulüne kadar görevine devam eder; yerine atanan kişi bir aya kadar gelmez veya vekil atanmazsa üstüne haber vererek görevini bırakabilir. (Dayanak: 657 md.94)"
+},
+{
+"id": "k012",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre kullanılmayan yıllık izinler için hangisi doğrudur?",
+"o": [
+"Tüm yılların izni birikir",
+"Hiçbir izin birleştirilemez",
+"Her yılın izni o yıl bitmezse sonraki iki yıla aktarılır",
+"Cari yıl ile bir önceki yılın izni birleştirilebilir",
+"Kullanılmayan izin paraya çevrilir"
+],
+"a": 3,
+"x": "Birbirini izleyen iki yılın izni bir arada verilebilir; cari yıl ile bir önceki yıl hariç önceki yıllara ait kullanılmayan izinler düşer. (Dayanak: 657 md.103)"
+},
+{
+"id": "k013",
+"k": "dmk",
+"q": "Güncel düzenlemeye göre kadın memura doğum nedeniyle verilen analık izni toplam kaç haftadır?",
+"o": [
+"20",
+"16",
+"24",
+"18",
+"32"
+],
+"a": 2,
+"x": "Analık izni doğumdan önce 8, sonra 16 hafta olmak üzere toplam 24 haftadır (7578 sayılı Kanun değişikliği). (Dayanak: 657 md.104)"
+},
+{
+"id": "k014",
+"k": "dmk",
+"q": "Kadın memura süt izni olarak doğum sonrası ilk altı ayda günde kaç saat verilir?",
+"o": [
+"1 saat",
+"1,5 saat",
+"4 saat",
+"2 saat",
+"3 saat"
+],
+"a": 4,
+"x": "Analık izni bitiminden itibaren ilk altı ayda günde üç saat, ikinci altı ayda günde bir buçuk saat süt izni verilir. (Dayanak: 657 md.104)"
+},
+{
+"id": "k015",
+"k": "dmk",
+"q": "Memura amirinin takdiriyle verilebilecek mazeret izni yılda toplam en fazla kaç gündür?",
+"o": [
+"5",
+"20",
+"15",
+"10",
+"7"
+],
+"a": 3,
+"x": "Memura mazereti nedeniyle yetkili amirin takdirine bağlı olarak bir yılda toplam on gün mazeret izni verilebilir. (Dayanak: 657 md.104)"
+},
+{
+"id": "k016",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre “uyarma” cezası nedir?",
+"o": [
+"Kademe ilerlemesinin durdurulması",
+"Memuriyetten çıkarılması",
+"Memura görevinde ve davranışlarında daha dikkatli olması gerektiğinin yazı ile bildirilmesi",
+"Memurun kusurlu sayıldığının yazı ile bildirilmesi",
+"Brüt aylıktan kesinti yapılması"
+],
+"a": 2,
+"x": "Uyarma, memura görevinde ve davranışlarında daha dikkatli olması gerektiğinin yazıyla bildirilmesidir. (Dayanak: 657 md.125)"
+},
+{
+"id": "k017",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre “kınama” cezası nedir?",
+"o": [
+"Başka bir ile atanması",
+"Memura daha dikkatli olması gerektiğinin bildirilmesi",
+"Kademe ilerlemesinin durdurulması",
+"Brüt aylıktan kesinti yapılması",
+"Memura görevinde veya davranışlarında kusurlu sayıldığının yazı ile bildirilmesi"
+],
+"a": 4,
+"x": "Kınama, memura görevinde veya davranışlarında kusurlu sayıldığının yazıyla bildirilmesidir. (Dayanak: 657 md.125)"
+},
+{
+"id": "k018",
+"k": "dmk",
+"q": "Aylıktan kesme cezasında memurun brüt aylığından ne kadar kesinti yapılır?",
+"o": [
+"1/30 – 1/8 arası",
+"1/10 – 1/4 arası",
+"1/2 – 1/3 arası",
+"Tamamı",
+"1/8 – 1/4 arası"
+],
+"a": 0,
+"x": "Aylıktan kesme cezası memurun brüt aylığından 1/30–1/8 arasında kesinti yapılmasıdır. (Dayanak: 657 md.125)"
+},
+{
+"id": "k019",
+"k": "dmk",
+"q": "Kademe ilerlemesinin durdurulması cezasında kademe ilerlemesi ne kadar süreyle durdurulur?",
+"o": [
+"1 – 3 yıl",
+"3 – 5 yıl",
+"6 ay – 1 yıl",
+"5 – 10 yıl",
+"1 – 6 ay"
+],
+"a": 0,
+"x": "Kademe ilerlemesinin durdurulması fiilin ağırlık derecesine göre 1–3 yıl arasıdır. (Dayanak: 657 md.125)"
+},
+{
+"id": "k020",
+"k": "dmk",
+"q": "Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında disiplin soruşturmasına fiilin işlendiği tarihten itibaren ne kadar sürede başlanmazsa zamanaşımı oluşur?",
+"o": [
+"5 yıl",
+"2 yıl",
+"1 yıl",
+"1 ay",
+"6 ay"
+],
+"a": 2,
+"x": "Bu cezalarda bir yıl, devlet memurluğundan çıkarma cezasında iki yıl içinde soruşturmaya başlanmazsa ceza verme yetkisi zamanaşımına uğrar. (Dayanak: 657 md.127)"
+},
+{
+"id": "k021",
+"k": "dmk",
+"q": "Devlet memurluğundan çıkarma cezasını gerektiren fiilde disiplin soruşturmasına kaç yıl içinde başlanmalıdır?",
+"o": [
+"3",
+"2",
+"5",
+"10",
+"1"
+],
+"a": 1,
+"x": "Çıkarma cezasında soruşturmaya fiilin işlendiği tarihten itibaren iki yıl içinde başlanmalıdır. (Dayanak: 657 md.127)"
+},
+{
+"id": "k022",
+"k": "dmk",
+"q": "Disiplin soruşturmasına başlandıktan sonra en geç ne kadar sürede ceza verilmezse ceza verme yetkisi zamanaşımına uğrar?",
+"o": [
+"2 yıl",
+"1 yıl",
+"3 ay",
+"6 ay",
+"1 ay"
+],
+"a": 3,
+"x": "Soruşturmaya başlandığı tarihten itibaren altı ay içinde disiplin cezası verilmezse ceza verme yetkisi zamanaşımına uğrar. (Dayanak: 657 md.127)"
+},
+{
+"id": "k023",
+"k": "dmk",
+"q": "Disiplin soruşturmasında memura savunması için verilecek süre en az kaç gündür?",
+"o": [
+"7",
+"5",
+"10",
+"3",
+"15"
+],
+"a": 0,
+"x": "Hakkında soruşturma yapılan memura savunması için yedi günden az olmamak üzere süre verilir. (Dayanak: 657 md.130)"
+},
+{
+"id": "k024",
+"k": "dmk",
+"q": "Disiplin cezalarına karşı itiraz süresi, kararın tebliğinden itibaren kaç gündür?",
+"o": [
+"15",
+"10",
+"5",
+"7",
+"30"
+],
+"a": 3,
+"x": "Disiplin amirlerince verilen cezalara karşı tebliğden itibaren yedi gün içinde itiraz edilebilir. (Dayanak: 657 md.135)"
+},
+{
+"id": "k025",
+"k": "dmk",
+"q": "İtiraz mercileri disiplin cezasına yapılan itirazı en geç kaç gün içinde karara bağlar?",
+"o": [
+"7",
+"15",
+"60",
+"45",
+"30"
+],
+"a": 4,
+"x": "İtiraz mercileri itiraz üzerine 30 gün içinde karar vermek zorundadır. (Dayanak: 657 md.135)"
+},
+{
+"id": "k026",
+"k": "dmk",
+"q": "Uyarma ve kınama cezaları, uygulanmasından kaç yıl sonra memurun silinmesi talebiyle sicilden silinebilir?",
+"o": [
+"2",
+"5",
+"15",
+"10",
+"3"
+],
+"a": 1,
+"x": "Uyarma ve kınama 5 yıl, diğer cezalar (çıkarma hariç) 10 yıl sonra memurun başvurusuyla silinebilir. (Dayanak: 657 md.133)"
+},
+{
+"id": "k027",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurlara doğumdan sonra isteği üzerine verilebilecek aylıksız izin en çok kaç aydır?",
+"o": [
+"24",
+"6",
+"18",
+"36",
+"12"
+],
+"a": 0,
+"x": "Doğum yapan memura veya eşi doğum yapan memura istekleri üzerine 24 aya kadar aylıksız izin verilir. (Dayanak: 657 md.108)"
+},
+{
+"id": "k028",
+"k": "dmk",
+"q": "657 sayılı Kanun’un 4/C maddesi hangi istihdam şeklini düzenler?",
+"o": [
+"Geçici personel",
+"Sözleşmeli personel",
+"İşçi",
+"Kamu görevlisi olmayan danışman",
+"Memur"
+],
+"a": 0,
+"x": "4/A memur, 4/B sözleşmeli personel, 4/C geçici personel, 4/D işçidir. (Dayanak: 657 md.4)"
+},
+{
+"id": "k029",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre adaylık süresi içinde başarısız olan aday memur için ne yapılır?",
+"o": [
+"Memurlukla ilişiği kesilir",
+"Asaleti onaylanır",
+"Başka ile atanır",
+"Aylıksız izne ayrılır",
+"Kademe ilerlemesi durdurulur"
+],
+"a": 0,
+"x": "Adaylık süresi içinde başarısız olduğu anlaşılan adayın memurlukla ilişiği kesilir. (Dayanak: 657 md.56)"
+},
+{
+"id": "b001",
+"k": "dilekce",
+"q": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun hangi yıl kabul edilmiştir?",
+"o": [
+"1965",
+"1990",
+"2004",
+"1984",
+"2003"
+],
+"a": 3,
+"x": "3071 sayılı Kanun 1 Kasım 1984’te kabul edildi. (Dayanak: 3071 s. Kanun)"
+},
+{
+"id": "b002",
+"k": "dilekce",
+"q": "3071 sayılı Kanun’a göre Türkiye’de ikamet eden yabancılar dilekçe hakkını hangi şartla kullanabilir?",
+"o": [
+"Karşılıklılık esasına uyulması ve dilekçenin Türkçe yazılması",
+"Noter onayı",
+"Büyükelçilik aracılığıyla başvurmaları",
+"Türk vatandaşı bir kefil göstermeleri",
+"Hiçbir şart aranmaz"
+],
+"a": 0,
+"x": "Türkiye’de ikamet eden yabancılar karşılıklılık esasına uyulması ve dilekçelerini Türkçe yazmaları kaydıyla bu haktan yararlanır. (Dayanak: 3071 md.3)"
+},
+{
+"id": "b003",
+"k": "dilekce",
+"q": "3071 sayılı Kanun’a göre aşağıdakilerden hangisi dilekçede bulunması gereken unsurlardan biridir?",
+"o": [
+"Noter onayı",
+"Dilekçe sahibinin imzası",
+"Fotoğraf",
+"Avukat imzası",
+"Harç makbuzu"
+],
+"a": 1,
+"x": "Dilekçede sahibinin adı, soyadı, imzası ve iş veya ikametgâh adresi bulunmalıdır. (Dayanak: 3071 md.4)"
+},
+{
+"id": "b004",
+"k": "dilekce",
+"q": "Dilekçe konusuyla ilgili olmayan bir idari makama verilirse ne yapılır?",
+"o": [
+"Dilekçe sahibine iade edilir, bilgi verilmez",
+"Arşive kaldırılır",
+"Savcılığa bildirilir",
+"Yetkili makama gönderilir ve dilekçe sahibine bilgi verilir",
+"Hemen reddedilir"
+],
+"a": 3,
+"x": "Dilekçe yetkili olmayan bir makama verilmişse o makam dilekçeyi yetkili makama gönderir ve dilekçe sahibine bilgi verir. (Dayanak: 3071 md.5)"
+},
+{
+"id": "b005",
+"k": "dilekce",
+"q": "3071 sayılı Kanun’a göre aşağıdaki dilekçelerden hangisi incelenmez?",
+"o": [
+"Yargı mercilerinin görevine giren konulara ilişkin dilekçe",
+"Kamuyla ilgili şikâyet içeren dilekçe",
+"Adres ve imza içeren dilekçe",
+"Kişinin kendisiyle ilgili dilek içeren dilekçe",
+"Elektronik ortamda verilen dilekçe"
+],
+"a": 0,
+"x": "Belirli bir konu içermeyen, yargı mercilerinin görevine giren konulara ilişkin ve 4. maddedeki şartları taşımayan dilekçeler incelenmez. (Dayanak: 3071 md.6)"
+},
+{
+"id": "b006",
+"k": "dilekce",
+"q": "3071 sayılı Kanun’a göre dilekçe sahibine en geç kaç gün içinde cevap verilmelidir?",
+"o": [
+"60",
+"45",
+"15",
+"30",
+"7"
+],
+"a": 3,
+"x": "Dilekçe sahibine yapılan işlemin sonucu veya safahatı hakkında en geç otuz gün içinde gerekçeli olarak cevap verilir. (Dayanak: 3071 md.7)"
+},
+{
+"id": "b007",
+"k": "dilekce",
+"q": "TBMM’ye gönderilen dilekçeler Dilekçe Komisyonunca en geç kaç gün içinde incelenip karara bağlanır?",
+"o": [
+"15",
+"30",
+"60",
+"45",
+"90"
+],
+"a": 2,
+"x": "TBMM’ye gönderilen dilekçeler Dilekçe Komisyonunca en geç altmış gün içinde incelenerek karara bağlanır. (Dayanak: 3071 md.8)"
+},
+{
+"id": "b008",
+"k": "dilekce",
+"q": "Dilekçe Komisyonunun gönderdiği dilekçeleri ilgili kurumlar en geç kaç gün içinde cevaplandırır?",
+"o": [
+"60",
+"45",
+"15",
+"30",
+"7"
+],
+"a": 3,
+"x": "Kamu kurum ve kuruluşları Dilekçe Komisyonunca gönderilen dilekçeleri en geç otuz gün içinde cevaplandırır. (Dayanak: 3071 md.8)"
+},
+{
+"id": "b009",
+"k": "dilekce",
+"q": "4982 sayılı Bilgi Edinme Hakkı Kanunu hangi tarihte yürürlüğe girmiştir?",
+"o": [
+"1 Kasım 1984",
+"24 Ekim 2003",
+"24 Nisan 2004",
+"9 Ekim 2003",
+"1 Ocak 2004"
+],
+"a": 2,
+"x": "Kanun 24 Ekim 2003’te yayımlandı ve altı ay sonra, 24 Nisan 2004’te yürürlüğe girdi. (Dayanak: 4982 md.32)"
+},
+{
+"id": "b010",
+"k": "dilekce",
+"q": "4982 sayılı Kanun’a göre bilgi edinme hakkına kimler sahiptir?",
+"o": [
+"Yalnızca avukatlar",
+"Herkes",
+"Yalnızca kamu görevlileri",
+"Yalnızca Türk vatandaşları",
+"Yalnızca gazeteciler"
+],
+"a": 1,
+"x": "Kanun’un 4. maddesine göre herkes bilgi edinme hakkına sahiptir; yabancılar için karşılıklılık şartı aranır. (Dayanak: 4982 md.4)"
+},
+{
+"id": "b011",
+"k": "dilekce",
+"q": "Bilgi edinme başvurusuna kurumlar genel kural olarak kaç iş günü içinde cevap verir?",
+"o": [
+"10",
+"30",
+"5",
+"15",
+"60"
+],
+"a": 3,
+"x": "Kurumlar istenen bilgi veya belgeye erişimi on beş iş günü içinde sağlar. (Dayanak: 4982 md.11)"
+},
+{
+"id": "b012",
+"k": "dilekce",
+"q": "İstenen bilgi başka bir birimden alınacaksa veya başvuruyla ilgili birden fazla kurumun görüşü gerekiyorsa cevap süresi en fazla kaç iş gününe uzayabilir?",
+"o": [
+"60",
+"30",
+"15",
+"45",
+"20"
+],
+"a": 1,
+"x": "Bu hallerde erişim otuz iş günü içinde sağlanır; uzama ve gerekçesi başvurana on beş iş günü içinde bildirilir. (Dayanak: 4982 md.11)"
+},
+{
+"id": "b013",
+"k": "dilekce",
+"q": "Bilgi edinme başvurusunda ücret bildirilen başvuru sahibi ücreti kaç iş günü içinde ödemezse talebinden vazgeçmiş sayılır?",
+"o": [
+"5",
+"30",
+"15",
+"10",
+"7"
+],
+"a": 2,
+"x": "Ücret başvurana bildirilir; on beş iş günü içinde ödenmezse başvuru sahibi talebinden vazgeçmiş sayılır. (Dayanak: 4982 md.11)"
+},
+{
+"id": "b014",
+"k": "dilekce",
+"q": "Daha önce yayımlanmış ve kamuya açıklanmış bilgiler için hangisi doğrudur?",
+"o": [
+"Başvuru Kurula iletilir",
+"Bilgi edinme başvurusuna konu olamaz; nerede yayımlandığı bildirilir",
+"Ücretsiz kopyası gönderilir",
+"Başvuru sahibine ceza uygulanır",
+"Mutlaka belgenin aslı verilir"
+],
+"a": 1,
+"x": "Yayımlanmış bilgiler başvuru konusu olamaz; ancak bunların nerede, ne zaman ve nasıl yayımlandığı başvurana bildirilir. (Dayanak: 4982 md.8)"
+},
+{
+"id": "b015",
+"k": "dilekce",
+"q": "Bilgi edinme başvurusu reddedilen kişi, yargı yoluna gitmeden önce kaç gün içinde Bilgi Edinme Değerlendirme Kuruluna itiraz edebilir?",
+"o": [
+"30",
+"10",
+"60",
+"7",
+"15"
+],
+"a": 4,
+"x": "Başvurusu reddedilen kişi kararın tebliğinden itibaren on beş gün içinde Kurula itiraz edebilir. (Dayanak: 4982 md.13)"
+},
+{
+"id": "b016",
+"k": "dilekce",
+"q": "Bilgi Edinme Değerlendirme Kurulu itirazları kaç iş günü içinde karara bağlar?",
+"o": [
+"15",
+"45",
+"30",
+"60",
+"10"
+],
+"a": 2,
+"x": "Kurul itirazlar hakkında otuz iş günü içinde karar verir. (Dayanak: 4982 md.13)"
+},
+{
+"id": "b017",
+"k": "dilekce",
+"q": "Bilgi Edinme Değerlendirme Kurulu kaç üyeden oluşur?",
+"o": [
+"5",
+"7",
+"11",
+"9",
+"15"
+],
+"a": 3,
+"x": "Bilgi Edinme Değerlendirme Kurulu dokuz üyeden oluşur; üyelerin görev süresi dört yıldır. (Dayanak: 4982 md.14)"
+},
+{
+"id": "b018",
+"k": "dilekce",
+"q": "Bilgi Edinme Değerlendirme Kurulu üyelerinin görev süresi kaç yıldır?",
+"o": [
+"3",
+"2",
+"5",
+"4",
+"6"
+],
+"a": 3,
+"x": "Kurul üyelerinin görev süresi dört yıldır. (Dayanak: 4982 md.14)"
+},
+{
+"id": "b019",
+"k": "dilekce",
+"q": "4982 sayılı Kanun’a göre aşağıdakilerden hangisi bilgi edinme hakkının kapsamı dışındadır?",
+"o": [
+"Açıklanması devletin güvenliğine açıkça zarar verecek devlet sırrı niteliğindeki bilgiler",
+"Yayımlanmamış kurum faaliyet raporları",
+"Kurumun yaptığı ihalelerin sonuçları",
+"Başvuranın kendi özlük dosyasındaki bilgiler",
+"Kurumun bütçe büyüklüğü"
+],
+"a": 0,
+"x": "Devlet sırrı niteliğindeki bilgi ve belgeler Kanun’un 16. maddesine göre kapsam dışıdır. (Dayanak: 4982 md.16)"
+},
+{
+"id": "b020",
+"k": "dilekce",
+"q": "4982 sayılı Kanun’a göre kurumdan tavsiye veya mütalaa (görüş) istenmesi hakkında hangisi doğrudur?",
+"o": [
+"Bilgi edinme hakkının kapsamı dışındadır",
+"Kurula itiraz zorunludur",
+"Mutlaka 15 iş günü içinde cevaplanır",
+"Yalnızca yazılı istenebilir",
+"Ücretsiz karşılanır"
+],
+"a": 0,
+"x": "Kurumlardan tavsiye veya mütalaa talepleri bilgi edinme başvurusunun konusu olamaz. (Dayanak: 4982 md.27)"
+},
+{
+"id": "b021",
+"k": "dilekce",
+"q": "Kurumlar bilgi edinme başvurularına ilişkin yıllık raporlarını her yıl en geç ne zamana kadar Kurula gönderir?",
+"o": [
+"Şubat ayı sonuna kadar",
+"Aralık ayı sonuna kadar",
+"Haziran ayı sonuna kadar",
+"Ocak ayı sonuna kadar",
+"Mart ayı sonuna kadar"
+],
+"a": 0,
+"x": "Kurumlar bir önceki yıla ait raporlarını her yıl şubat ayı sonuna kadar Kurula gönderir. (Dayanak: 4982 md.30)"
+},
+{
+"id": "b022",
+"k": "dilekce",
+"q": "4982 sayılı Kanun’a göre edinilen bilgi ve belgeler için hangisi yasaktır?",
+"o": [
+"Kişisel olarak okunması",
+"Yargıya delil olarak sunulması",
+"Ticari amaçla çoğaltılıp kullanılması",
+"Not alınması",
+"Başvuru sahibinde saklanması"
+],
+"a": 2,
+"x": "Bu Kanun’a göre edinilen bilgi ve belgeler ticari amaçla çoğaltılamaz ve kullanılamaz. (Dayanak: 4982 md.29)"
+},
+{
+"id": "e001",
+"k": "etik",
+"q": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"2004",
+"1990",
+"1965",
+"1984",
+"2003"
+],
+"a": 1,
+"x": "3628 sayılı Kanun 19 Nisan 1990’da kabul edildi. (Dayanak: 3628 s. Kanun)"
+},
+{
+"id": "e002",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre görevde bulunanlar mal bildirimlerini hangi yıllarda yenilemekle yükümlüdür?",
+"o": [
+"Her yıl",
+"İki yılda bir",
+"On yılda bir",
+"Sonu 0 ve 5 ile biten yıllarda",
+"Sonu çift rakamla biten yıllarda"
+],
+"a": 3,
+"x": "Görevine devam edenler sonu 0 ve 5 ile biten yılların en geç şubat ayı sonuna kadar mal bildirimini yeniler. (Dayanak: 3628 md.7)"
+},
+{
+"id": "e003",
+"k": "etik",
+"q": "Mal bildirimlerinin yenilendiği yıllarda bildirim en geç ne zamana kadar verilir?",
+"o": [
+"Mart ayı sonuna kadar",
+"Ocak ayı sonuna kadar",
+"Şubat ayı sonuna kadar",
+"Aralık ayı sonuna kadar",
+"Haziran ayı sonuna kadar"
+],
+"a": 2,
+"x": "Yenileme, sonu 0 ve 5 ile biten yılların en geç şubat ayı sonuna kadar yapılır. (Dayanak: 3628 md.7)"
+},
+{
+"id": "e004",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre mal varlığında önemli bir değişiklik olduğunda bildirim kaç ay içinde verilir?",
+"o": [
+"2",
+"12",
+"3",
+"6",
+"1"
+],
+"a": 4,
+"x": "Mal varlığında önemli bir değişiklik olduğunda bir ay içinde bildirimde bulunulur. (Dayanak: 3628 md.6)"
+},
+{
+"id": "e005",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre görevden ayrılan kamu görevlisi mal bildirimini ne zaman verir?",
+"o": [
+"Bir sonraki yenileme yılında",
+"Ayrılma tarihinden itibaren 6 ay içinde",
+"Ayrılmadan 1 ay önce",
+"Bildirim vermez",
+"Ayrılma tarihinden itibaren 1 ay içinde"
+],
+"a": 4,
+"x": "Görevden ayrılanlar ayrılma tarihinden itibaren bir ay içinde mal bildiriminde bulunur. (Dayanak: 3628 md.6)"
+},
+{
+"id": "e006",
+"k": "etik",
+"q": "Seçimle göreve gelenler mal bildirimini ne zaman verir?",
+"o": [
+"Göreve başladıkları gün",
+"Seçimden önce",
+"Seçimin kesinleşmesinden itibaren 2 ay içinde",
+"Bir sonraki yenileme yılında",
+"Seçimden itibaren 6 ay içinde"
+],
+"a": 2,
+"x": "Seçimle gelinen görevlerde bildirim seçimin kesinleşmesinden itibaren iki ay içinde verilir. (Dayanak: 3628 md.6)"
+},
+{
+"id": "e007",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre mal bildirimi kimlerin mal varlığını kapsar?",
+"o": [
+"Görevlinin ve kardeşlerinin",
+"Yalnızca görevlinin",
+"Görevlinin ve anne-babasının",
+"Görevlinin ve tüm akrabalarının",
+"Görevlinin, eşinin ve velayeti altındaki çocuklarının"
+],
+"a": 4,
+"x": "Bildirim, görevlinin kendisine, eşine ve velayeti altındaki çocuklarına ait mal, hak, alacak ve borçları kapsar. (Dayanak: 3628 md.5)"
+},
+{
+"id": "e008",
+"k": "etik",
+"q": "Kamu görevlilerinin yabancı devletlerden veya uluslararası kuruluşlardan aldıkları hediyeleri kurumlarına teslim etmesi gereken değer sınırı nedir?",
+"o": [
+"Bir aylık net asgari ücreti aşan hediyeler",
+"On aylık net asgari ücret toplamını aşan hediyeler",
+"Beş aylık net asgari ücreti aşan hediyeler",
+"Yirmi aylık net asgari ücreti aşan hediyeler",
+"Değeri ne olursa olsun tüm hediyeler"
+],
+"a": 1,
+"x": "Değeri on aylık net asgari ücret toplamını aşan hediyeler alındığı tarihten itibaren bir ay içinde kuruma teslim edilir. (Dayanak: 3628 md.3)"
+},
+{
+"id": "e009",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre teslim edilmesi gereken hediyeler, alındıkları tarihten itibaren ne kadar süre içinde kuruma teslim edilir?",
+"o": [
+"2 ay",
+"1 ay",
+"6 ay",
+"15 gün",
+"3 ay"
+],
+"a": 1,
+"x": "Bu hediyeler alındıkları tarihten itibaren bir ay içinde görevlinin kurumuna teslim edilir. (Dayanak: 3628 md.3)"
+},
+{
+"id": "e010",
+"k": "etik",
+"q": "3628 sayılı Kanun’a göre ihbarda bulunan kişinin kimliği için hangisi doğrudur?",
+"o": [
+"İhbarla birlikte ilan edilir",
+"Basına bildirilir",
+"Kuruma ilan edilir",
+"Soruşturmada her zaman açıklanır",
+"Rızası olmadıkça açıklanmaz"
+],
+"a": 4,
+"x": "Muhbirin kimliği, rızası olmadıkça açıklanmaz. (Dayanak: 3628 md.18)"
+},
+{
+"id": "e011",
+"k": "etik",
+"q": "Kamu Görevlileri Etik Kurulu kaç üyeden oluşur?",
+"o": [
+"7",
+"13",
+"11",
+"5",
+"9"
+],
+"a": 2,
+"x": "Kamu Görevlileri Etik Kurulu biri başkan olmak üzere on bir üyeden oluşur. (Dayanak: 5176 md.2)"
+},
+{
+"id": "e012",
+"k": "etik",
+"q": "Kamu Görevlileri Etik Kurulu üyelerinin görev süresi kaç yıldır?",
+"o": [
+"2",
+"5",
+"3",
+"7",
+"4"
+],
+"a": 4,
+"x": "Kurul üyelerinin görev süresi dört yıldır; süresi dolan üyeler yeniden seçilebilir. (Dayanak: 5176 md.2)"
+},
+{
+"id": "e013",
+"k": "etik",
+"q": "Kamu Görevlileri Etik Kurulu üyelerini kim seçer ve atar?",
+"o": [
+"Hâkimler ve Savcılar Kurulu",
+"Sayıştay",
+"TBMM",
+"Anayasa Mahkemesi",
+"Cumhurbaşkanı"
+],
+"a": 4,
+"x": "Kurul üyeleri Cumhurbaşkanı tarafından seçilir ve atanır. (Dayanak: 5176 md.2)"
+},
+{
+"id": "e014",
+"k": "etik",
+"q": "Kamu görevlileri etik mevzuatı aşağıdakilerden hangisi hakkında uygulanmaz?",
+"o": [
+"İl özel idareleri",
+"Üniversiteler",
+"Kamu iktisadi teşebbüsleri",
+"Belediyeler",
+"Bakanlıklar"
+],
+"a": 1,
+"x": "5176 sayılı Kanun ve Etik Yönetmeliği Türk Silahlı Kuvvetleri, yargı mensupları ve üniversiteler hakkında uygulanmaz. (Dayanak: 5176 md.1; Etik Yön. md.2)"
+},
+{
+"id": "e015",
+"k": "etik",
+"q": "Etik Davranış İlkeleri Yönetmeliği’ne göre aşağıdakilerden hangisi hediye alma yasağının kapsamı dışındadır?",
+"o": [
+"Hizmetten yararlananlardan alınan giysi veya takı",
+"İş ilişkisi olanlardan alınan ücretsiz konaklama",
+"İş ilişkisi olanlardan alınan borç",
+"Piyasa fiyatına göre makul olmayan bedelle yapılan alımlar",
+"Kitap, dergi, makale, takvim gibi ürünler"
+],
+"a": 4,
+"x": "Kitap, dergi, makale, takvim, CD gibi ürünler hediye alma yasağı kapsamı dışında sayılmıştır. (Dayanak: Etik Yön. md.15)"
+},
+{
+"id": "e016",
+"k": "etik",
+"q": "Genel müdür ve üstü kamu görevlileri bir önceki yılda aldıkları hediyelerin listesini ne zamana kadar Etik Kurula bildirir?",
+"o": [
+"Her yıl şubat ayı sonuna kadar",
+"Her yıl ocak ayı sonuna kadar",
+"Beş yılda bir",
+"Görevden ayrılırken",
+"Her yıl aralık ayı sonuna kadar"
+],
+"a": 1,
+"x": "Genel müdür ve üstü görevliler bir önceki yılda aldıkları hediyeleri her yıl ocak ayı sonuna kadar Kurula bildirir. (Dayanak: Etik Yön. md.15)"
+},
+{
+"id": "e017",
+"k": "etik",
+"q": "Etik Kurula yapılan başvurular, etik dışı davranışın oluştuğu tarihten itibaren kaç yıl içinde yapılmazsa incelenmez?",
+"o": [
+"5",
+"2",
+"1",
+"3",
+"10"
+],
+"a": 1,
+"x": "Etik dışı davranışın oluştuğu tarihten itibaren iki yıl içinde yapılmayan başvurular incelenmez. (Dayanak: Etik Yön. md.40)"
+},
+{
+"id": "e018",
+"k": "etik",
+"q": "Etik Kurul, başvuruları en geç ne kadar sürede sonuçlandırır?",
+"o": [
+"15 gün",
+"3 ay",
+"1 yıl",
+"1 ay",
+"6 ay"
+],
+"a": 1,
+"x": "Kurul başvuruyu kayda alındığı tarihten itibaren en geç üç ay içinde sonuçlandırır. (Dayanak: Etik Yön. md.28)"
+},
+{
+"id": "e019",
+"k": "etik",
+"q": "Etik Kurulun incelemesinde hakkında başvuru yapılan kamu görevlisine savunma için kaç gün süre verilir?",
+"o": [
+"10",
+"15",
+"30",
+"3",
+"7"
+],
+"a": 0,
+"x": "İlgili kamu görevlisinden on gün içinde savunması istenir. (Dayanak: Etik Yön. md.35)"
+},
+{
+"id": "e020",
+"k": "etik",
+"q": "Kurumlarda oluşturulan etik komisyonu en az kaç kişiden oluşur?",
+"o": [
+"7",
+"3",
+"5",
+"9",
+"2"
+],
+"a": 1,
+"x": "Etik komisyonu üst yönetici tarafından belirlenen en az üç kişiden oluşur. (Dayanak: Etik Yön. md.29)"
+},
+{
+"id": "e021",
+"k": "etik",
+"q": "Kurumlarda etik komisyonu üyelerini kim belirler?",
+"o": [
+"Personel genel kurulu",
+"Sendika temsilcileri",
+"Etik Kurul Başkanı",
+"Kurumun üst yöneticisi",
+"Valilik"
+],
+"a": 3,
+"x": "Etik komisyonu üyeleri kurum veya kuruluşun üst yöneticisi tarafından belirlenir. (Dayanak: Etik Yön. md.29)"
+},
+{
+"id": "e022",
+"k": "etik",
+"q": "Aşağıdakilerden hangisi Etik Davranış İlkeleri Yönetmeliği’nde sayılan etik ilkelerden biridir?",
+"o": [
+"Savurganlıktan kaçınma",
+"Siyasi taraf tutma",
+"Rekabetçilik",
+"Gizli karar alma",
+"Kâr amacı gütme"
+],
+"a": 0,
+"x": "Yönetmelikte sayılan ilkelerden biri savurganlıktan kaçınmadır; diğerleri arasında dürüstlük ve tarafsızlık, çıkar çatışmasından kaçınma gibi ilkeler vardır. (Dayanak: Etik Yön. md.17)"
+},
+{
+"id": "e023",
+"k": "etik",
+"q": "Etik Kurula başvuru hangi yollarla yapılabilir?",
+"o": [
+"Yazılı dilekçe, elektronik posta veya tutanağa geçirilen sözlü başvuru",
+"Yalnızca sendika aracılığıyla",
+"Yalnızca telefonla",
+"Yalnızca avukat aracılığıyla",
+"Yalnızca noter aracılığıyla"
+],
+"a": 0,
+"x": "Başvuru yazılı dilekçeyle, elektronik postayla veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. (Dayanak: Etik Yön. md.32)"
+},
+{
+"id": "y001",
+"k": "yazisma",
+"q": "Hâlen yürürlükte olan Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hangi yıl Resmî Gazete’de yayımlanmıştır?",
+"o": [
+"2018",
+"2015",
+"2004",
+"2020",
+"2012"
+],
+"a": 3,
+"x": "Yönetmelik 10 Haziran 2020 tarihli Resmî Gazete’de yayımlandı. (Dayanak: Resmî Yazışma Yön.)"
+},
+{
+"id": "y002",
+"k": "yazisma",
+"q": "Resmî yazışmalarda kullanılan kâğıt boyutu hangisidir?",
+"o": [
+"A3",
+"A5",
+"A4 (210x297 mm)",
+"B4",
+"Letter"
+],
+"a": 2,
+"x": "Resmî yazışmalarda A4 (210x297 mm) boyutunda kâğıt kullanılır; ekler farklı boyutta olabilir. (Dayanak: Res. Yaz. Yön. md.6)"
+},
+{
+"id": "y003",
+"k": "yazisma",
+"q": "Resmî yazışmalarda yazı tipi ve büyüklüğü olarak hangisi kullanılır?",
+"o": [
+"Times New Roman 10 punto",
+"Times New Roman 12 punto veya Arial 11 punto",
+"Verdana 12 punto",
+"Arial 14 punto",
+"Calibri 11 punto"
+],
+"a": 1,
+"x": "Belgede Times New Roman 12 punto veya Arial 11 punto kullanılır; gerektiğinde 9 puntoya kadar düşülebilir. (Dayanak: Res. Yaz. Yön. md.7)"
+},
+{
+"id": "y004",
+"k": "yazisma",
+"q": "Resmî yazışmalarda sayfanın üst, sol ve sağ kenar boşlukları kaç cm’dir?",
+"o": [
+"2",
+"3",
+"1,5",
+"1",
+"2,5"
+],
+"a": 2,
+"x": "Sayfa yapısında üst, sol ve sağ kenar boşlukları 1,5 cm’dir. (Dayanak: Res. Yaz. Yön. md.8)"
+},
+{
+"id": "y005",
+"k": "yazisma",
+"q": "Resmî yazının “Başlık” bölümünün ilk satırına ne yazılır?",
+"o": [
+"Birimin adı",
+"Konu",
+"T.C.",
+"Kurumun adı",
+"Sayı"
+],
+"a": 2,
+"x": "Başlık ortalanarak yazılır; ilk satırda “T.C.”, ikinci satırda büyük harflerle kurum adı, üçüncü satırda birim adı yer alır. (Dayanak: Res. Yaz. Yön. md.10)"
+},
+{
+"id": "y006",
+"k": "yazisma",
+"q": "Resmî yazışmalarda tarih hangi biçimde yazılır?",
+"o": [
+"Yıl/ay/gün",
+"Ay-gün-yıl",
+"Yalnızca yıl",
+"Gün/yıl",
+"Gün.ay.yıl (örnek: 01.09.2026)"
+],
+"a": 4,
+"x": "Tarih gün ve ay iki hane, yıl dört hane olmak üzere aralarına nokta konarak yazılır. (Dayanak: Res. Yaz. Yön. md.12)"
+},
+{
+"id": "y007",
+"k": "yazisma",
+"q": "Resmî yazıda “Konu” bölümü için hangisi doğrudur?",
+"o": [
+"Muhatabın altına yazılır",
+"İmzadan sonra yazılır",
+"Tamamı büyük harfle yazılır",
+"Kelimelerin ilk harfleri büyük yazılır ve sonuna noktalama işareti konmaz",
+"Sonuna mutlaka nokta konur"
+],
+"a": 3,
+"x": "Konu, sayının bir alt satırına yazılır; kelimelerin ilk harfleri büyük olur ve sonuna noktalama işareti konmaz. (Dayanak: Res. Yaz. Yön. md.13)"
+},
+{
+"id": "y008",
+"k": "yazisma",
+"q": "Resmî yazıda muhatap kurum adı nasıl yazılır?",
+"o": [
+"Kısaltma olarak",
+"Küçük harflerle ve sola dayalı",
+"Yalnızca ilk harfi büyük",
+"İtalik ve sağa dayalı",
+"Büyük harflerle ve sayfa ortalanarak"
+],
+"a": 4,
+"x": "Muhatap konunun son satırından iki satır boşluk bırakılarak, ortalanarak ve kurum adı büyük harflerle yazılır. (Dayanak: Res. Yaz. Yön. md.14)"
+},
+{
+"id": "y009",
+"k": "yazisma",
+"q": "Alt makama yazılan resmî yazının metni hangi ifadeyle bitirilir?",
+"o": [
+"… saygılarımla.",
+"… bilgi edinilmiştir.",
+"… emrederim.",
+"… rica ederim.",
+"… arz ederim."
+],
+"a": 3,
+"x": "Alt makama yazılan yazılar “rica ederim”, üst ve aynı düzeydeki makamlara yazılanlar “arz ederim” ile bitirilir. (Dayanak: Res. Yaz. Yön. md.16)"
+},
+{
+"id": "y010",
+"k": "yazisma",
+"q": "Üst ve aynı düzeydeki makamlara yazılan resmî yazı hangi ifadeyle bitirilir?",
+"o": [
+"… bilgilerinize.",
+"… arz ederim.",
+"… bildiririm.",
+"… rica ederim.",
+"… emrederim."
+],
+"a": 1,
+"x": "Üst ve aynı düzeydeki makamlara yazılan yazılar “arz ederim” ile bitirilir. (Dayanak: Res. Yaz. Yön. md.16)"
+},
+{
+"id": "y011",
+"k": "yazisma",
+"q": "Resmî yazıda paragraf başı girintisi kaç cm’dir?",
+"o": [
+"2",
+"0,5",
+"1,25",
+"1,5",
+"1"
+],
+"a": 2,
+"x": "Paragraflar 1,25 cm içeriden başlar; metin iki yana yaslanır ve paragraflar arasında boşluk bırakılmaz. (Dayanak: Res. Yaz. Yön. md.16)"
+},
+{
+"id": "y012",
+"k": "yazisma",
+"q": "Resmî yazıda “İmza” bölümü metnin bitiminden kaç satır boşluk bırakılarak yazılır?",
+"o": [
+"Boşluk bırakılmaz",
+"2 – 4 satır",
+"5 – 6 satır",
+"1 satır",
+"8 satır"
+],
+"a": 1,
+"x": "İmza, metnin bitiminden itibaren iki ile dört satır boşluk bırakılarak yazılır. (Dayanak: Res. Yaz. Yön. md.17)"
+},
+{
+"id": "y013",
+"k": "yazisma",
+"q": "Belgede belirtilmesine rağmen ek gönderilmemişse ne yazılır?",
+"o": [
+"Ek bulunamadı",
+"Ek iptal",
+"Ek konulmadı",
+"Ek yok",
+"Ek sonra gönderilecek"
+],
+"a": 2,
+"x": "Ek gönderilemeyen durumlarda “Ek konulmadı” ibaresi kullanılır. (Dayanak: Res. Yaz. Yön. md.18)"
+},
+{
+"id": "y014",
+"k": "yazisma",
+"q": "Fiziksel ortamda hazırlanan belgede paraf hangi renk kalemle atılır?",
+"o": [
+"Mavi",
+"Yeşil",
+"Kurşun kalem",
+"Siyah",
+"Kırmızı"
+],
+"a": 0,
+"x": "El yazısıyla atılan paraf mavi renkli kalemle atılır. (Dayanak: Res. Yaz. Yön. md.21)"
+},
+{
+"id": "y015",
+"k": "yazisma",
+"q": "Derhâl ve süratle cevap verilmesi gereken belgeye hangi ibare konur?",
+"o": [
+"GÜNLÜDÜR",
+"GİZLİ",
+"ACELE",
+"KİŞİYE ÖZEL",
+"HİZMETE ÖZEL"
+],
+"a": 2,
+"x": "“ACELE” ibaresi derhâl ve süratle cevap verilmesi gereken belgeler için, “GÜNLÜDÜR” belirli süre içinde cevap için kullanılır. (Dayanak: Res. Yaz. Yön. md.26)"
+},
+{
+"id": "y016",
+"k": "yazisma",
+"q": "“ACELE” ve “GÜNLÜDÜR” ibareleri belgede nereye ve hangi renkte yazılır?",
+"o": [
+"Konunun yanına, mavi renkte",
+"Yazı alanının sağ üst köşesine, kırmızı renkte",
+"İmzanın altına, yeşil renkte",
+"Sayfanın ortasına, siyah renkte",
+"Sol alt köşeye, siyah renkte"
+],
+"a": 1,
+"x": "Bu ibareler yazı alanının sağ üst köşesinde kırmızı renkle ve çok sayfalı belgede yalnızca ilk sayfada yer alır. (Dayanak: Res. Yaz. Yön. md.26)"
+},
+{
+"id": "y017",
+"k": "yazisma",
+"q": "Süre belirtilmeyen bir belge talebine en geç kaç iş günü içinde cevap verilir?",
+"o": [
+"7",
+"15",
+"10",
+"3",
+"5"
+],
+"a": 4,
+"x": "Süre belirtilmemişse belge talebine en geç beş iş günü, bilgi ve görüş talebine en geç on beş iş günü içinde cevap verilir. (Dayanak: Res. Yaz. Yön. md.33)"
+},
+{
+"id": "y018",
+"k": "yazisma",
+"q": "Süre belirtilmeyen bilgi ve görüş talebine en geç kaç iş günü içinde cevap verilir?",
+"o": [
+"30",
+"15",
+"7",
+"10",
+"5"
+],
+"a": 1,
+"x": "Bilgi ve görüş talebine süre belirtilmemişse en geç on beş iş günü içinde cevap verilir. (Dayanak: Res. Yaz. Yön. md.33)"
+},
+{
+"id": "y019",
+"k": "yazisma",
+"q": "Elektronik ortamda hazırlanan belgenin “Sayı” bölümünde baştaki “E” harfi neyi ifade eder?",
+"o": [
+"Belgenin gizli olduğunu",
+"Belgenin acele olduğunu",
+"Belgenin elektronik ortamda oluşturulduğunu",
+"Belgenin eski tarihli olduğunu",
+"Belgenin ek içerdiğini"
+],
+"a": 2,
+"x": "Sayı bölümünde “E” elektronik ortamı, “Z” zorunlu hâli, “O” olağanüstü durumu gösterir. (Dayanak: Res. Yaz. Yön. md.11)"
+},
+{
+"id": "y020",
+"k": "yazisma",
+"q": "“Hizmete Özel” gizlilik dereceli belgeler hangi ortamda işlem görür?",
+"o": [
+"Yalnızca fiziksel ortamda",
+"İşlem görmez",
+"Elektronik ortamda",
+"Yalnızca faksla",
+"Yalnızca kurye ile"
+],
+"a": 2,
+"x": "Hizmete özel gizlilik dereceli belgeler elektronik ortamda; özel ve daha üst dereceli belgeler ilgili mevzuata göre fiziksel ortamda işlem görür. (Dayanak: Res. Yaz. Yön. md.25)"
+},
+{
+"id": "y021",
+"k": "yazisma",
+"q": "Birden fazla sayfadan oluşan belgede sayfa numarası nasıl gösterilir?",
+"o": [
+"Yalnızca son sayfada",
+"Sağ üst köşede yalnızca sayfa sayısı",
+"Sayfa numarası verilmez",
+"Sayfa ortasında “kaçıncı sayfa / toplam sayfa” biçiminde",
+"Romen rakamlarıyla"
+],
+"a": 3,
+"x": "Sayfa numarası iletişim bilgilerinin altında, sayfanın ortasında “1/3” gibi gösterilir. (Dayanak: Res. Yaz. Yön. md.27)"
+},
+{
+"id": "y022",
+"k": "yazisma",
+"q": "Gerçek kişilere yazılan resmî yazıların sonunda hangi ifadelerden biri kullanılabilir?",
+"o": [
+"Arz ederim.",
+"Emrederim.",
+"Gereğini emrederim.",
+"Saygılarımla.",
+"Rica ederim."
+],
+"a": 3,
+"x": "Gerçek kişilere yazılan yazılarda “Saygılarımla”, “İyi dileklerimle” veya “Bilgilerinize sunulur” ifadeleri kullanılabilir. (Dayanak: Res. Yaz. Yön. md.16)"
+},
+{
+"id": "y023",
+"k": "yazisma",
+"q": "Resmî yazıda sayılar ve kesirler nasıl yazılır?",
+"o": [
+"Boşlukla ayrılır",
+"Yalnızca yazıyla yazılır",
+"Üçlü gruplar virgülle, kesirler noktayla ayrılır",
+"Sayılar üçlü gruplar hâlinde noktayla, kesirler virgülle ayrılır (örnek: 10.545,72)",
+"Hiç ayrılmaz"
+],
+"a": 3,
+"x": "Rakamla yazılan sayılar sağdan sola üçlü gruplar hâlinde noktayla ayrılır; kesirler virgülle ayrılır. (Dayanak: Res. Yaz. Yön. md.16)"
+},
+{
+"id": "y024",
+"k": "yazisma",
+"q": "Olur alınacak belgelerde “OLUR” ibaresi nasıl yazılır?",
+"o": [
+"Küçük harflerle, sol köşeye",
+"Konunun yanına",
+"Başlığın üstüne",
+"Büyük harflerle, yazı alanının ortasına",
+"İtalik, sağ alt köşeye"
+],
+"a": 3,
+"x": "“OLUR” ibaresi imzadan sonra uygun boşluk bırakılarak yazı alanının ortasına büyük harflerle yazılır. (Dayanak: Res. Yaz. Yön. md.20)"
+},
+{
+"id": "i001",
+"k": "inkilap",
+"q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+"o": [
+"1 Kasım 1922",
+"29 Ekim 1923",
+"30 Ağustos 1922",
+"19 Mayıs 1919",
+"23 Nisan 1920"
+],
+"a": 4,
+"x": "TBMM 23 Nisan 1920’de Ankara’da açıldı. Bu gün Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır."
+},
+{
+"id": "i002",
+"k": "inkilap",
+"q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+"o": [
+"23 Nisan 1920",
+"24 Temmuz 1923",
+"1 Kasım 1922",
+"29 Ekim 1923",
+"3 Mart 1924"
+],
+"a": 3,
+"x": "Cumhuriyet 29 Ekim 1923’te ilan edildi; Mustafa Kemal ilk cumhurbaşkanı seçildi."
+},
+{
+"id": "i003",
+"k": "inkilap",
+"q": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+"o": [
+"10 Ağustos 1920",
+"3 Aralık 1920",
+"29 Ekim 1923",
+"11 Ekim 1922",
+"24 Temmuz 1923"
+],
+"a": 4,
+"x": "Lozan Antlaşması 24 Temmuz 1923’te imzalandı ve yeni Türk devleti uluslararası alanda tanındı."
+},
+{
+"id": "i004",
+"k": "inkilap",
+"q": "Saltanat hangi tarihte kaldırılmıştır?",
+"o": [
+"29 Ekim 1923",
+"3 Mart 1924",
+"23 Nisan 1920",
+"17 Şubat 1926",
+"1 Kasım 1922"
+],
+"a": 4,
+"x": "TBMM 1 Kasım 1922’de saltanatı kaldırdı."
+},
+{
+"id": "i005",
+"k": "inkilap",
+"q": "Halifeliğin kaldırıldığı gün çıkarılan ve eğitimi tek çatı altında toplayan kanun hangisidir?",
+"o": [
+"Türk Medeni Kanunu",
+"Kabotaj Kanunu",
+"Şapka Kanunu",
+"Soyadı Kanunu",
+"Tevhid-i Tedrisat Kanunu"
+],
+"a": 4,
+"x": "3 Mart 1924’te halifelik kaldırıldı; aynı gün Tevhid-i Tedrisat Kanunu ile eğitim birleştirildi."
+},
+{
+"id": "i006",
+"k": "inkilap",
+"q": "Yeni Türk harflerinin kabulüne ilişkin kanun hangi yıl çıkarılmıştır?",
+"o": [
+"1926",
+"1928",
+"1931",
+"1924",
+"1934"
+],
+"a": 1,
+"x": "Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun 1 Kasım 1928’de kabul edildi."
+},
+{
+"id": "i007",
+"k": "inkilap",
+"q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1926",
+"1934",
+"1937",
+"1930",
+"1928"
+],
+"a": 1,
+"x": "Soyadı Kanunu 21 Haziran 1934’te kabul edildi."
+},
+{
+"id": "i008",
+"k": "inkilap",
+"q": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1946",
+"1926",
+"1923",
+"1934",
+"1930"
+],
+"a": 3,
+"x": "Kadınlar 1930’da belediye, 5 Aralık 1934’te milletvekili seçme ve seçilme hakkı kazandı."
+},
+{
+"id": "i009",
+"k": "inkilap",
+"q": "Büyük Taarruz’un ardından Kurtuluş Savaşı’nın askerî safhasını sona erdiren ateşkes hangisidir?",
+"o": [
+"Mudanya Ateşkes Antlaşması",
+"Ankara Antlaşması",
+"Moskova Antlaşması",
+"Gümrü Antlaşması",
+"Mondros Ateşkes Antlaşması"
+],
+"a": 0,
+"x": "11 Ekim 1922’de imzalanan Mudanya Ateşkesi ile Kurtuluş Savaşı’nın askerî safhası sona erdi."
+},
+{
+"id": "i010",
+"k": "inkilap",
+"q": "Mustafa Kemal’e Mareşal rütbesi ve Gazi unvanı hangi zaferden sonra verilmiştir?",
+"o": [
+"Büyük Taarruz",
+"Sakarya Meydan Muharebesi",
+"Kütahya-Eskişehir Muharebeleri",
+"I. İnönü Muharebesi",
+"II. İnönü Muharebesi"
+],
+"a": 1,
+"x": "Sakarya zaferinin ardından TBMM, 19 Eylül 1921’de Mustafa Kemal’e Mareşal rütbesi ve Gazi unvanı verdi."
+},
+{
+"id": "i011",
+"k": "inkilap",
+"q": "Temsil Heyeti ilk kez hangi kongrede oluşturulmuştur?",
+"o": [
+"Erzurum Kongresi",
+"Sivas Kongresi",
+"Alaşehir Kongresi",
+"Balıkesir Kongresi",
+"Pozantı Kongresi"
+],
+"a": 0,
+"x": "Temsil Heyeti Erzurum Kongresi’nde seçildi, Sivas Kongresi’nde tüm yurdu temsil edecek şekilde genişletildi."
+},
+{
+"id": "i012",
+"k": "inkilap",
+"q": "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi hangi belgede yer alır?",
+"o": [
+"Erzurum Kongresi kararları",
+"Havza Genelgesi",
+"Amasya Genelgesi",
+"Misak-ı Millî",
+"Teşkilat-ı Esasiye"
+],
+"a": 2,
+"x": "Amasya Genelgesi (22 Haziran 1919) Kurtuluş Savaşı’nın amacını, gerekçesini ve yöntemini ilk kez ortaya koydu."
+},
+{
+"id": "i013",
+"k": "inkilap",
+"q": "Misak-ı Millî hangi meclis tarafından kabul edilmiştir?",
+"o": [
+"I. TBMM",
+"Âyan Meclisi",
+"Sivas Kongresi",
+"Son Osmanlı Mebusan Meclisi",
+"Erzurum Kongresi"
+],
+"a": 3,
+"x": "Misak-ı Millî 28 Ocak 1920’de son Osmanlı Mebusan Meclisi tarafından kabul edildi."
+},
+{
+"id": "i014",
+"k": "inkilap",
+"q": "Türk karasularında taşımacılık hakkını Türk vatandaşlarına veren kanun hangisidir?",
+"o": [
+"Kabotaj Kanunu",
+"Aşar Vergisinin Kaldırılması",
+"Türk Ticaret Kanunu",
+"Teşvik-i Sanayi Kanunu",
+"Tevhid-i Tedrisat Kanunu"
+],
+"a": 0,
+"x": "1926 yılında çıkarılan Kabotaj Kanunu 1 Temmuz’da yürürlüğe girdi; bu gün Denizcilik ve Kabotaj Bayramı olarak kutlanır."
+},
+{
+"id": "i015",
+"k": "inkilap",
+"q": "Türk Medeni Kanunu hangi ülkenin medeni kanunu örnek alınarak hazırlanmıştır?",
+"o": [
+"İsviçre",
+"İtalya",
+"Fransa",
+"Almanya",
+"İngiltere"
+],
+"a": 0,
+"x": "Türk Medeni Kanunu İsviçre Medeni Kanunu örnek alınarak hazırlandı ve 17 Şubat 1926’da kabul edildi."
+},
+{
+"id": "i016",
+"k": "inkilap",
+"q": "TBMM’nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+"o": [
+"Lozan Antlaşması",
+"Gümrü Antlaşması",
+"Ankara Antlaşması",
+"Moskova Antlaşması",
+"Kars Antlaşması"
+],
+"a": 1,
+"x": "Doğu Cephesi’ndeki zaferin ardından Ermenistan ile 3 Aralık 1920’de imzalanan Gümrü Antlaşması TBMM’nin ilk uluslararası antlaşmasıdır."
+},
+{
+"id": "i017",
+"k": "inkilap",
+"q": "Egemenliğin kayıtsız şartsız millete ait olduğunu ilk kez belirten anayasa hangisidir?",
+"o": [
+"1924 Anayasası",
+"1921 Teşkilat-ı Esasiye Kanunu",
+"1876 Kanun-i Esasi",
+"1982 Anayasası",
+"1961 Anayasası"
+],
+"a": 1,
+"x": "1921 Teşkilat-ı Esasiye Kanunu millî egemenlik ilkesini ilk kez anayasal düzeyde açıkça kabul etti."
+},
+{
+"id": "i018",
+"k": "inkilap",
+"q": "Cumhuriyet döneminin ilk muhalefet partisi hangisidir?",
+"o": [
+"Ahrar Fırkası",
+"Millî Kalkınma Partisi",
+"Terakkiperver Cumhuriyet Fırkası",
+"Demokrat Parti",
+"Serbest Cumhuriyet Fırkası"
+],
+"a": 2,
+"x": "Terakkiperver Cumhuriyet Fırkası 1924’te kurulan ilk muhalefet partisidir."
+},
+{
+"id": "i019",
+"k": "inkilap",
+"q": "Laiklik ilkesi Anayasa’ya hangi yıl girmiştir?",
+"o": [
+"1937",
+"1924",
+"1934",
+"1928",
+"1961"
+],
+"a": 0,
+"x": "Laiklik, diğer Atatürk ilkeleriyle birlikte 5 Şubat 1937’de Anayasa’ya girdi."
+},
+{
+"id": "i020",
+"k": "inkilap",
+"q": "Hatay hangi yıl Türkiye’ye katılmıştır?",
+"o": [
+"1939",
+"1923",
+"1926",
+"1936",
+"1945"
+],
+"a": 0,
+"x": "Hatay Meclisi’nin kararıyla Hatay 1939’da Türkiye’ye katıldı."
+},
+{
+"id": "i021",
+"k": "inkilap",
+"q": "Türk Dil Kurumu hangi yıl kurulmuştur?",
+"o": [
+"1923",
+"1931",
+"1932",
+"1928",
+"1937"
+],
+"a": 2,
+"x": "Türk Dili Tetkik Cemiyeti adıyla 12 Temmuz 1932’de kuruldu; bugünkü adı Türk Dil Kurumu’dur."
+},
+{
+"id": "a001",
+"k": "anayasa",
+"q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+"o": [
+"650",
+"600",
+"450",
+"550",
+"500"
+],
+"a": 1,
+"x": "Anayasa’ya göre TBMM 600 milletvekilinden oluşur."
+},
+{
+"id": "a002",
+"k": "anayasa",
+"q": "TBMM ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?",
+"o": [
+"6",
+"7",
+"5",
+"3",
+"4"
+],
+"a": 2,
+"x": "2017 Anayasa değişikliğiyle TBMM ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı gün yapılır."
+},
+{
+"id": "a003",
+"k": "anayasa",
+"q": "Milletvekili seçilebilmek için en az kaç yaşında olmak gerekir?",
+"o": [
+"21",
+"35",
+"25",
+"18",
+"30"
+],
+"a": 3,
+"x": "2017 değişikliğiyle milletvekili seçilme yaşı 18’e indirildi."
+},
+{
+"id": "a004",
+"k": "anayasa",
+"q": "Bir kişi en fazla kaç kez Cumhurbaşkanı seçilebilir?",
+"o": [
+"4",
+"1",
+"3",
+"Sınır yoktur",
+"2"
+],
+"a": 4,
+"x": "Cumhurbaşkanının görev süresi beş yıldır; bir kişi en fazla iki defa seçilebilir."
+},
+{
+"id": "a005",
+"k": "anayasa",
+"q": "Cumhurbaşkanı adayı olabilmek için en az kaç yaşında olmak gerekir?",
+"o": [
+"40",
+"50",
+"35",
+"30",
+"45"
+],
+"a": 0,
+"x": "Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından seçilir."
+},
+{
+"id": "a006",
+"k": "anayasa",
+"q": "Anayasa’nın ilk üç maddesinin değiştirilemeyeceğini hangi madde düzenler?",
+"o": [
+"2. madde",
+"4. madde",
+"10. madde",
+"5. madde",
+"175. madde"
+],
+"a": 1,
+"x": "Anayasa’nın 4. maddesine göre ilk üç maddenin değiştirilmesi teklif dahi edilemez."
+},
+{
+"id": "a007",
+"k": "anayasa",
+"q": "Anayasa Mahkemesi kaç üyeden oluşur?",
+"o": [
+"11",
+"13",
+"21",
+"17",
+"15"
+],
+"a": 4,
+"x": "2017 değişikliğiyle askerî yargı kaldırıldı ve Anayasa Mahkemesi’nin üye sayısı 15 oldu."
+},
+{
+"id": "a008",
+"k": "anayasa",
+"q": "Hâkimler ve Savcılar Kurulu kaç üyeden oluşur?",
+"o": [
+"13",
+"11",
+"15",
+"7",
+"22"
+],
+"a": 0,
+"x": "Hâkimler ve Savcılar Kurulu 13 üyeden oluşur."
+},
+{
+"id": "a009",
+"k": "anayasa",
+"q": "Kanun teklif etme yetkisi kime aittir?",
+"o": [
+"Danıştaya",
+"Milletvekillerine",
+"Cumhurbaşkanına",
+"Bakanlara",
+"Anayasa Mahkemesine"
+],
+"a": 1,
+"x": "2017 değişikliğinden sonra kanun teklif etme yetkisi yalnızca milletvekillerine aittir."
+},
+{
+"id": "a010",
+"k": "anayasa",
+"q": "Merkezî yönetim bütçe kanun teklifini TBMM’ye kim sunar?",
+"o": [
+"TBMM Başkanı",
+"Hazine ve Maliye Bakanı",
+"Plan ve Bütçe Komisyonu",
+"Cumhurbaşkanı",
+"Sayıştay Başkanı"
+],
+"a": 3,
+"x": "Cumhurbaşkanı bütçe kanun teklifini mali yılbaşından en az 75 gün önce TBMM’ye sunar."
+},
+{
+"id": "a011",
+"k": "anayasa",
+"q": "Seçimlerin genel yönetim ve denetimini yapan kurum hangisidir?",
+"o": [
+"Anayasa Mahkemesi",
+"İçişleri Bakanlığı",
+"Sayıştay",
+"Yüksek Seçim Kurulu",
+"Danıştay"
+],
+"a": 3,
+"x": "Seçimlerin başlamasından bitimine kadar genel yönetim ve denetimi Yüksek Seçim Kurulu yapar."
+},
+{
+"id": "a012",
+"k": "anayasa",
+"q": "Kamu kaynaklarını TBMM adına denetleyen kurum hangisidir?",
+"o": [
+"Yargıtay",
+"Devlet Denetleme Kurulu",
+"Danıştay",
+"Sayıştay",
+"Kamu Denetçiliği Kurumu"
+],
+"a": 3,
+"x": "Sayıştay, kamu idarelerinin gelir, gider ve mallarını TBMM adına denetler."
+},
+{
+"id": "a013",
+"k": "anayasa",
+"q": "Kamu Denetçiliği Kurumu (Ombudsmanlık) hangi kuruma bağlıdır?",
+"o": [
+"Cumhurbaşkanlığı",
+"TBMM Başkanlığı",
+"Adalet Bakanlığı",
+"Anayasa Mahkemesi",
+"Danıştay"
+],
+"a": 1,
+"x": "Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlı olarak kurulmuştur."
+},
+{
+"id": "a014",
+"k": "anayasa",
+"q": "Eğitim ve öğrenim hakkı Anayasa’da hangi grupta yer alır?",
+"o": [
+"Olağanüstü haller",
+"Sosyal ve ekonomik haklar",
+"Kişinin hakları",
+"Siyasi haklar",
+"Usul güvenceleri"
+],
+"a": 1,
+"x": "Eğitim ve öğrenim hakkı Anayasa’nın “Sosyal ve Ekonomik Haklar ve Ödevler” bölümündedir."
+},
+{
+"id": "a015",
+"k": "anayasa",
+"q": "Dilekçe hakkı Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Siyasi haklar ve ödevler",
+"Yürütme",
+"Sosyal ve ekonomik haklar",
+"Kişinin hakları ve ödevleri",
+"Yasama"
+],
+"a": 0,
+"x": "Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı “Siyasi Haklar ve Ödevler” bölümündedir."
+},
+{
+"id": "a016",
+"k": "anayasa",
+"q": "Türkiye’de seçmen olabilmek için kaç yaşını doldurmak gerekir?",
+"o": [
+"21",
+"20",
+"16",
+"18",
+"19"
+],
+"a": 3,
+"x": "On sekiz yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir."
+},
+{
+"id": "a017",
+"k": "anayasa",
+"q": "Aşağıdakilerden hangisi mahallî idare değildir?",
+"o": [
+"Belediye",
+"İl özel idaresi",
+"Kaymakamlık",
+"Büyükşehir belediyesi",
+"Köy"
+],
+"a": 2,
+"x": "Kaymakamlık merkezî yönetimin taşra teşkilatıdır; mahallî idareler il özel idaresi, belediye ve köydür."
+},
+{
+"id": "a018",
+"k": "anayasa",
+"q": "İlde devletin ve hükümetin temsilcisi kimdir?",
+"o": [
+"Vali",
+"Belediye başkanı",
+"İl genel meclisi başkanı",
+"Kaymakam",
+"Emniyet müdürü"
+],
+"a": 0,
+"x": "İl İdaresi Kanunu’na göre vali ilde devletin ve hükümetin temsilcisidir."
+},
+{
+"id": "a019",
+"k": "anayasa",
+"q": "İdari yargının en üst mercii hangisidir?",
+"o": [
+"Danıştay",
+"Anayasa Mahkemesi",
+"Yargıtay",
+"Uyuşmazlık Mahkemesi",
+"Sayıştay"
+],
+"a": 0,
+"x": "Danıştay idari mahkemelerce verilen kararların son inceleme merciidir."
+},
+{
+"id": "a020",
+"k": "anayasa",
+"q": "Adli yargının en üst mercii hangisidir?",
+"o": [
+"Bölge adliye mahkemesi",
+"Anayasa Mahkemesi",
+"Danıştay",
+"Yargıtay",
+"Sayıştay"
+],
+"a": 3,
+"x": "Yargıtay adliye mahkemelerince verilen kararların son inceleme merciidir."
+},
+{
+"id": "a021",
+"k": "anayasa",
+"q": "Adli ve idari yargı arasındaki görev uyuşmazlıklarını hangi mahkeme çözer?",
+"o": [
+"Anayasa Mahkemesi",
+"Uyuşmazlık Mahkemesi",
+"Yargıtay",
+"Danıştay",
+"Yüce Divan"
+],
+"a": 1,
+"x": "Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözer."
+},
+{
+"id": "a022",
+"k": "anayasa",
+"q": "Cumhurbaşkanı TBMM’nin kabul ettiği kanunları kaç gün içinde yayımlar?",
+"o": [
+"10",
+"15",
+"45",
+"30",
+"7"
+],
+"a": 1,
+"x": "Cumhurbaşkanı kabul edilen kanunları 15 gün içinde yayımlar ya da yeniden görüşülmek üzere TBMM’ye geri gönderir."
+},
+{
+"id": "a023",
+"k": "anayasa",
+"q": "Olağanüstü hâl bir defada en fazla ne kadar süre için ilan edilebilir?",
+"o": [
+"2 yıl",
+"1 yıl",
+"6 ay",
+"1 ay",
+"3 ay"
+],
+"a": 2,
+"x": "Olağanüstü hâl süresi altı ayı geçemez; TBMM her defasında en fazla dört ay uzatabilir."
+},
+{
+"id": "a024",
+"k": "anayasa",
+"q": "Millî Güvenlik Kurulu’na kim başkanlık eder?",
+"o": [
+"Cumhurbaşkanı",
+"TBMM Başkanı",
+"Millî Savunma Bakanı",
+"İçişleri Bakanı",
+"Genelkurmay Başkanı"
+],
+"a": 0,
+"x": "Millî Güvenlik Kurulu Cumhurbaşkanının başkanlığında toplanır."
+},
+{
+"id": "a025",
+"k": "anayasa",
+"q": "Türkiye Cumhuriyeti’nin başkenti Anayasa’nın hangi maddesinde belirtilmiştir?",
+"o": [
+"5. madde",
+"4. madde",
+"1. madde",
+"2. madde",
+"3. madde"
+],
+"a": 4,
+"x": "3. madde devletin bütünlüğünü, resmî dilini, bayrağını, millî marşını ve başkentini düzenler."
+},
+{
+"id": "d001",
+"k": "turkce",
+"q": "“Kitapçı” sözcüğündeki “-çı” eki hangi türdendir?",
+"o": [
+"Çoğul eki",
+"Çekim eki",
+"Yapım eki",
+"İyelik eki",
+"Hâl eki"
+],
+"a": 2,
+"x": "“-cı/-çı” eki yeni bir anlamda sözcük türettiği için yapım ekidir."
+},
+{
+"id": "d002",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uymaz?",
+"o": [
+"toprak",
+"masa",
+"okul",
+"çocuk",
+"kitap"
+],
+"a": 4,
+"x": "“Kitap” sözcüğünde ince “i” ünlüsünden sonra kalın “a” ünlüsü gelir; bu yüzden büyük ünlü uyumuna uymaz."
+},
+{
+"id": "d003",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz benzeşmesi (sertleşme) vardır?",
+"o": [
+"kapıda",
+"bahçede",
+"evde",
+"sokakta",
+"okulda"
+],
+"a": 3,
+"x": "“Sokak + da” birleşiminde sert “k”den sonra gelen “d” sertleşip “t” olmuştur."
+},
+{
+"id": "d004",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz yumuşaması vardır?",
+"o": [
+"kitabı",
+"kalemi",
+"defteri",
+"masayı",
+"evi"
+],
+"a": 0,
+"x": "“Kitap + ı” birleşiminde sözcük sonundaki “p”, ünlüyle başlayan ek alınca “b”ye dönüşmüştür."
+},
+{
+"id": "d005",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünlü düşmesi vardır?",
+"o": [
+"gözü",
+"eli",
+"başı",
+"ağzı",
+"kolu"
+],
+"a": 3,
+"x": "“Ağız” sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki “ı” düşmüştür: ağzı."
+},
+{
+"id": "d006",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi isim cümlesidir?",
+"o": [
+"Kapıyı yavaşça kapattı.",
+"Ali eve geldi.",
+"Kitabı dün okudum.",
+"Hava bugün çok güzel.",
+"Yarın yola çıkacağız."
+],
+"a": 3,
+"x": "Yüklemi isim soylu sözcük olan cümleler isim cümlesidir; “güzel” bir sıfattır."
+},
+{
+"id": "d007",
+"k": "turkce",
+"q": "“Cevap” sözcüğünün eş anlamlısı hangisidir?",
+"o": [
+"Karar",
+"Soru",
+"Sonuç",
+"Yanıt",
+"Görüş"
+],
+"a": 3,
+"x": "“Cevap” ve “yanıt” aynı anlamı taşır."
+},
+{
+"id": "d008",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+"o": [
+"herkez",
+"herkes",
+"yalnış",
+"eşortman",
+"şöför"
+],
+"a": 1,
+"x": "Doğru yazımlar: herkes, yanlış, şoför, eşofman."
+},
+{
+"id": "d009",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde “de” bağlaç olarak kullanılmıştır?",
+"o": [
+"Okulda tören var.",
+"Bahçede oynuyorlar.",
+"Sınıfta sessizlik vardı.",
+"Evde kimse yok.",
+"Ben de geleceğim."
+],
+"a": 4,
+"x": "Bağlaç olan “de” ayrı yazılır ve cümleden çıkarılınca anlam daralır; diğerlerinde “-de” hâl ekidir."
+},
+{
+"id": "d010",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde yazım yanlışı vardır?",
+"o": [
+"Hazır mısın?",
+"Gelecekmisin?",
+"Okudun mu?",
+"Bitti mi?",
+"Geliyor musun?"
+],
+"a": 1,
+"x": "Soru eki “mi” her zaman ayrı yazılır: “Gelecek misin?”"
+},
+{
+"id": "d011",
+"k": "turkce",
+"q": "“Eve koşarak geldi.” cümlesinde “koşarak” sözcüğü hangi türdendir?",
+"o": [
+"İsim-fiil",
+"Zarf-fiil (bağ-fiil)",
+"Çekimli fiil",
+"Sıfat-fiil",
+"Edat"
+],
+"a": 1,
+"x": "“-arak/-erek” eki fiilden zarf-fiil yapar; “koşarak” geliş biçimini bildirir."
+},
+{
+"id": "d012",
+"k": "turkce",
+"q": "“Gelen misafirler salona geçti.” cümlesinde “gelen” sözcüğü hangi türdendir?",
+"o": [
+"Zamir",
+"İsim-fiil",
+"Zarf-fiil",
+"Çekimli fiil",
+"Sıfat-fiil"
+],
+"a": 4,
+"x": "“-en/-an” eki fiilden sıfat-fiil yapar; “gelen” sözcüğü “misafirler”i niteler."
+},
+{
+"id": "d013",
+"k": "turkce",
+"q": "“Kitap okumak insanı geliştirir.” cümlesinde isim-fiil hangisidir?",
+"o": [
+"geliştirir",
+"kitap",
+"okumak",
+"Hiçbiri",
+"insanı"
+],
+"a": 2,
+"x": "“-mak/-mek” eki fiilden isim-fiil yapar."
+},
+{
+"id": "d014",
+"k": "turkce",
+"q": "“Etekleri zil çalmak” deyiminin anlamı nedir?",
+"o": [
+"Çok kızmak",
+"Çok utanmak",
+"Çok sevinmek",
+"Çok korkmak",
+"Çok yorulmak"
+],
+"a": 2,
+"x": "“Etekleri zil çalmak” büyük bir sevinç içinde olmak anlamına gelir."
+},
+{
+"id": "d015",
+"k": "turkce",
+"q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi anlatır?",
+"o": [
+"Küçük birikimler zamanla büyük sonuç verir.",
+"Acele işe şeytan karışır.",
+"Her işin bir zamanı vardır.",
+"Su uyur, düşman uyumaz.",
+"Komşu komşunun külüne muhtaçtır."
+],
+"a": 0,
+"x": "Atasözü azar azar biriken şeylerin zamanla büyük bir varlığa dönüşeceğini anlatır."
+},
+{
+"id": "d016",
+"k": "turkce",
+"q": "“Soğuk” sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+"o": [
+"Bu sabah hava çok soğuk.",
+"Bize karşı çok soğuk davrandı.",
+"Buzdolabından soğuk bir içecek aldı.",
+"Soğuk su içme, hasta olursun.",
+"Kışın evler soğuk olur."
+],
+"a": 1,
+"x": "“Soğuk davranmak” ilgisiz, sevimsiz davranmak anlamında mecazdır."
+},
+{
+"id": "d017",
+"k": "turkce",
+"q": "“Gözlükçü” sözcüğünün kökü hangisidir?",
+"o": [
+"-lük",
+"gözlükçü",
+"gö",
+"göz",
+"gözlük"
+],
+"a": 3,
+"x": "Sözcük “göz + lük + çü” şeklinde ayrılır; kök “göz”dür."
+},
+{
+"id": "d018",
+"k": "turkce",
+"q": "“Kitaplar” sözcüğündeki “-lar” eki hangi türdendir?",
+"o": [
+"Çekim eki",
+"Bağlaç",
+"Edat",
+"Kök",
+"Yapım eki"
+],
+"a": 0,
+"x": "Çoğul eki sözcüğün anlamını değiştirmez, çekim ekidir."
+},
+{
+"id": "d019",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünsüz türemesi vardır?",
+"o": [
+"ağzı",
+"evi",
+"okulu",
+"hakkı",
+"kitabı"
+],
+"a": 3,
+"x": "“Hak” sözcüğü ünlüyle başlayan ek alınca sondaki “k” ikizleşir: hakkı."
+},
+{
+"id": "d020",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi “büyük” sözcüğünün zıt anlamlısıdır?",
+"o": [
+"küçük",
+"kocaman",
+"uzun",
+"geniş",
+"iri"
+],
+"a": 0,
+"x": "“Büyük” sözcüğünün zıt anlamlısı “küçük”tür."
+},
+{
+"id": "i022",
+"k": "inkilap",
+"q": "Kurtuluş Savaşı’nda Batı Cephesi’nde düzenli ordunun kazandığı ilk zafer hangisidir?",
+"o": [
+"II. İnönü Muharebesi",
+"Sakarya Meydan Muharebesi",
+"Büyük Taarruz",
+"Kütahya-Eskişehir Muharebeleri",
+"I. İnönü Muharebesi"
+],
+"a": 4,
+"x": "Ocak 1921’deki I. İnönü Muharebesi düzenli ordunun Batı Cephesi’ndeki ilk zaferidir."
+},
+{
+"id": "i023",
+"k": "inkilap",
+"q": "İstiklal Marşı TBMM’de hangi tarihte kabul edilmiştir?",
+"o": [
+"1 Kasım 1922",
+"12 Mart 1921",
+"19 Mayıs 1919",
+"29 Ekim 1923",
+"23 Nisan 1920"
+],
+"a": 1,
+"x": "Mehmet Âkif Ersoy’un yazdığı İstiklal Marşı 12 Mart 1921’de TBMM’de kabul edildi."
+},
+{
+"id": "i024",
+"k": "inkilap",
+"q": "Osmanlı Devleti’nin imzaladığı ancak TBMM’nin tanımadığı antlaşma hangisidir?",
+"o": [
+"Kars Antlaşması",
+"Lozan Antlaşması",
+"Sevr Antlaşması",
+"Ankara Antlaşması",
+"Mudanya Ateşkesi"
+],
+"a": 2,
+"x": "10 Ağustos 1920’de imzalanan Sevr Antlaşması’nı TBMM tanımadı; antlaşma hiç uygulanamadı."
+},
+{
+"id": "i025",
+"k": "inkilap",
+"q": "Osmanlı Devleti’nin I. Dünya Savaşı’ndan çekildiği ateşkes antlaşması hangisidir?",
+"o": [
+"Brest-Litovsk Antlaşması",
+"Sevr Antlaşması",
+"Gümrü Antlaşması",
+"Mondros Ateşkes Antlaşması",
+"Mudanya Ateşkes Antlaşması"
+],
+"a": 3,
+"x": "30 Ekim 1918’de imzalanan Mondros Ateşkesi ile Osmanlı Devleti savaştan çekildi."
+},
+{
+"id": "i026",
+"k": "inkilap",
+"q": "Mustafa Kemal Samsun’a hangi tarihte çıkmıştır?",
+"o": [
+"22 Haziran 1919",
+"23 Nisan 1920",
+"19 Mayıs 1919",
+"4 Eylül 1919",
+"23 Temmuz 1919"
+],
+"a": 2,
+"x": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıktı; bu gün Atatürk’ü Anma, Gençlik ve Spor Bayramı’dır."
+},
+{
+"id": "i027",
+"k": "inkilap",
+"q": "İşgalleri protesto etmek için yurt genelinde mitingler düzenlenmesini isteyen genelge hangisidir?",
+"o": [
+"Amasya Genelgesi",
+"Erzurum Kongresi kararları",
+"Misak-ı Millî",
+"Havza Genelgesi",
+"Sivas Kongresi kararları"
+],
+"a": 3,
+"x": "28 Mayıs 1919 tarihli Havza Genelgesi ile işgalleri protesto mitingleri düzenlenmesi istendi."
+},
+{
+"id": "i028",
+"k": "inkilap",
+"q": "Bütün yerel cemiyetlerin “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adı altında birleştirildiği kongre hangisidir?",
+"o": [
+"Sivas Kongresi",
+"Balıkesir Kongresi",
+"Lozan Konferansı",
+"Erzurum Kongresi",
+"Alaşehir Kongresi"
+],
+"a": 0,
+"x": "Sivas Kongresi’nde yerel cemiyetler tek çatı altında birleştirildi ve Kuva-yi Milliye’nin tek elden yönetilmesi sağlandı."
+},
+{
+"id": "i029",
+"k": "inkilap",
+"q": "Fransa ile imzalanan ve Güney Cephesi’ni sona erdiren antlaşma hangisidir?",
+"o": [
+"Ankara Antlaşması",
+"Moskova Antlaşması",
+"Mudanya Ateşkesi",
+"Gümrü Antlaşması",
+"Kars Antlaşması"
+],
+"a": 0,
+"x": "20 Ekim 1921’de Fransa ile imzalanan Ankara Antlaşması’yla Güney Cephesi kapandı."
+},
+{
+"id": "i030",
+"k": "inkilap",
+"q": "Kafkas cumhuriyetleriyle imzalanan ve doğu sınırımızı kesinleştiren antlaşma hangisidir?",
+"o": [
+"Lozan Antlaşması",
+"Kars Antlaşması",
+"Moskova Antlaşması",
+"Ankara Antlaşması",
+"Gümrü Antlaşması"
+],
+"a": 1,
+"x": "13 Ekim 1921’de imzalanan Kars Antlaşması ile doğu sınırı kesinleşti."
+},
+{
+"id": "i031",
+"k": "inkilap",
+"q": "TBMM’yi tanıyan ilk Avrupa devleti hangisidir?",
+"o": [
+"Fransa",
+"İtalya",
+"Almanya",
+"İngiltere",
+"Sovyet Rusya"
+],
+"a": 4,
+"x": "16 Mart 1921 tarihli Moskova Antlaşması ile Sovyet Rusya TBMM’yi tanıyan ilk Avrupa devleti oldu."
+},
+{
+"id": "i032",
+"k": "inkilap",
+"q": "Sakarya Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak için yayımlanan emirler hangisidir?",
+"o": [
+"Tekâlif-i Milliye Emirleri",
+"Amasya Genelgesi",
+"Takrir-i Sükûn Kanunu",
+"Havza Genelgesi",
+"Teşkilat-ı Esasiye"
+],
+"a": 0,
+"x": "Mustafa Kemal Başkomutan olarak Ağustos 1921’de Tekâlif-i Milliye Emirleri’ni yayımladı."
+},
+{
+"id": "i033",
+"k": "inkilap",
+"q": "Mustafa Kemal’e Başkomutanlık yetkisi hangi yenilginin ardından verilmiştir?",
+"o": [
+"II. İnönü Muharebesi",
+"Büyük Taarruz",
+"Kütahya-Eskişehir Muharebeleri",
+"Sakarya Meydan Muharebesi",
+"I. İnönü Muharebesi"
+],
+"a": 2,
+"x": "Kütahya-Eskişehir yenilgisinin ardından 5 Ağustos 1921’de Başkomutanlık Kanunu çıkarıldı."
+},
+{
+"id": "i034",
+"k": "inkilap",
+"q": "Şeyh Said İsyanı üzerine 1925’te çıkarılan kanun hangisidir?",
+"o": [
+"Takrir-i Sükûn Kanunu",
+"Teşvik-i Sanayi Kanunu",
+"Tevhid-i Tedrisat Kanunu",
+"Soyadı Kanunu",
+"Kabotaj Kanunu"
+],
+"a": 0,
+"x": "Şeyh Said İsyanı üzerine Mart 1925’te Takrir-i Sükûn Kanunu çıkarıldı."
+},
+{
+"id": "i035",
+"k": "inkilap",
+"q": "Tekke, zaviye ve türbeler hangi yıl kapatılmıştır?",
+"o": [
+"1931",
+"1923",
+"1934",
+"1928",
+"1925"
+],
+"a": 4,
+"x": "Tekke, zaviye ve türbelerin kapatılmasına ilişkin kanun 30 Kasım 1925’te kabul edildi."
+},
+{
+"id": "i036",
+"k": "inkilap",
+"q": "Metre ve kilogramın ölçü birimi olarak kabul edildiği Ölçüler Kanunu hangi yıl çıkarılmıştır?",
+"o": [
+"1937",
+"1931",
+"1928",
+"1925",
+"1934"
+],
+"a": 1,
+"x": "Ölçüler Kanunu 1931’de kabul edildi; metre, kilogram ve litre kullanılmaya başlandı."
+},
+{
+"id": "i037",
+"k": "inkilap",
+"q": "Türkiye Milletler Cemiyeti’ne hangi yıl üye olmuştur?",
+"o": [
+"1923",
+"1928",
+"1932",
+"1936",
+"1945"
+],
+"a": 2,
+"x": "Türkiye 18 Temmuz 1932’de Milletler Cemiyeti’ne üye oldu."
+},
+{
+"id": "i038",
+"k": "inkilap",
+"q": "Boğazlar üzerinde Türk egemenliğini sağlayan sözleşme hangisidir?",
+"o": [
+"Mudanya Ateşkesi",
+"Montrö Boğazlar Sözleşmesi",
+"Balkan Antantı",
+"Lozan Antlaşması",
+"Sadabat Paktı"
+],
+"a": 1,
+"x": "1936’da imzalanan Montrö Boğazlar Sözleşmesi ile Boğazlar Türk egemenliğine geçti."
+},
+{
+"id": "i039",
+"k": "inkilap",
+"q": "Türkiye, Yunanistan, Romanya ve Yugoslavya arasında 1934’te imzalanan pakt hangisidir?",
+"o": [
+"Sadabat Paktı",
+"Brest-Litovsk Antlaşması",
+"Balkan Antantı",
+"Kellogg-Briand Paktı",
+"Montrö Sözleşmesi"
+],
+"a": 2,
+"x": "Balkan Antantı 1934’te bölgesel güvenliği sağlamak amacıyla imzalandı."
+},
+{
+"id": "i040",
+"k": "inkilap",
+"q": "Türkiye, İran, Irak ve Afganistan arasında 1937’de imzalanan pakt hangisidir?",
+"o": [
+"Bağdat Paktı",
+"Sadabat Paktı",
+"Saint Germain Antlaşması",
+"Montrö Sözleşmesi",
+"Balkan Antantı"
+],
+"a": 1,
+"x": "Sadabat Paktı 1937’de Orta Doğu’da barışı korumak amacıyla imzalandı."
+},
+{
+"id": "i041",
+"k": "inkilap",
+"q": "Kurtuluş Savaşı’nda düzenli ordu kurulmadan yalnızca Kuva-yi Milliye’nin savaştığı cephe hangisidir?",
+"o": [
+"Doğu Cephesi",
+"Kafkas Cephesi",
+"Güney Cephesi",
+"Çanakkale Cephesi",
+"Batı Cephesi"
+],
+"a": 2,
+"x": "Güney Cephesi’nde Antep, Maraş ve Urfa’da halk Kuva-yi Milliye ile direndi."
+},
+{
+"id": "i043",
+"k": "inkilap",
+"q": "Cumhuriyetin ilk başbakanı kimdir?",
+"o": [
+"Fethi Okyar",
+"Rauf Orbay",
+"İsmet İnönü",
+"Kâzım Karabekir",
+"Celal Bayar"
+],
+"a": 2,
+"x": "Cumhuriyet ilan edildikten sonra kurulan ilk hükûmetin başbakanı İsmet İnönü’dür."
+},
+{
+"id": "i044",
+"k": "inkilap",
+"q": "Atatürk’ün Nutuk’u hangi yıl okunmuştur?",
+"o": [
+"1925",
+"1933",
+"1927",
+"1930",
+"1923"
+],
+"a": 2,
+"x": "Nutuk 15–20 Ekim 1927’de CHP Kurultayı’nda okundu."
+},
+{
+"id": "i045",
+"k": "inkilap",
+"q": "Türkiye Cumhuriyeti’nin ikinci cumhurbaşkanı kimdir?",
+"o": [
+"Celal Bayar",
+"Fethi Okyar",
+"İsmet İnönü",
+"Cemal Gürsel",
+"Cevdet Sunay"
+],
+"a": 2,
+"x": "Atatürk’ün vefatının ardından 11 Kasım 1938’de İsmet İnönü cumhurbaşkanı seçildi."
+},
+{
+"id": "a026",
+"k": "anayasa",
+"q": "Anayasa değişikliği en az kaç milletvekili tarafından teklif edilebilir?",
+"o": [
+"360",
+"100",
+"200",
+"150",
+"300"
+],
+"a": 2,
+"x": "Anayasa değişikliği TBMM üye tamsayısının en az üçte biri (200) tarafından teklif edilebilir."
+},
+{
+"id": "a027",
+"k": "anayasa",
+"q": "Bir Anayasa değişikliğinin halkoylamasına gerek kalmadan kabul edilmesi için en az kaç oy gerekir?",
+"o": [
+"450",
+"301",
+"300",
+"400",
+"360"
+],
+"a": 3,
+"x": "Üçte iki (400) ve üzeri oyla kabul edilen değişikliği Cumhurbaşkanı halkoylamasına sunabilir; sunmazsa yayımlanır. 360–399 arası oyda halkoylaması zorunludur."
+},
+{
+"id": "a028",
+"k": "anayasa",
+"q": "Cumhurbaşkanı yardımcılarını kim atar?",
+"o": [
+"TBMM Başkanı",
+"TBMM",
+"Halk",
+"Anayasa Mahkemesi",
+"Cumhurbaşkanı"
+],
+"a": 4,
+"x": "Cumhurbaşkanı yardımcıları ve bakanlar Cumhurbaşkanı tarafından atanır ve görevden alınır."
+},
+{
+"id": "a029",
+"k": "anayasa",
+"q": "Bakanlar kime karşı sorumludur?",
+"o": [
+"Anayasa Mahkemesine",
+"Halka",
+"Sayıştaya",
+"TBMM Başkanına",
+"Cumhurbaşkanına"
+],
+"a": 4,
+"x": "Bakanlar Cumhurbaşkanına karşı sorumludur."
+},
+{
+"id": "a030",
+"k": "anayasa",
+"q": "Aşağıdakilerden hangisi Cumhurbaşkanlığı kararnamesiyle düzenlenemez?",
+"o": [
+"Yürütmeye ilişkin konular",
+"Bakanlıkların kuruluşu",
+"Siyasi haklar ve ödevler",
+"Kamu kurumlarının teşkilatı",
+"Üst kademe kamu yöneticilerinin atanması"
+],
+"a": 2,
+"x": "Anayasa’ya göre temel haklar, kişi hakları ve siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez."
+},
+{
+"id": "a031",
+"k": "anayasa",
+"q": "Seçim kanunlarındaki değişiklikler, yürürlüğe girdiği tarihten itibaren ne kadar süre içinde yapılacak seçimlerde uygulanmaz?",
+"o": [
+"2 yıl",
+"1 yıl",
+"5 yıl",
+"3 ay",
+"6 ay"
+],
+"a": 1,
+"x": "Anayasa’nın 67. maddesine göre seçim kanunlarındaki değişiklikler bir yıl içinde yapılacak seçimlerde uygulanmaz."
+},
+{
+"id": "a032",
+"k": "anayasa",
+"q": "Siyasi partilerin kapatılmasına hangi kurum karar verir?",
+"o": [
+"TBMM",
+"Yüksek Seçim Kurulu",
+"Yargıtay",
+"Anayasa Mahkemesi",
+"Danıştay"
+],
+"a": 3,
+"x": "Siyasi partilerin kapatılması davalarını Anayasa Mahkemesi görür; davayı Yargıtay Cumhuriyet Başsavcısı açar."
+},
+{
+"id": "a033",
+"k": "anayasa",
+"q": "Yüce Divan sıfatıyla yargılama yapan mahkeme hangisidir?",
+"o": [
+"Uyuşmazlık Mahkemesi",
+"Ağır ceza mahkemesi",
+"Anayasa Mahkemesi",
+"Danıştay",
+"Yargıtay"
+],
+"a": 2,
+"x": "Anayasa Mahkemesi, Cumhurbaşkanı ve bakanlar gibi üst düzey görevlileri Yüce Divan sıfatıyla yargılar."
+},
+{
+"id": "a034",
+"k": "anayasa",
+"q": "Anayasa Mahkemesine bireysel başvuru hakkı hangi yıl kullanılmaya başlanmıştır?",
+"o": [
+"2012",
+"2010",
+"2007",
+"2002",
+"2017"
+],
+"a": 0,
+"x": "2010 Anayasa değişikliğiyle getirilen bireysel başvuru 23 Eylül 2012’de uygulanmaya başlandı."
+},
+{
+"id": "a035",
+"k": "anayasa",
+"q": "Vergi ödevi Anayasa’nın hangi bölümünde düzenlenmiştir?",
+"o": [
+"Yürütme",
+"Kişinin hakları",
+"Yargı",
+"Siyasi haklar ve ödevler",
+"Sosyal ve ekonomik haklar"
+],
+"a": 3,
+"x": "“Herkes, kamu giderlerini karşılamak üzere, mali gücüne göre vergi ödemekle yükümlüdür.” hükmü siyasi haklar ve ödevler bölümündedir."
+},
+{
+"id": "a036",
+"k": "anayasa",
+"q": "Kamu Başdenetçisini kim seçer?",
+"o": [
+"Anayasa Mahkemesi",
+"Cumhurbaşkanı",
+"TBMM",
+"Yüksek Seçim Kurulu",
+"Danıştay"
+],
+"a": 2,
+"x": "Kamu Başdenetçisi TBMM tarafından seçilir."
+},
+{
+"id": "a037",
+"k": "anayasa",
+"q": "Türkiye’de kaç il vardır?",
+"o": [
+"81",
+"79",
+"76",
+"80",
+"82"
+],
+"a": 0,
+"x": "Türkiye’de 81 il bulunur."
+},
+{
+"id": "a038",
+"k": "anayasa",
+"q": "Türkiye’de kaç büyükşehir belediyesi vardır?",
+"o": [
+"16",
+"29",
+"25",
+"30",
+"35"
+],
+"a": 3,
+"x": "Türkiye’de 30 büyükşehir belediyesi bulunur."
+},
+{
+"id": "a039",
+"k": "anayasa",
+"q": "Köyün yürütme organının başı kimdir?",
+"o": [
+"Belediye başkanı",
+"Muhtar",
+"İhtiyar heyeti üyesi",
+"Kaymakam",
+"Vali"
+],
+"a": 1,
+"x": "Köyde muhtar köy derneği ve ihtiyar heyeti ile birlikte köyü yönetir."
+},
+{
+"id": "a040",
+"k": "anayasa",
+"q": "Belediye başkanları kaç yıllığına seçilir?",
+"o": [
+"4",
+"5",
+"6",
+"3",
+"7"
+],
+"a": 1,
+"x": "Mahallî idareler seçimleri beş yılda bir yapılır."
+},
+{
+"id": "a041",
+"k": "anayasa",
+"q": "Bir milletvekilinin yasama dokunulmazlığının kaldırılmasına kim karar verir?",
+"o": [
+"Anayasa Mahkemesi",
+"Yargıtay",
+"TBMM",
+"Yüksek Seçim Kurulu",
+"Cumhurbaşkanı"
+],
+"a": 2,
+"x": "Yasama dokunulmazlığını TBMM kaldırır."
+},
+{
+"id": "a042",
+"k": "anayasa",
+"q": "TBMM seçimlerin yenilenmesine en az kaç oyla karar verebilir?",
+"o": [
+"300",
+"360",
+"400",
+"301",
+"450"
+],
+"a": 1,
+"x": "TBMM, üye tamsayısının beşte üç çoğunluğuyla (360) seçimlerin yenilenmesine karar verebilir."
+},
+{
+"id": "a043",
+"k": "anayasa",
+"q": "Türkiye’de “devlet memuru” tanımı hangi kanunda yapılmıştır?",
+"o": [
+"657 sayılı Devlet Memurları Kanunu",
+"5018 sayılı Kanun",
+"4857 sayılı İş Kanunu",
+"5510 sayılı Kanun",
+"2547 sayılı Kanun"
+],
+"a": 0,
+"x": "Devlet memurlarının hak ve ödevleri 657 sayılı Devlet Memurları Kanunu’nda düzenlenmiştir."
+},
+{
+"id": "k030",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre devlet memurlarına verilen disiplin cezalarından en ağırı hangisidir?",
+"o": [
+"Aylıktan kesme",
+"Uyarma",
+"Devlet memurluğundan çıkarma",
+"Kınama",
+"Kademe ilerlemesinin durdurulması"
+],
+"a": 2,
+"x": "Disiplin cezaları hafiften ağıra: uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması ve devlet memurluğundan çıkarma."
+},
+{
+"id": "a044",
+"k": "anayasa",
+"q": "Anayasa’ya göre Türkiye Cumhuriyeti’nin resmî dili nedir?",
+"o": [
+"Türkçe ve İngilizce",
+"Türkçe",
+"Belirtilmemiştir",
+"Türkçe ve Arapça",
+"Osmanlıca"
+],
+"a": 1,
+"x": "Anayasa’nın 3. maddesine göre devletin dili Türkçedir."
+},
+{
+"id": "d021",
+"k": "turkce",
+"q": "“Çalışkan öğrenci ödüllendirildi.” cümlesinde “çalışkan” sözcüğü hangi türdendir?",
+"o": [
+"Edat",
+"Zamir",
+"Sıfat",
+"Bağlaç",
+"Zarf"
+],
+"a": 2,
+"x": "“Çalışkan” sözcüğü “öğrenci” ismini nitelediği için niteleme sıfatıdır."
+},
+{
+"id": "d022",
+"k": "turkce",
+"q": "“Yavaş yavaş yürüdü.” cümlesinde “yavaş yavaş” hangi türdendir?",
+"o": [
+"Sıfat",
+"Zamir",
+"Ünlem",
+"Edat",
+"Zarf"
+],
+"a": 4,
+"x": "“Yavaş yavaş” fiilin nasıl yapıldığını bildirdiği için durum zarfıdır."
+},
+{
+"id": "d023",
+"k": "turkce",
+"q": "“Senin için geldim.” cümlesinde “için” sözcüğü hangi türdendir?",
+"o": [
+"Ünlem",
+"Bağlaç",
+"Zarf",
+"Edat",
+"Sıfat"
+],
+"a": 3,
+"x": "“İçin” tek başına anlamı olmayan, sözcükler arasında ilgi kuran bir edattır (ilgeç)."
+},
+{
+"id": "d024",
+"k": "turkce",
+"q": "“Eyvah, otobüsü kaçırdık!” cümlesinde “eyvah” sözcüğü hangi türdendir?",
+"o": [
+"Edat",
+"Ünlem",
+"Bağlaç",
+"Zamir",
+"Zarf"
+],
+"a": 1,
+"x": "Ani bir duyguyu anlatan “eyvah” ünlemdir."
+},
+{
+"id": "d025",
+"k": "turkce",
+"q": "“Ali kitabı masaya koydu.” cümlesinde “kitabı” hangi ögedir?",
+"o": [
+"Dolaylı tümleç",
+"Zarf tümleci",
+"Özne",
+"Yüklem",
+"Belirtili nesne"
+],
+"a": 4,
+"x": "Yükleme sorulan “neyi?” sorusunun cevabı belirtili nesnedir: kitabı."
+},
+{
+"id": "d026",
+"k": "turkce",
+"q": "“Ali kitabı masaya koydu.” cümlesinde “masaya” hangi ögedir?",
+"o": [
+"Zarf tümleci",
+"Belirtili nesne",
+"Dolaylı tümleç (yer tamlayıcısı)",
+"Yüklem",
+"Özne"
+],
+"a": 2,
+"x": "Yükleme sorulan “nereye?” sorusunun cevabı dolaylı tümleçtir."
+},
+{
+"id": "d027",
+"k": "turkce",
+"q": "“Kuşlar sabah erkenden öttü.” cümlesinin öznesi hangisidir?",
+"o": [
+"erkenden",
+"sabah",
+"sabah erkenden",
+"öttü",
+"Kuşlar"
+],
+"a": 4,
+"x": "Yükleme sorulan “kim/ne öttü?” sorusunun cevabı öznedir: kuşlar."
+},
+{
+"id": "d028",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde edilgen fiil vardır?",
+"o": [
+"Çocuk güldü.",
+"Ders bitti.",
+"Kapı açıldı.",
+"Mektubu yazdı.",
+"Ali yıkandı."
+],
+"a": 2,
+"x": "“Açıldı” fiilinde işi yapan belli değildir ve özne işi yapan değil, işten etkilenendir; fiil edilgendir."
+},
+{
+"id": "d029",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisinin yazımı doğrudur?",
+"o": [
+"herşey",
+"hiçbirşey",
+"yada",
+"birçok",
+"pekçok"
+],
+"a": 3,
+"x": "Doğru yazımlar: birçok, her şey, hiçbir şey, pek çok, ya da."
+},
+{
+"id": "d030",
+"k": "turkce",
+"q": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımı yanlıştır?",
+"o": [
+"Kızılırmak uzun bir nehirdir.",
+"Türkçe dersini seviyorum.",
+"Ankara’ya Salı günü gittim.",
+"Atatürk’ü saygıyla anıyoruz.",
+"İstanbul Boğazı çok güzel."
+],
+"a": 2,
+"x": "Belirli bir tarih bildirmeyen gün adları küçük harfle yazılır: salı günü."
+},
+{
+"id": "d031",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde kesme işareti yanlış kullanılmıştır?",
+"o": [
+"1990’lı yıllar",
+"Türk’ler",
+"Ankara’da",
+"TBMM’de",
+"Ayşe’nin"
+],
+"a": 1,
+"x": "Çoğul eki kesme işaretiyle ayrılmaz: Türkler."
+},
+{
+"id": "d032",
+"k": "turkce",
+"q": "“Ağaç yaşken eğilir.” atasözü hangi düşünceyi anlatır?",
+"o": [
+"Ağaçlar korunmalıdır.",
+"Yaşlılar saygı görmelidir.",
+"Her işin bir zamanı yoktur.",
+"Eğitim küçük yaşta verilmelidir.",
+"Sabırlı olan kazanır."
+],
+"a": 3,
+"x": "Atasözü insanın küçük yaşta daha kolay eğitilebileceğini anlatır."
+},
+{
+"id": "d033",
+"k": "turkce",
+"q": "“Göz kulak olmak” deyiminin anlamı nedir?",
+"o": [
+"Gözden kaçırmak",
+"Çok korkmak",
+"Önemsememek",
+"Çok sevinmek",
+"Korumak, gözetmek"
+],
+"a": 4,
+"x": "“Göz kulak olmak” birini ya da bir şeyi koruyup gözetmek demektir."
+},
+{
+"id": "d034",
+"k": "turkce",
+"q": "“Kulak asmamak” deyiminin anlamı nedir?",
+"o": [
+"Çok sevinmek",
+"Dikkatle dinlemek",
+"Gizlice dinlemek",
+"Önemsememek, dinlememek",
+"Korumak"
+],
+"a": 3,
+"x": "“Kulak asmamak” söylenenleri önemsememek anlamındadır."
+},
+{
+"id": "d035",
+"k": "turkce",
+"q": "“Pişmiş aşa su katmak” deyiminin anlamı nedir?",
+"o": [
+"Birine yardım etmek",
+"Yolunda giden bir işi bozmak",
+"Fazla konuşmak",
+"Yemeği sulandırmak",
+"Bir işi hızlandırmak"
+],
+"a": 1,
+"x": "Deyim, iyi giden bir işi araya girerek bozmak anlamındadır."
+},
+{
+"id": "d036",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi sesteş (eş sesli) bir sözcüktür?",
+"o": [
+"kalem",
+"yüz",
+"masa",
+"defter",
+"kitap"
+],
+"a": 1,
+"x": "“Yüz” sayı, surat ve “yüzmek” anlamlarında kullanılabilen sesteş bir sözcüktür."
+},
+{
+"id": "d037",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde ünlü daralması vardır?",
+"o": [
+"geliyor",
+"koşuyor",
+"okuyor",
+"gülüyor",
+"başlıyor"
+],
+"a": 4,
+"x": "“Başla + yor” birleşiminde “a” ünlüsü daralarak “ı” olmuştur."
+},
+{
+"id": "d038",
+"k": "turkce",
+"q": "Aşağıdaki sözcüklerden hangisi türemiş bir sözcüktür?",
+"o": [
+"çiçek",
+"kitap",
+"masa",
+"ev",
+"çiçekçi"
+],
+"a": 4,
+"x": "“Çiçekçi” sözcüğü “çiçek” köküne “-çi” yapım eki getirilerek türemiştir."
+},
+{
+"id": "d039",
+"k": "turkce",
+"q": "“Yardım etmek” sözcüğü nasıl bir birleşik fiildir?",
+"o": [
+"Kurallı birleşik fiil",
+"Basit fiil",
+"Anlamca kaynaşmış birleşik fiil",
+"Türemiş fiil",
+"Yardımcı eylemle kurulmuş birleşik fiil"
+],
+"a": 4,
+"x": "İsim + etmek/olmak/kılmak gibi yardımcı eylemlerle kurulan fiiller bu türdendir."
+},
+{
+"id": "d040",
+"k": "turkce",
+"q": "“Okula gidiyordum.” cümlesindeki fiil hangi kiptedir?",
+"o": [
+"Geniş zaman",
+"Gelecek zamanın hikâyesi",
+"Geçmiş zamanın rivayeti",
+"Şart kipi",
+"Şimdiki zamanın hikâyesi"
+],
+"a": 4,
+"x": "“-yor” şimdiki zaman ekine “-du” hikâye eki eklenmiştir."
+},
+{
+"id": "d041",
+"k": "turkce",
+"q": "“Ahmet ile Ayşe sinemaya gitti.” cümlesinde “ile” sözcüğü hangi türde kullanılmıştır?",
+"o": [
+"Sıfat",
+"Ünlem",
+"Edat",
+"Bağlaç",
+"Zarf"
+],
+"a": 3,
+"x": "Burada “ile” iki ismi bağlar ve “ve” anlamı taşır; bu yüzden bağlaçtır. “Kalemle yazdı.”daki gibi araç bildirirse edattır."
+},
+{
+"id": "d042",
+"k": "turkce",
+"q": "“O, dün buraya gelmedi.” cümlesinde “O” sözcüğü hangi türdendir?",
+"o": [
+"Belgisiz sıfat",
+"İşaret sıfatı",
+"Zarf",
+"Edat",
+"Kişi zamiri"
+],
+"a": 4,
+"x": "“O” burada bir kişinin yerini tuttuğu için kişi zamiridir."
+},
+{
+"id": "d043",
+"k": "turkce",
+"q": "“Ağzı kulaklarına varmak” deyiminin anlamı nedir?",
+"o": [
+"Çok sevinmek",
+"Çok şaşırmak",
+"Çok konuşmak",
+"Çok yemek yemek",
+"Çok üzülmek"
+],
+"a": 0,
+"x": "Deyim sevincinden yüzü gülmek anlamına gelir."
+},
+{
+"id": "d044",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde “ki” bağlaç olarak kullanılmıştır?",
+"o": [
+"Yarınki toplantıya geleceğim.",
+"Bizimkiler gelmedi.",
+"Evdeki kitaplar dağınık.",
+"Seninki daha güzel.",
+"Öyle yoruldum ki uyuyakaldım."
+],
+"a": 4,
+"x": "Bağlaç olan “ki” ayrı yazılır; diğerlerinde “-ki” ek olduğu için bitişik yazılmıştır."
+},
+{
+"id": "d045",
+"k": "turkce",
+"q": "Aşağıdaki cümlelerin hangisinde soru anlamı yoktur?",
+"o": [
+"Saat kaç?",
+"Nereye gidiyorsun?",
+"Ödevini yaptın mı?",
+"Bunu kim yaptı?",
+"Ne güzel bir gün!"
+],
+"a": 4,
+"x": "“Ne güzel bir gün!” bir ünlem cümlesidir; hayranlık bildirir, soru sormaz."
+},
+{
+"id": "i046",
+"k": "inkilap",
+"q": "Çanakkale Deniz Savaşları’nda kazanılan zaferin tarihi hangisidir?",
+"o": [
+"9 Eylül 1922",
+"29 Ekim 1915",
+"18 Mart 1915",
+"25 Nisan 1915",
+"30 Ağustos 1922"
+],
+"a": 2,
+"x": "18 Mart 1915’te İtilaf donanması Çanakkale Boğazı’nı geçemedi."
+},
+{
+"id": "i047",
+"k": "inkilap",
+"q": "Osmanlı Devleti I. Dünya Savaşı’na hangi grupta katılmıştır?",
+"o": [
+"Tarafsız devletler",
+"İttifak Devletleri",
+"Balkan Antantı",
+"İtilaf Devletleri",
+"Milletler Cemiyeti"
+],
+"a": 1,
+"x": "Osmanlı Devleti Almanya ve Avusturya-Macaristan’ın yanında İttifak Devletleri grubunda savaşa girdi."
+},
+{
+"id": "i048",
+"k": "inkilap",
+"q": "I. Dünya Savaşı sonunda Wilson İlkeleri’ni yayımlayan ülke hangisidir?",
+"o": [
+"İngiltere",
+"Fransa",
+"Rusya",
+"İtalya",
+"ABD"
+],
+"a": 4,
+"x": "Wilson İlkeleri ABD Başkanı Woodrow Wilson tarafından 1918’de açıklandı."
+},
+{
+"id": "i049",
+"k": "inkilap",
+"q": "İzmir’in işgali sırasında düşmana ilk kurşunu atan gazeteci kimdir?",
+"o": [
+"Hasan Tahsin",
+"Mehmet Âkif",
+"Falih Rıfkı",
+"Yunus Nadi",
+"Halide Edip"
+],
+"a": 0,
+"x": "Hasan Tahsin 15 Mayıs 1919’da İzmir’e çıkan Yunan askerlerine ilk kurşunu attı."
+},
+{
+"id": "i050",
+"k": "inkilap",
+"q": "Mustafa Kemal Atatürk hangi şehirde doğmuştur?",
+"o": [
+"İstanbul",
+"Selanik",
+"Edirne",
+"Ankara",
+"Manastır"
+],
+"a": 1,
+"x": "Mustafa Kemal 1881’de Selanik’te doğdu."
+},
+{
+"id": "a045",
+"k": "anayasa",
+"q": "Anayasa’nın 2. maddesinde sayılan Cumhuriyetin niteliklerinden biri değildir?",
+"o": [
+"Laik",
+"Federal devlet",
+"İnsan haklarına saygılı",
+"Demokratik",
+"Sosyal hukuk devleti"
+],
+"a": 1,
+"x": "Türkiye Cumhuriyeti demokratik, laik ve sosyal bir hukuk devletidir; federal bir yapı yoktur, devlet üniterdir."
+},
+{
+"id": "a046",
+"k": "anayasa",
+"q": "“Egemenlik, kayıtsız şartsız Milletindir.” hükmü Anayasa’nın hangi maddesindedir?",
+"o": [
+"6. madde",
+"3. madde",
+"2. madde",
+"10. madde",
+"7. madde"
+],
+"a": 0,
+"x": "Egemenliğe ilişkin hüküm Anayasa’nın 6. maddesindedir."
+},
+{
+"id": "a047",
+"k": "anayasa",
+"q": "Yasama yetkisi kime aittir?",
+"o": [
+"Danıştaya",
+"Cumhurbaşkanına",
+"Anayasa Mahkemesine",
+"TBMM’ye",
+"Bakanlara"
+],
+"a": 3,
+"x": "Anayasa’nın 7. maddesine göre yasama yetkisi Türk Milleti adına TBMM’nindir ve devredilemez."
+},
+{
+"id": "a048",
+"k": "anayasa",
+"q": "Yürütme yetkisi ve görevi kime aittir?",
+"o": [
+"Anayasa Mahkemesine",
+"Danıştaya",
+"Cumhurbaşkanına",
+"TBMM Başkanına",
+"TBMM’ye"
+],
+"a": 2,
+"x": "Anayasa’nın 8. maddesine göre yürütme yetkisi ve görevi Cumhurbaşkanı tarafından kullanılır."
+},
+{
+"id": "a049",
+"k": "anayasa",
+"q": "Yargı yetkisi kimler tarafından kullanılır?",
+"o": [
+"Bağımsız ve tarafsız mahkemeler",
+"TBMM",
+"Valilikler",
+"Cumhurbaşkanı",
+"Bakanlıklar"
+],
+"a": 0,
+"x": "Anayasa’nın 9. maddesine göre yargı yetkisi Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır."
+},
+{
+"id": "a050",
+"k": "anayasa",
+"q": "Normlar hiyerarşisinin en üstünde hangisi yer alır?",
+"o": [
+"Cumhurbaşkanlığı kararnamesi",
+"Kanun",
+"Anayasa",
+"Genelge",
+"Yönetmelik"
+],
+"a": 2,
+"x": "Anayasa normlar hiyerarşisinin en üstündedir; kanunlar Anayasa’ya aykırı olamaz."
+},
+{
+"id": "a051",
+"k": "anayasa",
+"q": "Kanunların Anayasa’ya uygunluğunu denetleyen kurum hangisidir?",
+"o": [
+"Anayasa Mahkemesi",
+"Sayıştay",
+"Danıştay",
+"TBMM",
+"Yargıtay"
+],
+"a": 0,
+"x": "Kanunların ve Cumhurbaşkanlığı kararnamelerinin Anayasa’ya uygunluğunu Anayasa Mahkemesi denetler."
+},
+{
+"id": "a052",
+"k": "anayasa",
+"q": "Anayasa Mahkemesi üyeleri kaç yıl için seçilir?",
+"o": [
+"7",
+"15",
+"5",
+"12",
+"10"
+],
+"a": 3,
+"x": "Anayasa Mahkemesi üyeleri 12 yıllık süre için seçilir; bir kişi iki defa seçilemez."
+},
+{
+"id": "a053",
+"k": "anayasa",
+"q": "Hâkimler ve Savcılar Kurulunun başkanı kimdir?",
+"o": [
+"TBMM Başkanı",
+"Adalet Bakanı",
+"Cumhurbaşkanı",
+"Anayasa Mahkemesi Başkanı",
+"Yargıtay Başkanı"
+],
+"a": 1,
+"x": "Hâkimler ve Savcılar Kurulunun başkanı Adalet Bakanıdır."
+},
+{
+"id": "a054",
+"k": "anayasa",
+"q": "Yargıtay üyelerini kim seçer?",
+"o": [
+"Cumhurbaşkanı",
+"Anayasa Mahkemesi",
+"TBMM",
+"Hâkimler ve Savcılar Kurulu",
+"Adalet Bakanlığı"
+],
+"a": 3,
+"x": "Yargıtay üyeleri Hâkimler ve Savcılar Kurulu tarafından seçilir."
+},
+{
+"id": "a055",
+"k": "anayasa",
+"q": "Aşağıdakilerden hangisi 2017 Anayasa değişikliğinden sonra TBMM’nin denetim yollarından değildir?",
+"o": [
+"Genel görüşme",
+"Gensoru",
+"Yazılı soru",
+"Meclis soruşturması",
+"Meclis araştırması"
+],
+"a": 1,
+"x": "2017 değişikliğiyle gensoru kaldırıldı; diğerleri TBMM’nin bilgi edinme ve denetim yollarıdır."
+},
+{
+"id": "a056",
+"k": "anayasa",
+"q": "Cumhurbaşkanının yeniden görüşülmek üzere geri gönderdiği bir kanunu TBMM’nin aynen kabul edebilmesi için en az kaç oy gerekir?",
+"o": [
+"200",
+"151",
+"360",
+"400",
+"301"
+],
+"a": 4,
+"x": "Geri gönderilen kanunun aynen kabulü için üye tamsayısının salt çoğunluğu (301) gerekir."
+},
+{
+"id": "a057",
+"k": "anayasa",
+"q": "TBMM’de karar yeter sayısı hiçbir durumda kaçtan az olamaz?",
+"o": [
+"101",
+"151",
+"201",
+"301",
+"200"
+],
+"a": 1,
+"x": "TBMM toplantıya katılanların salt çoğunluğuyla karar verir; karar yeter sayısı üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz."
+},
+{
+"id": "a058",
+"k": "anayasa",
+"q": "TBMM yılda en fazla ne kadar süre tatil yapabilir?",
+"o": [
+"3 ay",
+"2 ay",
+"1 ay",
+"6 ay",
+"4 ay"
+],
+"a": 0,
+"x": "TBMM bir yasama yılında en çok üç ay tatil yapabilir."
+},
+{
+"id": "a059",
+"k": "anayasa",
+"q": "Cumhurbaşkanlığı seçiminde ilk turda kimse salt çoğunluğu alamazsa ikinci tura kaç aday katılır?",
+"o": [
+"5",
+"Tüm adaylar",
+"4",
+"2",
+"3"
+],
+"a": 3,
+"x": "İlk turda en çok oy alan iki aday ikinci tura katılır."
+},
+{
+"id": "a060",
+"k": "anayasa",
+"q": "Cumhurbaşkanı adayı gösterebilmek için en az kaç seçmenin imzası gerekir?",
+"o": [
+"50.000",
+"500.000",
+"100.000",
+"10.000",
+"250.000"
+],
+"a": 2,
+"x": "En az 100.000 seçmen bir kişiyi Cumhurbaşkanı adayı gösterebilir."
+},
+{
+"id": "a061",
+"k": "anayasa",
+"q": "Temel hak ve özgürlükler hangi yolla sınırlandırılabilir?",
+"o": [
+"Genelgeyle",
+"Yönetmelikle",
+"Cumhurbaşkanlığı kararnamesiyle",
+"Ancak kanunla",
+"Valilik kararıyla"
+],
+"a": 3,
+"x": "Anayasa’nın 13. maddesine göre temel hak ve özgürlükler yalnızca kanunla sınırlanabilir."
+},
+{
+"id": "a062",
+"k": "anayasa",
+"q": "Aşağıdakilerden hangisi Anayasa’da “kişinin hakları ve ödevleri” bölümünde yer alır?",
+"o": [
+"Konut dokunulmazlığı",
+"Dilekçe hakkı",
+"Seçme hakkı",
+"Sendika kurma hakkı",
+"Çalışma hakkı"
+],
+"a": 0,
+"x": "Konut dokunulmazlığı kişinin haklarındandır; seçme ve dilekçe siyasi, çalışma ve sendika sosyal ve ekonomik haklardandır."
+},
+{
+"id": "a063",
+"k": "anayasa",
+"q": "Çalışma hakkı Anayasa’da hangi bölümde yer alır?",
+"o": [
+"Yasama",
+"Kişinin hakları",
+"Siyasi haklar",
+"Yargı",
+"Sosyal ve ekonomik haklar"
+],
+"a": 4,
+"x": "Çalışma hakkı ve ödevi sosyal ve ekonomik haklar bölümündedir."
+},
+{
+"id": "a064",
+"k": "anayasa",
+"q": "Sendika kurma hakkı Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Usul güvenceleri",
+"Yürütme",
+"Sosyal ve ekonomik haklar",
+"Siyasi haklar",
+"Kişinin hakları"
+],
+"a": 2,
+"x": "Sendika kurma hakkı sosyal ve ekonomik haklar bölümündedir."
+},
+{
+"id": "a065",
+"k": "anayasa",
+"q": "Kamu görevlileri toplu sözleşmesinde uzlaşma sağlanamazsa kim karar verir?",
+"o": [
+"Sayıştay",
+"Kamu Görevlileri Hakem Kurulu",
+"TBMM",
+"Danıştay",
+"Anayasa Mahkemesi"
+],
+"a": 1,
+"x": "Uzlaşma sağlanamazsa Kamu Görevlileri Hakem Kurulu karar verir; kararları kesin ve kanun hükmündedir."
+},
+{
+"id": "k031",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre adaylık süresi en çok kaç yıldır?",
+"o": [
+"3",
+"1",
+"5",
+"4",
+"2"
+],
+"a": 4,
+"x": "Adaylık süresi bir yıldan az, iki yıldan fazla olamaz."
+},
+{
+"id": "k032",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre hizmet süresi 10 yıldan fazla olan memurun yıllık izni kaç gündür?",
+"o": [
+"40",
+"20",
+"25",
+"30",
+"35"
+],
+"a": 3,
+"x": "Hizmeti 1–10 yıl olanlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir."
+},
+{
+"id": "k033",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurların haftalık çalışma süresi genel olarak kaç saattir?",
+"o": [
+"45",
+"35",
+"48",
+"37,5",
+"40"
+],
+"a": 4,
+"x": "Memurların haftalık çalışma süresi genel olarak 40 saattir."
+},
+{
+"id": "k034",
+"k": "dmk",
+"q": "Memurların ticaret ve kazanç getirici faaliyette bulunamayacağı 657 sayılı Kanun’un hangi maddesinde düzenlenmiştir?",
+"o": [
+"48. madde",
+"125. madde",
+"102. madde",
+"4. madde",
+"28. madde"
+],
+"a": 4,
+"x": "Ticaret ve diğer kazanç getirici faaliyet yasağı 657 sayılı Kanun’un 28. maddesindedir."
+},
+{
+"id": "k035",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memur genel kural olarak kaç kademe ilerlemesiyle bir derece yükselir?",
+"o": [
+"5",
+"3",
+"4",
+"1",
+"2"
+],
+"a": 1,
+"x": "Her yıl bir kademe ilerlenir; üç kademe bir dereceye eşittir."
+},
+{
+"id": "k036",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memura kendisinin evlenmesi hâlinde kaç gün mazeret izni verilir?",
+"o": [
+"15",
+"3",
+"10",
+"5",
+"7"
+],
+"a": 4,
+"x": "Memura kendisinin evlenmesi, eşinin, çocuğunun, anne, baba veya kardeşinin ölümü hâlinde 7 gün izin verilir."
+},
+{
+"id": "k037",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre eşi doğum yapan memura kaç gün babalık izni verilir?",
+"o": [
+"15",
+"3",
+"5",
+"7",
+"10"
+],
+"a": 4,
+"x": "Eşi doğum yapan memura isteği üzerine 10 gün babalık izni verilir."
+},
+{
+"id": "k038",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre devlet memurlarının disiplin cezalarını hangi madde düzenler?",
+"o": [
+"28. madde",
+"108. madde",
+"125. madde",
+"102. madde",
+"4. madde"
+],
+"a": 2,
+"x": "Disiplin cezaları ve bunları gerektiren durumlar 657 sayılı Kanun’un 125. maddesindedir."
+},
+{
+"id": "k039",
+"k": "dmk",
+"q": "Bir kamu görevlisinin “sözleşmeli personel” olarak çalıştırılmasını düzenleyen 657 sayılı Kanun maddesi hangisidir?",
+"o": [
+"4/D",
+"4/A",
+"4/B",
+"4/C",
+"48"
+],
+"a": 2,
+"x": "657 sayılı Kanun’un 4/B maddesi sözleşmeli personeli düzenler; 4/A memur, 4/C geçici personel, 4/D işçidir."
+},
+{
+"id": "k040",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre işçi statüsünde çalışanları düzenleyen bent hangisidir?",
+"o": [
+"4/D",
+"4/C",
+"4/A",
+"4/B",
+"48/A"
+],
+"a": 0,
+"x": "4/D bendi işçileri ifade eder; iş ilişkileri iş kanunlarına tabidir."
+},
+{
+"id": "a066",
+"k": "anayasa",
+"q": "Belediyenin karar organı hangisidir?",
+"o": [
+"Vali",
+"Belediye meclisi",
+"Belediye zabıtası",
+"Belediye başkanı",
+"Kaymakam"
+],
+"a": 1,
+"x": "Belediyenin karar organı belediye meclisidir; belediye başkanı yürütme organının başıdır."
+},
+{
+"id": "a067",
+"k": "anayasa",
+"q": "Türkiye’de genel seçimlerde ülke barajı yüzde kaçtır?",
+"o": [
+"%5",
+"%10",
+"%15",
+"%7",
+"%3"
+],
+"a": 3,
+"x": "2022’de yapılan değişiklikle milletvekili genel seçimlerinde ülke barajı %7’dir."
+},
+{
+"id": "a068",
+"k": "anayasa",
+"q": "Türkiye Cumhuriyeti vatandaşlığı Anayasa’nın hangi maddesinde düzenlenmiştir?",
+"o": [
+"24. madde",
+"66. madde",
+"90. madde",
+"42. madde",
+"10. madde"
+],
+"a": 1,
+"x": "“Türk Devletine vatandaşlık bağı ile bağlı olan herkes Türktür.” hükmü 66. maddededir."
+},
+{
+"id": "a069",
+"k": "anayasa",
+"q": "Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar için Anayasa ne öngörür?",
+"o": [
+"Yalnız kamu kurumlarını bağlar",
+"Genelge hükmündedir",
+"Bağlayıcı değildir",
+"Yönetmelik hükmündedir",
+"Kanun hükmündedir"
+],
+"a": 4,
+"x": "Anayasa’nın 90. maddesine göre usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar kanun hükmündedir."
+},
+{
+"id": "d046",
+"k": "turkce",
+"q": "Aşağıdaki meslek adlarının hangisinde ek alırken ünsüz benzeşmesi olmuştur?",
+"o": [
+"arabacı",
+"kitapçı",
+"yolcu",
+"boyacı",
+"kalemci"
+],
+"a": 1,
+"x": "“Kitap + cı” birleşiminde sert “p”den sonra gelen “c” sertleşerek “ç” olmuştur."
+},
+{
+"id": "d047",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde kaynaştırma ünsüzü kullanılmıştır?",
+"o": [
+"masaya",
+"yola",
+"kitaba",
+"okula",
+"eve"
+],
+"a": 0,
+"x": "Ünlüyle biten “masa” sözcüğüne ünlüyle başlayan ek gelince araya “y” kaynaştırma ünsüzü girer."
+},
+{
+"id": "d048",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi pekiştirme sıfatıdır?",
+"o": [
+"mavimsi",
+"mavicik",
+"mavilik",
+"mavili",
+"masmavi"
+],
+"a": 4,
+"x": "Pekiştirme sıfatları sözcüğün anlamını kuvvetlendirir: masmavi, sapsarı, kıpkırmızı."
+},
+{
+"id": "d049",
+"k": "turkce",
+"q": "“Biri kapıyı çaldı.” cümlesinde “biri” sözcüğü hangi türdendir?",
+"o": [
+"Kişi zamiri",
+"İşaret zamiri",
+"Sayı sıfatı",
+"Soru zamiri",
+"Belgisiz zamir"
+],
+"a": 4,
+"x": "“Biri” kimin olduğu belli olmayan birinin yerini tuttuğu için belgisiz zamirdir."
+},
+{
+"id": "d050",
+"k": "turkce",
+"q": "“Bu kitap çok güzel.” cümlesinde “bu” sözcüğü hangi türdendir?",
+"o": [
+"Niteleme sıfatı",
+"Sayı sıfatı",
+"Belgisiz sıfat",
+"Soru sıfatı",
+"İşaret sıfatı"
+],
+"a": 4,
+"x": "“Bu” bir ismi işaret yoluyla belirttiği için işaret sıfatıdır."
+},
+{
+"id": "d051",
+"k": "turkce",
+"q": "“Hangi kitabı okudun?” cümlesinde “hangi” sözcüğü hangi türdendir?",
+"o": [
+"Soru zamiri",
+"Zarf",
+"Belgisiz zamir",
+"İşaret sıfatı",
+"Soru sıfatı"
+],
+"a": 4,
+"x": "“Hangi” bir ismi soru yoluyla belirttiği için soru sıfatıdır."
+},
+{
+"id": "d052",
+"k": "turkce",
+"q": "“Çocuklara üçer elma verdi.” cümlesinde “üçer” sözcüğü hangi tür sayı sıfatıdır?",
+"o": [
+"Topluluk sayı sıfatı",
+"Üleştirme sayı sıfatı",
+"Asıl sayı sıfatı",
+"Sıra sayı sıfatı",
+"Kesir sayı sıfatı"
+],
+"a": 1,
+"x": "“-er/-ar” ekiyle yapılan sayılar eşit paylaştırma bildirir; üleştirme sayı sıfatıdır."
+},
+{
+"id": "d053",
+"k": "turkce",
+"q": "“Birinci sınıfa yeni başladı.” cümlesinde “birinci” sözcüğü hangi tür sayı sıfatıdır?",
+"o": [
+"Asıl sayı sıfatı",
+"Üleştirme sayı sıfatı",
+"Kesir sayı sıfatı",
+"Belgisiz sıfat",
+"Sıra sayı sıfatı"
+],
+"a": 4,
+"x": "“-ıncı/-inci” ekiyle yapılan sayılar sıra bildirir."
+},
+{
+"id": "d054",
+"k": "turkce",
+"q": "“Yarın geleceğim.” cümlesinde “yarın” sözcüğü hangi tür zarftır?",
+"o": [
+"Yer-yön zarfı",
+"Zaman zarfı",
+"Durum zarfı",
+"Soru zarfı",
+"Miktar zarfı"
+],
+"a": 1,
+"x": "“Yarın” eylemin ne zaman yapılacağını bildirir."
+},
+{
+"id": "d055",
+"k": "turkce",
+"q": "“Çok çalıştı.” cümlesinde “çok” sözcüğü hangi tür zarftır?",
+"o": [
+"Zaman zarfı",
+"Miktar (azlık-çokluk) zarfı",
+"Durum zarfı",
+"Soru zarfı",
+"Yer-yön zarfı"
+],
+"a": 1,
+"x": "“Çok” eylemin miktarını bildirir."
+},
+{
+"id": "d056",
+"k": "turkce",
+"q": "“İçeri girdi.” cümlesinde “içeri” sözcüğü hangi tür zarftır?",
+"o": [
+"Yer-yön zarfı",
+"Miktar zarfı",
+"Soru zarfı",
+"Zaman zarfı",
+"Durum zarfı"
+],
+"a": 0,
+"x": "Yalın hâldeki “içeri” eylemin yönünü bildirir."
+},
+{
+"id": "d057",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi belirtili ad tamlamasıdır?",
+"o": [
+"kırmızı kalem",
+"evin kapısı",
+"yaz tatili",
+"güzel gün",
+"okul bahçesi"
+],
+"a": 1,
+"x": "Tamlayanı ilgi eki (-ın), tamlananı iyelik eki alan tamlamalar belirtili ad tamlamasıdır."
+},
+{
+"id": "d058",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi belirtisiz ad tamlamasıdır?",
+"o": [
+"kırmızı kalem",
+"büyük ev",
+"evin kapısı",
+"okul bahçesi",
+"ağacın dalı"
+],
+"a": 3,
+"x": "Tamlayanı ek almayan, tamlananı iyelik eki alan tamlamalar belirtisizdir."
+},
+{
+"id": "d059",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
+"o": [
+"okul bahçesi",
+"kırmızı kalem",
+"ağacın dalı",
+"evin kapısı",
+"kapı kolu"
+],
+"a": 1,
+"x": "Bir sıfat ile bir isimden oluşan tamlamaya sıfat tamlaması denir."
+},
+{
+"id": "d060",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi devrik cümledir?",
+"o": [
+"Bahar geldi.",
+"Sonunda bahar geldi.",
+"Kuşlar ötüyor.",
+"Bahar sonunda geldi.",
+"Geldi sonunda bahar."
+],
+"a": 4,
+"x": "Yüklemi sonda olmayan cümleler devrik cümledir."
+},
+{
+"id": "d061",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi yapıca olumsuz bir cümledir?",
+"o": [
+"Yarın gelecek.",
+"Kitabı okudu.",
+"Okula gitti.",
+"Hava güzel.",
+"Okula gitmedi."
+],
+"a": 4,
+"x": "Yüklemi olumsuzluk eki (-me) ya da “değil” ile kurulan cümleler olumsuzdur."
+},
+{
+"id": "d062",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde neden-sonuç ilişkisi vardır?",
+"o": [
+"Maçı izlemek için erken çıktı.",
+"Bugün dünden soğuk.",
+"Aslan gibi güçlüdür.",
+"Yağmur yağarsa maç ertelenir.",
+"Yağmur yağdığı için maç ertelendi."
+],
+"a": 4,
+"x": "Maçın ertelenmesinin nedeni yağmurdur; bu bir neden-sonuç ilişkisidir."
+},
+{
+"id": "d063",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde amaç-sonuç ilişkisi vardır?",
+"o": [
+"Kar yağınca yollar kapandı.",
+"Ev, okuldan daha uzak.",
+"Hastalandığı için gelmedi.",
+"Çalışırsan kazanırsın.",
+"Sınavı kazanmak için çok çalıştı."
+],
+"a": 4,
+"x": "Çalışmanın amacı sınavı kazanmaktır."
+},
+{
+"id": "d064",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde koşul (şart) anlamı vardır?",
+"o": [
+"Erken gelmek için koştu.",
+"Erken gelmesine rağmen geç kaldık.",
+"Her gün erken gelir.",
+"Erken geldiği için bekledi.",
+"Erken gelirsen birlikte gideriz."
+],
+"a": 4,
+"x": "“-se/-sa” eki birlikte gitmenin erken gelme şartına bağlı olduğunu gösterir."
+},
+{
+"id": "d065",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde benzetme yapılmıştır?",
+"o": [
+"Ayda bir kez gelir.",
+"Ayın on beşinde maaş yatar.",
+"Ay tutulması yaşandı.",
+"Ay bu gece çok parlak.",
+"Ay gibi parlayan bir yüzü vardı."
+],
+"a": 4,
+"x": "“Gibi” edatıyla yüz aya benzetilmiştir."
+},
+{
+"id": "d066",
+"k": "turkce",
+"q": "“İhtiyar” sözcüğünün eş anlamlısı hangisidir?",
+"o": [
+"Güçlü",
+"Yaşlı",
+"Yeni",
+"Çocuk",
+"Genç"
+],
+"a": 1,
+"x": "“İhtiyar” ile “yaşlı” aynı anlamdadır."
+},
+{
+"id": "d067",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi yansıma bir sözcüktür?",
+"o": [
+"koşmak",
+"şırıl",
+"güzel",
+"mavi",
+"masa"
+],
+"a": 1,
+"x": "Doğadaki seslerden türeyen sözcüklere yansıma denir: şırıl, gürül, miyav."
+},
+{
+"id": "d068",
+"k": "turkce",
+"q": "Aşağıdakilerden hangisi ikilemedir?",
+"o": [
+"büyük ev",
+"deniz kenarı",
+"kitap okumak",
+"kara kalem",
+"çoluk çocuk"
+],
+"a": 4,
+"x": "Anlamca ilgili iki sözcüğün art arda kullanılmasıyla ikileme oluşur."
+},
+{
+"id": "d069",
+"k": "turkce",
+"q": "Aşağıdaki sayılardan hangisinin yazımı doğrudur?",
+"o": [
+"otuzyedi",
+"on beş",
+"ikibin",
+"onbeş",
+"yüzelli"
+],
+"a": 1,
+"x": "Birden çok kelimeden oluşan sayılar ayrı yazılır: on beş, yüz elli, iki bin, otuz yedi."
+},
+{
+"id": "d070",
+"k": "turkce",
+"q": "Taşıtlarda yanmış gazın dışarı atıldığı borunun adı hangi seçenekte doğru yazılmıştır?",
+"o": [
+"egsoz",
+"egzoz",
+"eksoz",
+"ekzoz",
+"egzos"
+],
+"a": 1,
+"x": "Türk Dil Kurumu yazım kılavuzuna göre doğru yazım “egzoz”dur."
+},
+{
+"id": "d071",
+"k": "turkce",
+"q": "“Özgün” anlamına gelen yabancı kökenli sözcük hangi seçenekte doğru yazılmıştır?",
+"o": [
+"orijinal",
+"orijnal",
+"orjinal",
+"orjinel",
+"orijinel"
+],
+"a": 0,
+"x": "Doğru yazım “orijinal”dir."
+},
+{
+"id": "d072",
+"k": "turkce",
+"q": "“Doktor” sözcüğünün doğru kısaltması hangisidir?",
+"o": [
+"DR.",
+"Dr.",
+"Dok",
+"Dr",
+"dr."
+],
+"a": 1,
+"x": "Unvan kısaltmalarında büyük harfle başlanır ve sonuna nokta konur: Dr., Prof."
+},
+{
+"id": "d073",
+"k": "turkce",
+"q": "“Hava soğuktu.” cümlesinde “-tu” eki neyi bildirir?",
+"o": [
+"İyelik ekini",
+"Şart kipini",
+"Çokluk ekini",
+"Gelecek zamanı",
+"Ek fiilin hikâye (görülen geçmiş zaman) kipini"
+],
+"a": 4,
+"x": "“Soğuk idi” anlamındaki “-tu” ek fiilin hikâye kipidir."
+},
+{
+"id": "d074",
+"k": "turkce",
+"q": "Aşağıdakilerin hangisinde geçişli bir fiil vardır?",
+"o": [
+"Kuşlar uçtu.",
+"Bebek güldü.",
+"Ali koştu.",
+"Mektubu yazdı.",
+"Çocuk uyudu."
+],
+"a": 3,
+"x": "Nesne alabilen fiiller geçişlidir: “Neyi yazdı?” — mektubu."
+},
+{
+"id": "d075",
+"k": "turkce",
+"q": "“Kapıyı açtırdı.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"İşteş",
+"Dönüşlü",
+"Ettirgen",
+"Edilgen",
+"Geçişsiz"
+],
+"a": 2,
+"x": "İşi başkasına yaptırma anlamı taşıyan fiiller ettirgendir."
+},
+{
+"id": "d076",
+"k": "turkce",
+"q": "“Ali ile Veli tartıştılar.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"Ettirgen",
+"Dönüşlü",
+"Edilgen",
+"İşteş",
+"Oldurgan"
+],
+"a": 3,
+"x": "Eylemin birlikte ya da karşılıklı yapıldığını bildiren fiiller işteştir."
+},
+{
+"id": "d077",
+"k": "turkce",
+"q": "“Ayşe giyindi.” cümlesindeki fiil hangi çatıdadır?",
+"o": [
+"Geçişli",
+"Ettirgen",
+"Edilgen",
+"Dönüşlü",
+"İşteş"
+],
+"a": 3,
+"x": "Eylemi yapan ile ondan etkilenen aynı kişiyse fiil dönüşlüdür."
+},
+{
+"id": "d078",
+"k": "turkce",
+"q": "“Kitapçık” sözcüğündeki “-çık” eki hangi anlamı katar?",
+"o": [
+"Soru",
+"Olumsuzluk",
+"Küçültme",
+"Çokluk",
+"Yön"
+],
+"a": 2,
+"x": "“-cık/-çık” eki küçültme anlamı katan bir yapım ekidir."
+},
+{
+"id": "d079",
+"k": "turkce",
+"q": "“Etekleri tutuşmak” deyiminin anlamı nedir?",
+"o": [
+"Çok üşümek",
+"Çok sevinmek",
+"Çok telaşlanmak",
+"Çok kızmak",
+"Çok yorulmak"
+],
+"a": 2,
+"x": "“Etekleri tutuşmak” büyük bir telaşa kapılmak demektir."
+},
+{
+"id": "d080",
+"k": "turkce",
+"q": "“Burnu havada olmak” deyiminin anlamı nedir?",
+"o": [
+"Çok mutlu olmak",
+"Hasta olmak",
+"Çok yorgun olmak",
+"Çok çalışkan olmak",
+"Kendini beğenmiş olmak"
+],
+"a": 4,
+"x": "Deyim kibirli, kendini beğenmiş olmak anlamındadır."
+},
+{
+"id": "d081",
+"k": "turkce",
+"q": "“Sakla samanı, gelir zamanı.” atasözü hangi düşünceyi anlatır?",
+"o": [
+"Komşuya yardım etmek gerekir.",
+"Önemsiz görünen şeyler bir gün işe yarayabilir.",
+"Acele işe şeytan karışır.",
+"Zaman çabuk geçer.",
+"Tarım çok önemlidir."
+],
+"a": 1,
+"x": "Atasözü değersiz görünen şeylerin bir gün gerekebileceğini öğütler."
+}
+]
+}
