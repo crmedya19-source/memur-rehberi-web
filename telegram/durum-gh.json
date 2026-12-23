@@ -788,7 +788,8 @@
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.htm",
    "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520",
    "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520",
-   "https://www.dunya.com/ekonomi/kitlerde-sozlesmeli-personele-uc-yil-sarti-haberi-851934"
+   "https://www.dunya.com/ekonomi/kitlerde-sozlesmeli-personele-uc-yil-sarti-haberi-851934",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGlYOTh1anNydTBuRFY2Nktfazhydk5CQUc3REN3ZVYwaUFaRWFNSThfdllfbEc0akd0SDJTeURkSjFHTWZ6S1d0ZGNneDJKcW91UmNEWjdqQkMzZkhqVThXb3VLZEU3U1lpV2daMHg4Z05KQzdUdUV4Y2N1VjFQSHU3c3B0OXg4VHQ3dXpmbzBnam5CZ29ZbHVRdw?oc=5"
   ]
  },
  "kuyruk": [
@@ -967,19 +968,23 @@
   {
    "tur": "haber",
    "metin": "📰 <b>KİT'lerde sözleşmeli personele üç yıl şartı</b>\n\nHazine ve Maliye Bakanlığının 2027 tebliğine göre KİT'lerde 1 Ocak 2027'den sonra sözleşmeli pozisyona girenler, işe başlamalarından itibaren 3 yıl dolmadan başka kuruma atanamayacak. Uzman/müfettiş yardımcılığı gibi özel yarışma sınavlı kadrolar ve öğrenime göre farklı unvana geçiş istisna.\n\n🔗 <a href=\"https://www.dunya.com/ekonomi/kitlerde-sozlesmeli-personele-uc-yil-sarti-haberi-851934\">Haberin devamı</a> · Dünya Gazetesi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Asgari ücret belli oldu: İşte yeni zam oranı ve maaş</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGlYOTh1anNydTBuRFY2Nktfazhydk5CQUc3REN3ZVYwaUFaRWFNSThfdllfbEc0akd0SDJTeURkSjFHTWZ6S1d0ZGNneDJKcW91UmNEWjdqQkMzZkhqVThXb3VLZEU3U1lpV2daMHg4Z05KQzdUdUV4Y2N1VjFQSHU3c3B0OXg4VHQ3dXpmbzBnam5CZ29ZbHVRdw?oc=5\">Haberin devamı</a> · Dünya Gazetesi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
  "gun": {
-  "t": "2026-12-23",
-  "gonderilen": 8,
+  "t": "2026-12-24",
+  "gonderilen": 0,
   "kamu": 0,
-  "akademik": 4,
-  "haber": 5,
-  "ozet": true
+  "akademik": 0,
+  "haber": 1,
+  "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1798045883.7303665,
- "son_calisma": "2026-12-23T20:11+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2026-12-24T00:58+03:00",
  "sahip_x": "374577208810919338"
 }
