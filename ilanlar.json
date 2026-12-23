@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23",
-"kontrol": "2026-12-23 10:24",
+"updated": "2026-12-24",
+"kontrol": "2026-12-24 00:29",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -830,34 +830,6 @@
 "e": ""
 },
 {
-"id": "2327468",
-"t": "İptal İlanı ( Ondokuz Mayıs Üniversitesi Rektörlüğü)",
-"k": "ONDOKUZ MAYIS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "SAMSUN",
-"d": "2026-12-16",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2327468/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ondokuz-mayis-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
-},
-{
-"id": "2327467",
-"t": "İptal İlanı ( Niğde Ömer Halisdemir Üniversitesi Rektörlüğü )",
-"k": "ÖMER HALİS DEMİR ÜN.DÖNER SERMAYE İŞLETME MÜDÜRLÜĞÜ",
-"il": "NİĞDE",
-"d": "2026-12-16",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2327467/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
-},
-{
 "id": "2327465",
 "t": "Bolu Abant İzzet Baysal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
 "k": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1292,20 +1264,6 @@
 "e": ""
 },
 {
-"id": "2322615",
-"t": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı",
-"k": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI",
-"il": "ANKARA",
-"d": "2026-12-11",
-"sb": "2026-12-23",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "u"
-},
-{
 "id": "2322545",
 "t": "Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
 "k": "MUDANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1516,20 +1474,6 @@
 "e": ""
 },
 {
-"id": "2320899",
-"t": "İptal İlanı ( Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü )",
-"k": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ANKARA",
-"d": "2026-12-10",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320899/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-haci-bayram-veli-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "",
-"x": 1,
-"e": ""
-},
-{
 "id": "2320896",
 "t": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
 "k": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1572,48 +1516,6 @@
 "e": ""
 },
 {
-"id": "2319341",
-"t": "Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-"k": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "TUNCELİ",
-"d": "2026-12-09",
-"sb": "2026-12-25",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "lou"
-},
-{
-"id": "2319340",
-"t": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "İSTANBUL",
-"d": "2026-12-09",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2319323",
-"t": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ANKARA",
-"d": "2026-12-09",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0haci%C2%A0bayram%C2%A0veli%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2319321",
 "t": "İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
 "k": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
@@ -1626,34 +1528,6 @@
 "p": "zg",
 "x": 0,
 "e": "o"
-},
-{
-"id": "2319318",
-"t": "İnönü Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MALATYA",
-"d": "2026-12-09",
-"sb": "2026-12-23",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2319316",
-"t": "İnönü Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "MALATYA",
-"d": "2026-12-09",
-"sb": "2026-12-23",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
 },
 {
 "id": "2318538",
@@ -1922,20 +1796,6 @@
 "e": "u"
 },
 {
-"id": "2305858",
-"t": "İptal İlanı (Bozköy Belediye Başkanlığı)",
-"k": "BOZKÖY BELEDİYE BŞK.",
-"il": "NİĞDE",
-"d": "2026-11-27",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
-"c": "kamu",
-"p": "g",
-"x": 1,
-"e": ""
-},
-{
 "id": "2305856",
 "t": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
 "k": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1964,34 +1824,6 @@
 "e": "u"
 },
 {
-"id": "2301151",
-"t": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
-"k": "KÜLTÜR VE TURİZM BAKANLIĞI",
-"il": "ANKARA",
-"d": "2026-11-24",
-"sb": "2026-12-23",
-"bb": "2026-12-09",
-"u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "u"
-},
-{
-"id": "2283096",
-"t": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
-"k": "BOZKÖY BELEDİYE BŞK.",
-"il": "NİĞDE",
-"d": "2026-11-08",
-"sb": "2026-12-23",
-"bb": "2026-12-21",
-"u": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
-"c": "kamu",
-"p": "g",
-"x": 0,
-"e": "u"
-},
-{
 "id": "2283081",
 "t": "Akseki Belediye Başkanlığı Memur Alım İlanı",
 "k": "AKSEKİ BELEDİYE BAŞKANLIĞI",
@@ -2004,20 +1836,6 @@
 "p": "g",
 "x": 0,
 "e": "u"
-},
-{
-"id": "2283208",
-"t": "Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-"k": "ULA BELEDİYE BAŞKANLIĞI",
-"il": "MUĞLA",
-"d": "2026-11-07",
-"sb": "2026-12-23",
-"bb": "2026-12-21",
-"u": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
-"c": "kamu",
-"p": "zg",
-"x": 0,
-"e": "o"
 },
 {
 "id": "2283105",
