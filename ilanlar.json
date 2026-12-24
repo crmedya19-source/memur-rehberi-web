@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24",
-"kontrol": "2026-12-24 10:20",
+"updated": "2026-12-25",
+"kontrol": "2026-12-25 00:36",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -886,20 +886,6 @@
 "e": ""
 },
 {
-"id": "2327530",
-"t": "Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
-"k": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-12-16",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
-},
-{
 "id": "2327505",
 "t": "İptal İlanı (Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden)",
 "k": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1348,20 +1334,6 @@
 "e": ""
 },
 {
-"id": "2324511",
-"t": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
-"k": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-12-12",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2324511/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
-},
-{
 "id": "2324504",
 "t": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
 "k": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1402,20 +1374,6 @@
 "p": "",
 "x": 0,
 "e": "lou"
-},
-{
-"id": "2322493",
-"t": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
-"k": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-12-11",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2322493/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
 },
 {
 "id": "2322487",
@@ -1474,62 +1432,6 @@
 "e": ""
 },
 {
-"id": "2321038",
-"t": "Sinop Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-"k": "SİNOP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "SİNOP",
-"d": "2026-12-10",
-"sb": "2026-12-24",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2321038/kamu-akademik-personel-akademik-personel-alimlari-sinop%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2321025",
-"t": "Sinop Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "SİNOP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "SİNOP",
-"d": "2026-12-10",
-"sb": "2026-12-24",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2321025/kamu-akademik-personel-akademik-personel-alimlari-sinop%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2320976",
-"t": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-"k": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-12-10",
-"sb": "2026-12-24",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
-},
-{
-"id": "2320969",
-"t": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KOCAELİ",
-"d": "2026-12-10",
-"sb": "2026-12-25",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320969/kamu-akademik-personel-akademik-personel-alimlari-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
-},
-{
 "id": "2320958",
 "t": "Nükleer Düzenleme Kurumundan Personel Alım İlanı",
 "k": "NÜKLEER DÜZENLEME KURUMU",
@@ -1572,20 +1474,6 @@
 "e": "u"
 },
 {
-"id": "2320903",
-"t": "İstanbul Sağlık ve Sosyal Bilimler MYO Müdürlüğü Öğretim Görevlisi Alım İlanı",
-"k": "İSTANBUL SAĞLIK VE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU",
-"il": "İSTANBUL",
-"d": "2026-12-10",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320903/kamu-akademik-personel-akademik-personel-alimlari-istanbul-saglik-ve-sosyal-bilimler-myo-mudurlugu-ogretim-gorevlisi-alim-ilani",
-"c": "akademik",
-"p": "s",
-"x": 0,
-"e": ""
-},
-{
 "id": "2320896",
 "t": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
 "k": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1598,34 +1486,6 @@
 "p": "",
 "x": 0,
 "e": "l"
-},
-{
-"id": "2320895",
-"t": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-"k": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ANTALYA",
-"d": "2026-12-10",
-"sb": "2026-12-24",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320895/kamu-akademik-personel-akademik-personel-alimlari-alanya-alaaddin-keykubat-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2320894",
-"t": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "ANTALYA",
-"d": "2026-12-10",
-"sb": "2026-12-25",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2320894/kamu-akademik-personel-akademik-personel-alimlari-alanya-alaaddin-keykubat-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
 },
 {
 "id": "2319321",
