@@ -789,7 +789,8 @@
    "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520",
    "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520",
    "https://www.dunya.com/ekonomi/kitlerde-sozlesmeli-personele-uc-yil-sarti-haberi-851934",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGlYOTh1anNydTBuRFY2Nktfazhydk5CQUc3REN3ZVYwaUFaRWFNSThfdllfbEc0akd0SDJTeURkSjFHTWZ6S1d0ZGNneDJKcW91UmNEWjdqQkMzZkhqVThXb3VLZEU3U1lpV2daMHg4Z05KQzdUdUV4Y2N1VjFQSHU3c3B0OXg4VHQ3dXpmbzBnam5CZ29ZbHVRdw?oc=5"
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGlYOTh1anNydTBuRFY2Nktfazhydk5CQUc3REN3ZVYwaUFaRWFNSThfdllfbEc0akd0SDJTeURkSjFHTWZ6S1d0ZGNneDJKcW91UmNEWjdqQkMzZkhqVThXb3VLZEU3U1lpV2daMHg4Z05KQzdUdUV4Y2N1VjFQSHU3c3B0OXg4VHQ3dXpmbzBnam5CZ29ZbHVRdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDdpZW9vMWhYS3RtOUprbllXM3p5R0otTlVXMkd2VjlqaVNTendIcVp2TGstYzhyNXVzMm9zWERsQWpZbC1PbVBjYnh5ajF2b0FNc0tDVVllQmRsWjlfdWdUNGx6S0FTTGVuclFxTlZOdDhOS2tXNmJ5eEV2LW9keTR4bzd1N0tETjFjdGZfcWxUd3QzR19GeHk4Z2tST1hBMEVtYURMY0NOd05GaWtFdjZNVQ?oc=5"
   ]
  },
  "kuyruk": [
@@ -972,6 +973,10 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Asgari ücret belli oldu: İşte yeni zam oranı ve maaş</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGlYOTh1anNydTBuRFY2Nktfazhydk5CQUc3REN3ZVYwaUFaRWFNSThfdllfbEc0akd0SDJTeURkSjFHTWZ6S1d0ZGNneDJKcW91UmNEWjdqQkMzZkhqVThXb3VLZEU3U1lpV2daMHg4Z05KQzdUdUV4Y2N1VjFQSHU3c3B0OXg4VHQ3dXpmbzBnam5CZ29ZbHVRdw?oc=5\">Haberin devamı</a> · Dünya Gazetesi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Memurların zam ve tazminatlarında yeni karar: 2027'de de uygulanacak</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDdpZW9vMWhYS3RtOUprbllXM3p5R0otTlVXMkd2VjlqaVNTendIcVp2TGstYzhyNXVzMm9zWERsQWpZbC1PbVBjYnh5ajF2b0FNc0tDVVllQmRsWjlfdWdUNGx6S0FTTGVuclFxTlZOdDhOS2tXNmJ5eEV2LW9keTR4bzd1N0tETjFjdGZfcWxUd3QzR19GeHk4Z2tST1hBMEVtYURMY0NOd05GaWtFdjZNVQ?oc=5\">Haberin devamı</a> · Ekonomim\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
@@ -980,11 +985,11 @@
   "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 1,
+  "haber": 2,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-24T00:58+03:00",
+ "son_calisma": "2026-12-24T05:19+03:00",
  "sahip_x": "374577208810919338"
 }
