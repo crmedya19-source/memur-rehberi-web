@@ -806,7 +806,8 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWFSSnlwWjhsSjJ6aS1qZzVUSGtBOTJnekZaSjVwNUsxbHU2TEhNcUhVUlpReXVZVGlfZWxIQmdWVnZRZ3hFRTBFeFhjVUhyTWRiRU11WmQ4ZUZsanA5RXUzRVJMR1JLSmdGdUswWHJxSDIwLW1xZmIzZGhqd0pSQjJMVS0tUWppWEJTdUNnNjNYcFpTSEFLeGJXZmtjb2tqY3BUZndpWVh5MndpclBGcjZFRHd2MGs3cVJodFRuR18wTF8weHFFQg?oc=5",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNnpNYndEV1B0RVpMOHBlWGR1V05qRmg2LVVuemc4dTRNX2NHVHoyb2VMQmdwTnNTMzNhNFlBY096RkZXenZQMGU4V0JlYllHeUZkUlNaVDJHWnFjMkFPWDh3M1ZiUF9CTFVGZW54aVNWcnVQYzNVMTdoZmstcFhTNFJMb0JsazE2TnE3VVVhbzZiWGhXNHN3d1RhNzBPRmcwa0FXckVnN2t3NXVDdU56V2U1X0ExOGtKTW1z0gHAAUFVX3lxTE1SVmhHeDk0SVNxQ2cyWGxHdmtTTl85WklWVWxuZnFzUnV5VUZsR05XS21QMDRkM1E1dDlzTTBRQXlxbmhUWUtzZWNvdDBOUHRRbGsxd0pIRXBIaDhaM2VEaThEMzRGcEM3RFJHUnhjQ2JxZEtSMUZwWThvTGZoN01TbkFxNFczVXp2WmZTcGlKaFA0Q3Y5YkJOLTJzZ3N6MnJTODB3djU1emRydWtlNjV4OHlVMkhUdlBqVGRlYkV1dQ?oc=5",
    "https://www.memurlar.net/haber/1188237/memurlarin-zam-ve-tazminat-karari-2027-de-de-uygulanacak.html",
-   "https://www.memurlar.net/haber/1188238/hastanelerde-kiyafet-kurallari-degisti-yetki-saglik-bakanliginda.html"
+   "https://www.memurlar.net/haber/1188238/hastanelerde-kiyafet-kurallari-degisti-yetki-saglik-bakanliginda.html",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2JRZEkyZXdBSU5hc041ZTBBcjJxcnFBZ2E3cHFZNG1rQzI2akktTmNySVg0blR6a1RmSlhBWjlaWWZqU1VkOGRoX3BiVy1YZTJjSlh2cE5FY214QkF1M2JPVms5aGNMWTUtUW5DZmQ4NkRoTUVyWFhpOEhtanQ5SHNfamlXSWdmbHRDMm93?oc=5"
   ]
  },
  "kuyruk": [
@@ -1005,6 +1006,10 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Kamu hastanelerinde kıyafeti artık Sağlık Bakanlığı belirleyecek</b>\n\n24 Aralık Resmî Gazete'deki yönetmelik değişikliğiyle hastane ve ağız-diş sağlığı merkezlerinde giyilecek kıyafetin türü, modeli ve rengi için meslek meslek sayılan eski tarifler kalktı; yerine Bakanlığın çıkaracağı esaslar geçecek. Yeni esaslar yayımlanana kadar kurumunuzun talimatını izleyin.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188238/hastanelerde-kiyafet-kurallari-degisti-yetki-saglik-bakanliginda.html\">Haberin devamı</a> · Resmî Gazete / Memurlar.net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>MEB Duyurdu! Sınavlarda Ezber bozan Yeni Döneme Geçilecek...</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2JRZEkyZXdBSU5hc041ZTBBcjJxcnFBZ2E3cHFZNG1rQzI2akktTmNySVg0blR6a1RmSlhBWjlaWWZqU1VkOGRoX3BiVy1YZTJjSlh2cE5FY214QkF1M2JPVms5aGNMWTUtUW5DZmQ4NkRoTUVyWFhpOEhtanQ5SHNfamlXSWdmbHRDMm93?oc=5\">Haberin devamı</a> · Kamudanhaber\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918231,
@@ -1013,11 +1018,11 @@
   "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 3,
+  "haber": 4,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-25T00:35+03:00",
+ "son_calisma": "2026-12-25T04:51+03:00",
  "sahip_x": "374577208810919338"
 }
