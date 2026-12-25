@@ -1,8 +1,36 @@
 {
 "updated": "2026-12-25",
-"kontrol": "2026-12-25 10:02",
+"kontrol": "2026-12-25 14:04",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
+{
+"id": "2338756",
+"t": "Şırnak Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+"k": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "ŞIRNAK",
+"d": "2026-12-25",
+"sb": "2027-01-11",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+"c": "kamu",
+"p": "",
+"x": 0,
+"e": "lou"
+},
+{
+"id": "2338745",
+"t": "Milli Savunma Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+"k": "MSB MİLLİ SAVUNMA ÜNİVERSİTESİ (MSÜ) REKTÖRLÜĞÜ",
+"il": "İSTANBUL",
+"d": "2026-12-25",
+"sb": "",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2338745/kamu-akademik-personel-akademik-personel-alimlari-milli-savunma-universitesi-rektorlugu-akademik-personel-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
 {
 "id": "2338511",
 "t": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı",
