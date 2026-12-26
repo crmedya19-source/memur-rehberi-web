@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-26",
-"kontrol": "2026-12-26 00:16",
+"updated": "2026-12-27",
+"kontrol": "2026-12-27 01:06",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1544,20 +1544,6 @@
 "e": ""
 },
 {
-"id": "2324504",
-"t": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-"k": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KIRKLARELİ",
-"d": "2026-12-12",
-"sb": "",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2324504/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2322486",
 "t": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
 "k": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ",
@@ -1906,20 +1892,6 @@
 "p": "",
 "x": 0,
 "e": ""
-},
-{
-"id": "2304234",
-"t": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
-"k": "TÜRKİYE SU ENSTİTÜSÜ",
-"il": "İSTANBUL",
-"d": "2026-11-26",
-"sb": "2026-12-26",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
-"c": "kamu",
-"p": "",
-"x": 0,
-"e": "u"
 },
 {
 "id": "2283105",
