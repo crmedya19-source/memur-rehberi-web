@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-26",
 "not": "Sorular Memur Mevzuat için özgün olarak hazırlanmıştır; ÖSYM sorusu değildir.",
 "items": [
 {
@@ -6651,6 +6651,2778 @@
 ],
 "a": 1,
 "x": "Mevcut × 35 / 100 = 14 ⇒ mevcut = 14 × 100 / 35 = 40."
+},
+{
+"id": "m127",
+"k": "matematik",
+"q": "Fiyatı 1.200 TL olan bir ürüne %30 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"1.440",
+"360",
+"1.560",
+"1.680",
+"1.230"
+],
+"a": 2,
+"x": "Zam miktarı 1.200 × 30 / 100 = 360 TL; yeni fiyat 1.200 + 360 = 1.560 TL."
+},
+{
+"id": "m128",
+"k": "matematik",
+"q": "Fiyatı 600 TL olan bir ürüne %25 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"690",
+"625",
+"810",
+"150",
+"750"
+],
+"a": 4,
+"x": "Zam miktarı 600 × 25 / 100 = 150 TL; yeni fiyat 600 + 150 = 750 TL."
+},
+{
+"id": "m129",
+"k": "matematik",
+"q": "Fiyatı 480 TL olan bir ürüne %30 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"576",
+"510",
+"624",
+"144",
+"672"
+],
+"a": 2,
+"x": "Zam miktarı 480 × 30 / 100 = 144 TL; yeni fiyat 480 + 144 = 624 TL."
+},
+{
+"id": "m130",
+"k": "matematik",
+"q": "Fiyatı 2.400 TL olan bir ürüne %40 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"3.120",
+"960",
+"2.440",
+"3.600",
+"3.360"
+],
+"a": 4,
+"x": "Zam miktarı 2.400 × 40 / 100 = 960 TL; yeni fiyat 2.400 + 960 = 3.360 TL."
+},
+{
+"id": "m131",
+"k": "matematik",
+"q": "Fiyatı 800 TL olan bir ürüne %40 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"1.200",
+"1.040",
+"1.120",
+"320",
+"840"
+],
+"a": 2,
+"x": "Zam miktarı 800 × 40 / 100 = 320 TL; yeni fiyat 800 + 320 = 1.120 TL."
+},
+{
+"id": "m132",
+"k": "matematik",
+"q": "Fiyatı 250 TL olan bir ürüne %30 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"300",
+"75",
+"350",
+"280",
+"325"
+],
+"a": 4,
+"x": "Zam miktarı 250 × 30 / 100 = 75 TL; yeni fiyat 250 + 75 = 325 TL."
+},
+{
+"id": "m133",
+"k": "matematik",
+"q": "Fiyatı 200 TL olan bir ürüne %30 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"240",
+"280",
+"260",
+"230",
+"60"
+],
+"a": 2,
+"x": "Zam miktarı 200 × 30 / 100 = 60 TL; yeni fiyat 200 + 60 = 260 TL."
+},
+{
+"id": "m134",
+"k": "matematik",
+"q": "Fiyatı 600 TL olan bir ürüne %20 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"620",
+"120",
+"720",
+"660",
+"780"
+],
+"a": 2,
+"x": "Zam miktarı 600 × 20 / 100 = 120 TL; yeni fiyat 600 + 120 = 720 TL."
+},
+{
+"id": "m135",
+"k": "matematik",
+"q": "Fiyatı 2.400 TL olan bir ürüne %30 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"3.120",
+"2.880",
+"2.430",
+"3.360",
+"720"
+],
+"a": 0,
+"x": "Zam miktarı 2.400 × 30 / 100 = 720 TL; yeni fiyat 2.400 + 720 = 3.120 TL."
+},
+{
+"id": "m136",
+"k": "matematik",
+"q": "Fiyatı 200 TL olan bir ürüne %40 zam yapılıyor. Ürünün yeni fiyatı kaç TL olur?",
+"o": [
+"240",
+"80",
+"260",
+"300",
+"280"
+],
+"a": 4,
+"x": "Zam miktarı 200 × 40 / 100 = 80 TL; yeni fiyat 200 + 80 = 280 TL."
+},
+{
+"id": "m137",
+"k": "matematik",
+"q": "640 TL’lik bir montta %30 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"512",
+"448",
+"192",
+"384",
+"610"
+],
+"a": 1,
+"x": "İndirim 640 × 30 / 100 = 192 TL; indirimli fiyat 640 − 192 = 448 TL."
+},
+{
+"id": "m138",
+"k": "matematik",
+"q": "900 TL’lik bir montta %10 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"720",
+"900",
+"890",
+"810",
+"90"
+],
+"a": 3,
+"x": "İndirim 900 × 10 / 100 = 90 TL; indirimli fiyat 900 − 90 = 810 TL."
+},
+{
+"id": "m139",
+"k": "matematik",
+"q": "640 TL’lik bir montta %40 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"448",
+"600",
+"320",
+"384",
+"256"
+],
+"a": 3,
+"x": "İndirim 640 × 40 / 100 = 256 TL; indirimli fiyat 640 − 256 = 384 TL."
+},
+{
+"id": "m140",
+"k": "matematik",
+"q": "500 TL’lik bir montta %35 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"275",
+"465",
+"375",
+"175",
+"325"
+],
+"a": 4,
+"x": "İndirim 500 × 35 / 100 = 175 TL; indirimli fiyat 500 − 175 = 325 TL."
+},
+{
+"id": "m141",
+"k": "matematik",
+"q": "500 TL’lik bir montta %40 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"250",
+"300",
+"200",
+"460",
+"350"
+],
+"a": 1,
+"x": "İndirim 500 × 40 / 100 = 200 TL; indirimli fiyat 500 − 200 = 300 TL."
+},
+{
+"id": "m142",
+"k": "matematik",
+"q": "1.000 TL’lik bir montta %20 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"900",
+"800",
+"200",
+"700",
+"980"
+],
+"a": 1,
+"x": "İndirim 1.000 × 20 / 100 = 200 TL; indirimli fiyat 1.000 − 200 = 800 TL."
+},
+{
+"id": "m143",
+"k": "matematik",
+"q": "2.000 TL’lik bir montta %35 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"1.300",
+"1.100",
+"700",
+"1.500",
+"1.965"
+],
+"a": 0,
+"x": "İndirim 2.000 × 35 / 100 = 700 TL; indirimli fiyat 2.000 − 700 = 1.300 TL."
+},
+{
+"id": "m144",
+"k": "matematik",
+"q": "2.000 TL’lik bir montta %20 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"400",
+"1.980",
+"1.800",
+"1.600",
+"1.400"
+],
+"a": 3,
+"x": "İndirim 2.000 × 20 / 100 = 400 TL; indirimli fiyat 2.000 − 400 = 1.600 TL."
+},
+{
+"id": "m145",
+"k": "matematik",
+"q": "500 TL’lik bir montta %30 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"350",
+"150",
+"470",
+"400",
+"300"
+],
+"a": 0,
+"x": "İndirim 500 × 30 / 100 = 150 TL; indirimli fiyat 500 − 150 = 350 TL."
+},
+{
+"id": "m146",
+"k": "matematik",
+"q": "900 TL’lik bir montta %40 indirim yapılıyor. Montun indirimli fiyatı kaç TL’dir?",
+"o": [
+"540",
+"630",
+"860",
+"360",
+"450"
+],
+"a": 0,
+"x": "İndirim 900 × 40 / 100 = 360 TL; indirimli fiyat 900 − 360 = 540 TL."
+},
+{
+"id": "m147",
+"k": "matematik",
+"q": "Bir ürünün fiyatına önce %10 zam, ardından yeni fiyat üzerinden %10 indirim yapılıyor. Ürünün ilk fiyatına göre son durumu nedir?",
+"o": [
+"%1 ucuzlamıştır",
+"%10 ucuzlamıştır",
+"%1 pahalanmıştır",
+"Fiyat değişmemiştir",
+"%20 ucuzlamıştır"
+],
+"a": 0,
+"x": "İlk fiyat 100 olsun: %10 zamla 110, sonra %10 indirimle 99 olur. Yani ilk fiyata göre %1 ucuzlamıştır."
+},
+{
+"id": "m148",
+"k": "matematik",
+"q": "Bir ürünün fiyatına önce %20 zam, ardından yeni fiyat üzerinden %20 indirim yapılıyor. Ürünün ilk fiyatına göre son durumu nedir?",
+"o": [
+"%4 pahalanmıştır",
+"%40 ucuzlamıştır",
+"%20 ucuzlamıştır",
+"%4 ucuzlamıştır",
+"Fiyat değişmemiştir"
+],
+"a": 3,
+"x": "İlk fiyat 100 olsun: %20 zamla 120, sonra %20 indirimle 96 olur. Yani ilk fiyata göre %4 ucuzlamıştır."
+},
+{
+"id": "m149",
+"k": "matematik",
+"q": "Bir ürünün fiyatına önce %30 zam, ardından yeni fiyat üzerinden %30 indirim yapılıyor. Ürünün ilk fiyatına göre son durumu nedir?",
+"o": [
+"%9 ucuzlamıştır",
+"%9 pahalanmıştır",
+"%30 ucuzlamıştır",
+"Fiyat değişmemiştir",
+"%60 ucuzlamıştır"
+],
+"a": 0,
+"x": "İlk fiyat 100 olsun: %30 zamla 130, sonra %30 indirimle 91 olur. Yani ilk fiyata göre %9 ucuzlamıştır."
+},
+{
+"id": "m150",
+"k": "matematik",
+"q": "Bir ürünün fiyatına önce %40 zam, ardından yeni fiyat üzerinden %40 indirim yapılıyor. Ürünün ilk fiyatına göre son durumu nedir?",
+"o": [
+"Fiyat değişmemiştir",
+"%80 ucuzlamıştır",
+"%40 ucuzlamıştır",
+"%16 ucuzlamıştır",
+"%16 pahalanmıştır"
+],
+"a": 3,
+"x": "İlk fiyat 100 olsun: %40 zamla 140, sonra %40 indirimle 84 olur. Yani ilk fiyata göre %16 ucuzlamıştır."
+},
+{
+"id": "m151",
+"k": "matematik",
+"q": "Bir ürünün fiyatına önce %50 zam, ardından yeni fiyat üzerinden %50 indirim yapılıyor. Ürünün ilk fiyatına göre son durumu nedir?",
+"o": [
+"Fiyat değişmemiştir",
+"%25 ucuzlamıştır",
+"%50 ucuzlamıştır",
+"%100 ucuzlamıştır",
+"%25 pahalanmıştır"
+],
+"a": 1,
+"x": "İlk fiyat 100 olsun: %50 zamla 150, sonra %50 indirimle 75 olur. Yani ilk fiyata göre %25 ucuzlamıştır."
+},
+{
+"id": "m152",
+"k": "matematik",
+"q": "1.800 TL, iki kardeş arasında 3:5 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"675",
+"900",
+"1.350",
+"1.125",
+"1.013"
+],
+"a": 3,
+"x": "Toplam pay sayısı 3 + 5 = 8; bir pay 1.800 / 8 = 225 TL. Büyük pay 5 × 225 = 1.125 TL."
+},
+{
+"id": "m153",
+"k": "matematik",
+"q": "1.800 TL, iki kardeş arasında 4:5 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"800",
+"1.600",
+"1.000",
+"900",
+"1.200"
+],
+"a": 2,
+"x": "Toplam pay sayısı 4 + 5 = 9; bir pay 1.800 / 9 = 200 TL. Büyük pay 5 × 200 = 1.000 TL."
+},
+{
+"id": "m154",
+"k": "matematik",
+"q": "1.200 TL, iki kardeş arasında 1:4 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"960",
+"240",
+"600",
+"1.200",
+"840"
+],
+"a": 0,
+"x": "Toplam pay sayısı 1 + 4 = 5; bir pay 1.200 / 5 = 240 TL. Büyük pay 4 × 240 = 960 TL."
+},
+{
+"id": "m155",
+"k": "matematik",
+"q": "3.000 TL, iki kardeş arasında 1:4 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"600",
+"3.000",
+"1.500",
+"2.400",
+"2.100"
+],
+"a": 3,
+"x": "Toplam pay sayısı 1 + 4 = 5; bir pay 3.000 / 5 = 600 TL. Büyük pay 4 × 600 = 2.400 TL."
+},
+{
+"id": "m156",
+"k": "matematik",
+"q": "2.400 TL, iki kardeş arasında 1:4 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"1.680",
+"2.400",
+"1.200",
+"480",
+"1.920"
+],
+"a": 4,
+"x": "Toplam pay sayısı 1 + 4 = 5; bir pay 2.400 / 5 = 480 TL. Büyük pay 4 × 480 = 1.920 TL."
+},
+{
+"id": "m157",
+"k": "matematik",
+"q": "3.600 TL, iki kardeş arasında 1:4 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"1.800",
+"3.600",
+"720",
+"2.880",
+"2.520"
+],
+"a": 3,
+"x": "Toplam pay sayısı 1 + 4 = 5; bir pay 3.600 / 5 = 720 TL. Büyük pay 4 × 720 = 2.880 TL."
+},
+{
+"id": "m158",
+"k": "matematik",
+"q": "2.400 TL, iki kardeş arasında 3:5 oranında paylaştırılıyor. Payı büyük olan kardeş kaç TL alır?",
+"o": [
+"1.500",
+"1.800",
+"1.350",
+"1.200",
+"900"
+],
+"a": 0,
+"x": "Toplam pay sayısı 3 + 5 = 8; bir pay 2.400 / 8 = 300 TL. Büyük pay 5 × 300 = 1.500 TL."
+},
+{
+"id": "m159",
+"k": "matematik",
+"q": "4 sayının aritmetik ortalaması 20’dir. Bu sayılara 45 eklenirse yeni ortalama kaç olur?",
+"o": [
+"24",
+"25",
+"32",
+"20",
+"26"
+],
+"a": 1,
+"x": "İlk toplam 4 × 20 = 80; yeni toplam 80 + 45 = 125; yeni ortalama 125 / 5 = 25."
+},
+{
+"id": "m160",
+"k": "matematik",
+"q": "4 sayının aritmetik ortalaması 20’dir. Bu sayılara 50 eklenirse yeni ortalama kaç olur?",
+"o": [
+"25",
+"27",
+"26",
+"20",
+"35"
+],
+"a": 2,
+"x": "İlk toplam 4 × 20 = 80; yeni toplam 80 + 50 = 130; yeni ortalama 130 / 5 = 26."
+},
+{
+"id": "m161",
+"k": "matematik",
+"q": "4 sayının aritmetik ortalaması 15’tir. Bu sayılara 50 eklenirse yeni ortalama kaç olur?",
+"o": [
+"32",
+"15",
+"22",
+"23",
+"21"
+],
+"a": 2,
+"x": "İlk toplam 4 × 15 = 60; yeni toplam 60 + 50 = 110; yeni ortalama 110 / 5 = 22."
+},
+{
+"id": "m162",
+"k": "matematik",
+"q": "6 sayının aritmetik ortalaması 24’tür. Bu sayılara 45 eklenirse yeni ortalama kaç olur?",
+"o": [
+"24",
+"27",
+"26",
+"28",
+"34"
+],
+"a": 1,
+"x": "İlk toplam 6 × 24 = 144; yeni toplam 144 + 45 = 189; yeni ortalama 189 / 7 = 27."
+},
+{
+"id": "m163",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 132’dir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"48",
+"42",
+"46",
+"44",
+"47"
+],
+"a": 2,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 132 ⇒ x = 42. En büyüğü 42 + 4 = 46."
+},
+{
+"id": "m164",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 66’dır. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"26",
+"22",
+"24",
+"25",
+"20"
+],
+"a": 2,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 66 ⇒ x = 20. En büyüğü 20 + 4 = 24."
+},
+{
+"id": "m165",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 96’dır. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"34",
+"36",
+"32",
+"35",
+"30"
+],
+"a": 0,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 96 ⇒ x = 30. En büyüğü 30 + 4 = 34."
+},
+{
+"id": "m166",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 180’dir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"60",
+"58",
+"62",
+"64",
+"63"
+],
+"a": 2,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 180 ⇒ x = 58. En büyüğü 58 + 4 = 62."
+},
+{
+"id": "m167",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 78’dir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"28",
+"30",
+"24",
+"29",
+"26"
+],
+"a": 0,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 78 ⇒ x = 24. En büyüğü 24 + 4 = 28."
+},
+{
+"id": "m168",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 114’tür. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"40",
+"41",
+"36",
+"42",
+"38"
+],
+"a": 0,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 114 ⇒ x = 36. En büyüğü 36 + 4 = 40."
+},
+{
+"id": "m169",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 54’tür. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"22",
+"20",
+"21",
+"18",
+"16"
+],
+"a": 1,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 54 ⇒ x = 16. En büyüğü 16 + 4 = 20."
+},
+{
+"id": "m170",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 90’dır. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"28",
+"34",
+"33",
+"30",
+"32"
+],
+"a": 4,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 90 ⇒ x = 28. En büyüğü 28 + 4 = 32."
+},
+{
+"id": "m171",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 174’tür. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"61",
+"60",
+"56",
+"58",
+"62"
+],
+"a": 1,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 174 ⇒ x = 56. En büyüğü 56 + 4 = 60."
+},
+{
+"id": "m172",
+"k": "matematik",
+"q": "Ardışık üç çift sayının toplamı 162’dir. Bu sayıların en büyüğü kaçtır?",
+"o": [
+"54",
+"58",
+"52",
+"56",
+"57"
+],
+"a": 3,
+"x": "Sayılar x, x+2, x+4 olsun: 3x + 6 = 162 ⇒ x = 52. En büyüğü 52 + 4 = 56."
+},
+{
+"id": "m173",
+"k": "matematik",
+"q": "12 ve 16 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"96",
+"48",
+"60",
+"4",
+"192"
+],
+"a": 1,
+"x": "12 ile 16 sayısının ortak katlarının en küçüğü 48’dir. (EBOB × EKOK = 12 × 16 ⇒ EKOK = 192 / 4 = 48.)"
+},
+{
+"id": "m174",
+"k": "matematik",
+"q": "15 ve 20 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"20",
+"60",
+"10",
+"15",
+"5"
+],
+"a": 4,
+"x": "15 ve 20 sayılarını tam bölen en büyük sayı 5."
+},
+{
+"id": "m175",
+"k": "matematik",
+"q": "12 ve 18 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"12",
+"7",
+"36",
+"6",
+"18"
+],
+"a": 3,
+"x": "12 ve 18 sayılarını tam bölen en büyük sayı 6."
+},
+{
+"id": "m176",
+"k": "matematik",
+"q": "14 ve 21 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"56",
+"7",
+"84",
+"294",
+"42"
+],
+"a": 4,
+"x": "14 ile 21 sayısının ortak katlarının en küçüğü 42’dir. (EBOB × EKOK = 14 × 21 ⇒ EKOK = 294 / 7 = 42.)"
+},
+{
+"id": "m177",
+"k": "matematik",
+"q": "9 ve 12 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"45",
+"3",
+"72",
+"36",
+"108"
+],
+"a": 3,
+"x": "9 ile 12 sayısının ortak katlarının en küçüğü 36’dir. (EBOB × EKOK = 9 × 12 ⇒ EKOK = 108 / 3 = 36.)"
+},
+{
+"id": "m178",
+"k": "matematik",
+"q": "10 ve 15 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"60",
+"5",
+"40",
+"150",
+"30"
+],
+"a": 4,
+"x": "10 ile 15 sayısının ortak katlarının en küçüğü 30’dir. (EBOB × EKOK = 10 × 15 ⇒ EKOK = 150 / 5 = 30.)"
+},
+{
+"id": "m179",
+"k": "matematik",
+"q": "4 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+"o": [
+"24",
+"16",
+"6",
+"12",
+"2"
+],
+"a": 3,
+"x": "4 ile 6 sayısının ortak katlarının en küçüğü 12’dir. (EBOB × EKOK = 4 × 6 ⇒ EKOK = 24 / 2 = 12.)"
+},
+{
+"id": "m180",
+"k": "matematik",
+"q": "18 ve 24 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"72",
+"6",
+"24",
+"12",
+"18"
+],
+"a": 1,
+"x": "18 ve 24 sayılarını tam bölen en büyük sayı 6."
+},
+{
+"id": "m181",
+"k": "matematik",
+"q": "6 ve 8 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"4",
+"2",
+"6",
+"8",
+"24"
+],
+"a": 1,
+"x": "6 ve 8 sayılarını tam bölen en büyük sayı 2."
+},
+{
+"id": "m182",
+"k": "matematik",
+"q": "16 ve 24 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+"o": [
+"9",
+"48",
+"16",
+"24",
+"8"
+],
+"a": 4,
+"x": "16 ve 24 sayılarını tam bölen en büyük sayı 8."
+},
+{
+"id": "m183",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 12 saatte, B musluğu tek başına 6 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"4",
+"5",
+"6",
+"9",
+"18"
+],
+"a": 0,
+"x": "1/12 + 1/6 = 1/4 ⇒ havuz 4 saatte dolar."
+},
+{
+"id": "m184",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 10 saatte, B musluğu tek başına 15 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"10",
+"7",
+"6",
+"12",
+"25"
+],
+"a": 2,
+"x": "1/10 + 1/15 = 1/6 ⇒ havuz 6 saatte dolar."
+},
+{
+"id": "m185",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 12 saatte, B musluğu tek başına 4 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"4",
+"16",
+"3",
+"5",
+"8"
+],
+"a": 2,
+"x": "1/12 + 1/4 = 1/3 ⇒ havuz 3 saatte dolar."
+},
+{
+"id": "m186",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 20 saatte, B musluğu tek başına 30 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"20",
+"25",
+"50",
+"13",
+"12"
+],
+"a": 4,
+"x": "1/20 + 1/30 = 1/12 ⇒ havuz 12 saatte dolar."
+},
+{
+"id": "m187",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 9 saatte, B musluğu tek başına 18 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"7",
+"27",
+"13",
+"9",
+"6"
+],
+"a": 4,
+"x": "1/9 + 1/18 = 1/6 ⇒ havuz 6 saatte dolar."
+},
+{
+"id": "m188",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 15 saatte, B musluğu tek başına 10 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"6",
+"7",
+"10",
+"25",
+"12"
+],
+"a": 0,
+"x": "1/15 + 1/10 = 1/6 ⇒ havuz 6 saatte dolar."
+},
+{
+"id": "m189",
+"k": "matematik",
+"q": "Bir havuzu A musluğu tek başına 8 saatte, B musluğu tek başına 24 saatte dolduruyor. İki musluk birlikte açılırsa boş havuz kaç saatte dolar?",
+"o": [
+"8",
+"7",
+"6",
+"16",
+"32"
+],
+"a": 2,
+"x": "1/8 + 1/24 = 1/6 ⇒ havuz 6 saatte dolar."
+},
+{
+"id": "m190",
+"k": "matematik",
+"q": "Aralarında 600 km bulunan iki şehirden saatte 70 km ve 50 km hızla iki araç aynı anda birbirine doğru hareket ediyor. Araçlar kaç saat sonra karşılaşır?",
+"o": [
+"5",
+"10",
+"7",
+"8",
+"6"
+],
+"a": 0,
+"x": "Araçlar birbirine saatte 70 + 50 = 120 km yaklaşır; 600 / 120 = 5 saat."
+},
+{
+"id": "m191",
+"k": "matematik",
+"q": "Maliyeti 1.200 TL olan bir ürün %10 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"120",
+"1.210",
+"1.320",
+"1.260",
+"1.440"
+],
+"a": 2,
+"x": "Kâr 1.200 × 10 / 100 = 120 TL; satış fiyatı 1.200 + 120 = 1.320 TL."
+},
+{
+"id": "m192",
+"k": "matematik",
+"q": "Maliyeti 500 TL olan bir ürün %50 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"750",
+"800",
+"250",
+"550",
+"725"
+],
+"a": 0,
+"x": "Kâr 500 × 50 / 100 = 250 TL; satış fiyatı 500 + 250 = 750 TL."
+},
+{
+"id": "m193",
+"k": "matematik",
+"q": "Maliyeti 500 TL olan bir ürün %20 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"100",
+"600",
+"650",
+"520",
+"575"
+],
+"a": 1,
+"x": "Kâr 500 × 20 / 100 = 100 TL; satış fiyatı 500 + 100 = 600 TL."
+},
+{
+"id": "m194",
+"k": "matematik",
+"q": "Maliyeti 1.000 TL olan bir ürün %50 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"1.050",
+"1.450",
+"1.500",
+"500",
+"1.600"
+],
+"a": 2,
+"x": "Kâr 1.000 × 50 / 100 = 500 TL; satış fiyatı 1.000 + 500 = 1.500 TL."
+},
+{
+"id": "m195",
+"k": "matematik",
+"q": "Maliyeti 1.200 TL olan bir ürün %30 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"1.500",
+"1.680",
+"360",
+"1.230",
+"1.560"
+],
+"a": 4,
+"x": "Kâr 1.200 × 30 / 100 = 360 TL; satış fiyatı 1.200 + 360 = 1.560 TL."
+},
+{
+"id": "m196",
+"k": "matematik",
+"q": "Maliyeti 1.000 TL olan bir ürün %10 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"100",
+"1.200",
+"1.050",
+"1.010",
+"1.100"
+],
+"a": 4,
+"x": "Kâr 1.000 × 10 / 100 = 100 TL; satış fiyatı 1.000 + 100 = 1.100 TL."
+},
+{
+"id": "m197",
+"k": "matematik",
+"q": "Maliyeti 400 TL olan bir ürün %10 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"410",
+"40",
+"480",
+"420",
+"440"
+],
+"a": 4,
+"x": "Kâr 400 × 10 / 100 = 40 TL; satış fiyatı 400 + 40 = 440 TL."
+},
+{
+"id": "m198",
+"k": "matematik",
+"q": "Maliyeti 800 TL olan bir ürün %25 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"200",
+"1.000",
+"825",
+"1.080",
+"960"
+],
+"a": 1,
+"x": "Kâr 800 × 25 / 100 = 200 TL; satış fiyatı 800 + 200 = 1.000 TL."
+},
+{
+"id": "m199",
+"k": "matematik",
+"q": "Maliyeti 1.200 TL olan bir ürün %20 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"1.220",
+"1.440",
+"1.380",
+"1.560",
+"240"
+],
+"a": 1,
+"x": "Kâr 1.200 × 20 / 100 = 240 TL; satış fiyatı 1.200 + 240 = 1.440 TL."
+},
+{
+"id": "m200",
+"k": "matematik",
+"q": "Maliyeti 2.500 TL olan bir ürün %40 kârla satılıyor. Satış fiyatı kaç TL’dir?",
+"o": [
+"1.000",
+"3.750",
+"3.500",
+"3.375",
+"2.540"
+],
+"a": 2,
+"x": "Kâr 2.500 × 40 / 100 = 1.000 TL; satış fiyatı 2.500 + 1.000 = 3.500 TL."
+},
+{
+"id": "m201",
+"k": "matematik",
+"q": "3x + 11 = 29 denkleminde x kaçtır?",
+"o": [
+"8",
+"18",
+"5",
+"6",
+"7"
+],
+"a": 3,
+"x": "3x = 29 − 11 = 18 ⇒ x = 18 / 3 = 6."
+},
+{
+"id": "m202",
+"k": "matematik",
+"q": "6x + 5 = 41 denkleminde x kaçtır?",
+"o": [
+"6",
+"8",
+"36",
+"5",
+"7"
+],
+"a": 0,
+"x": "6x = 41 − 5 = 36 ⇒ x = 36 / 6 = 6."
+},
+{
+"id": "m203",
+"k": "matematik",
+"q": "2x + 11 = 31 denkleminde x kaçtır?",
+"o": [
+"10",
+"11",
+"21",
+"9",
+"20"
+],
+"a": 0,
+"x": "2x = 31 − 11 = 20 ⇒ x = 20 / 2 = 10."
+},
+{
+"id": "m204",
+"k": "matematik",
+"q": "Bir sayının 2 katının 6 fazlası 52’dir. Bu sayı kaçtır?",
+"o": [
+"29",
+"22",
+"46",
+"23",
+"24"
+],
+"a": 3,
+"x": "2x + 6 = 52 ⇒ 2x = 46 ⇒ x = 23."
+},
+{
+"id": "m205",
+"k": "matematik",
+"q": "Bir sayının 4 katının 7 fazlası 55’tir. Bu sayı kaçtır?",
+"o": [
+"12",
+"13",
+"48",
+"11",
+"14"
+],
+"a": 0,
+"x": "4x + 7 = 55 ⇒ 4x = 48 ⇒ x = 12."
+},
+{
+"id": "m206",
+"k": "matematik",
+"q": "Bir sayının 3 katının 10 fazlası 61’dir. Bu sayı kaçtır?",
+"o": [
+"18",
+"19",
+"51",
+"16",
+"17"
+],
+"a": 4,
+"x": "3x + 10 = 61 ⇒ 3x = 51 ⇒ x = 17."
+},
+{
+"id": "m207",
+"k": "matematik",
+"q": "Bir sayının 3 katının 4 fazlası 61’dir. Bu sayı kaçtır?",
+"o": [
+"21",
+"20",
+"19",
+"57",
+"18"
+],
+"a": 2,
+"x": "3x + 4 = 61 ⇒ 3x = 57 ⇒ x = 19."
+},
+{
+"id": "m208",
+"k": "matematik",
+"q": "1.500 TL’nin 2/5 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"800",
+"900",
+"750",
+"1.200",
+"600"
+],
+"a": 1,
+"x": "Harcanan 1.500 × 2/5 = 600 TL; kalan 1.500 − 600 = 900 TL."
+},
+{
+"id": "m209",
+"k": "matematik",
+"q": "2.400 TL’nin 3/8 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"900",
+"1.950",
+"1.500",
+"1.400",
+"1.200"
+],
+"a": 2,
+"x": "Harcanan 2.400 × 3/8 = 900 TL; kalan 2.400 − 900 = 1.500 TL."
+},
+{
+"id": "m210",
+"k": "matematik",
+"q": "600 TL’nin 3/4 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"50",
+"450",
+"150",
+"375",
+"300"
+],
+"a": 2,
+"x": "Harcanan 600 × 3/4 = 450 TL; kalan 600 − 450 = 150 TL."
+},
+{
+"id": "m211",
+"k": "matematik",
+"q": "1.200 TL’nin 3/4 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"900",
+"600",
+"300",
+"200",
+"750"
+],
+"a": 2,
+"x": "Harcanan 1.200 × 3/4 = 900 TL; kalan 1.200 − 900 = 300 TL."
+},
+{
+"id": "m212",
+"k": "matematik",
+"q": "600 TL’nin 1/4 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"300",
+"350",
+"525",
+"150",
+"450"
+],
+"a": 4,
+"x": "Harcanan 600 × 1/4 = 150 TL; kalan 600 − 150 = 450 TL."
+},
+{
+"id": "m213",
+"k": "matematik",
+"q": "1.800 TL’nin 1/4 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"1.575",
+"1.250",
+"1.350",
+"900",
+"450"
+],
+"a": 2,
+"x": "Harcanan 1.800 × 1/4 = 450 TL; kalan 1.800 − 450 = 1.350 TL."
+},
+{
+"id": "m214",
+"k": "matematik",
+"q": "900 TL’nin 1/4 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"787",
+"450",
+"575",
+"225",
+"675"
+],
+"a": 4,
+"x": "Harcanan 900 × 1/4 = 225 TL; kalan 900 − 225 = 675 TL."
+},
+{
+"id": "m215",
+"k": "matematik",
+"q": "1.800 TL’nin 1/3 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"1.100",
+"900",
+"1.500",
+"600",
+"1.200"
+],
+"a": 4,
+"x": "Harcanan 1.800 × 1/3 = 600 TL; kalan 1.800 − 600 = 1.200 TL."
+},
+{
+"id": "m216",
+"k": "matematik",
+"q": "1.200 TL’nin 2/3 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"600",
+"800",
+"300",
+"500",
+"400"
+],
+"a": 4,
+"x": "Harcanan 1.200 × 2/3 = 800 TL; kalan 1.200 − 800 = 400 TL."
+},
+{
+"id": "m217",
+"k": "matematik",
+"q": "1.500 TL’nin 1/6 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"1.150",
+"1.250",
+"750",
+"250",
+"1.375"
+],
+"a": 1,
+"x": "Harcanan 1.500 × 1/6 = 250 TL; kalan 1.500 − 250 = 1.250 TL."
+},
+{
+"id": "m218",
+"k": "matematik",
+"q": "1.500 TL’nin 2/3 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"1.000",
+"400",
+"500",
+"600",
+"750"
+],
+"a": 2,
+"x": "Harcanan 1.500 × 2/3 = 1.000 TL; kalan 1.500 − 1.000 = 500 TL."
+},
+{
+"id": "m219",
+"k": "matematik",
+"q": "1.200 TL’nin 2/5 kadarını harcayan birinin kaç TL’si kalır?",
+"o": [
+"960",
+"620",
+"600",
+"720",
+"480"
+],
+"a": 3,
+"x": "Harcanan 1.200 × 2/5 = 480 TL; kalan 1.200 − 480 = 720 TL."
+},
+{
+"id": "m220",
+"k": "matematik",
+"q": "Saat 13.45 itibarıyla başlayan ve 3 saat 45 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"17.20",
+"16.30",
+"17.30",
+"17.40",
+"18.30"
+],
+"a": 2,
+"x": "13.45 + 3 saat = 16.45; + 45 dakika = 17.30."
+},
+{
+"id": "m221",
+"k": "matematik",
+"q": "Saat 20.20 itibarıyla başlayan ve 3 saat 45 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"00.15",
+"00.05",
+"23.05",
+"01.05",
+"00.55"
+],
+"a": 1,
+"x": "20.20 + 3 saat = 23.20; + 45 dakika = 00.05."
+},
+{
+"id": "m222",
+"k": "matematik",
+"q": "Saat 14.20 itibarıyla başlayan ve 3 saat 50 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"18.00",
+"18.10",
+"17.10",
+"18.20",
+"19.10"
+],
+"a": 1,
+"x": "14.20 + 3 saat = 17.20; + 50 dakika = 18.10."
+},
+{
+"id": "m223",
+"k": "matematik",
+"q": "Saat 16.20 itibarıyla başlayan ve 3 saat 50 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"20.00",
+"19.10",
+"21.10",
+"20.10",
+"20.20"
+],
+"a": 3,
+"x": "16.20 + 3 saat = 19.20; + 50 dakika = 20.10."
+},
+{
+"id": "m224",
+"k": "matematik",
+"q": "Saat 09.20 itibarıyla başlayan ve 2 saat 40 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"12.50",
+"11.00",
+"13.00",
+"12.00",
+"12.10"
+],
+"a": 3,
+"x": "09.20 + 2 saat = 11.20; + 40 dakika = 12.00."
+},
+{
+"id": "m225",
+"k": "matematik",
+"q": "Saat 08.15 itibarıyla başlayan ve 3 saat 40 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"11.45",
+"11.55",
+"12.55",
+"11.05",
+"10.55"
+],
+"a": 1,
+"x": "08.15 + 3 saat = 11.15; + 40 dakika = 11.55."
+},
+{
+"id": "m226",
+"k": "matematik",
+"q": "Saat 08.45 itibarıyla başlayan ve 3 saat 50 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"11.35",
+"12.45",
+"12.35",
+"12.25",
+"13.35"
+],
+"a": 2,
+"x": "08.45 + 3 saat = 11.45; + 50 dakika = 12.35."
+},
+{
+"id": "m227",
+"k": "matematik",
+"q": "Saat 15.50 itibarıyla başlayan ve 3 saat 25 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"19.05",
+"19.25",
+"20.15",
+"19.15",
+"18.15"
+],
+"a": 3,
+"x": "15.50 + 3 saat = 18.50; + 25 dakika = 19.15."
+},
+{
+"id": "m228",
+"k": "matematik",
+"q": "Saat 15.50 itibarıyla başlayan ve 2 saat 40 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"18.30",
+"17.30",
+"19.30",
+"18.20",
+"18.40"
+],
+"a": 0,
+"x": "15.50 + 2 saat = 17.50; + 40 dakika = 18.30."
+},
+{
+"id": "m229",
+"k": "matematik",
+"q": "Saat 20.30 itibarıyla başlayan ve 1 saat 50 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"22.30",
+"21.20",
+"23.20",
+"22.10",
+"22.20"
+],
+"a": 4,
+"x": "20.30 + 1 saat = 21.30; + 50 dakika = 22.20."
+},
+{
+"id": "m230",
+"k": "matematik",
+"q": "Saat 10.15 itibarıyla başlayan ve 2 saat 45 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"13.50",
+"12.00",
+"13.00",
+"13.10",
+"14.00"
+],
+"a": 2,
+"x": "10.15 + 2 saat = 12.15; + 45 dakika = 13.00."
+},
+{
+"id": "m231",
+"k": "matematik",
+"q": "Saat 08.20 itibarıyla başlayan ve 3 saat 40 dakika süren bir nöbet saat kaçta biter?",
+"o": [
+"12.00",
+"12.50",
+"13.00",
+"12.10",
+"11.00"
+],
+"a": 0,
+"x": "08.20 + 3 saat = 11.20; + 40 dakika = 12.00."
+},
+{
+"id": "m232",
+"k": "matematik",
+"q": "Kenar uzunlukları 7 cm ve 11 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"34",
+"18",
+"77",
+"38",
+"36"
+],
+"a": 4,
+"x": "Dikdörtgenin çevresi = 2 × (7 + 11) = 36 cm."
+},
+{
+"id": "m233",
+"k": "matematik",
+"q": "Kenar uzunlukları 8 cm ve 15 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"120",
+"105",
+"23",
+"46",
+"128"
+],
+"a": 0,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 8 × 15 = 120 cm²."
+},
+{
+"id": "m234",
+"k": "matematik",
+"q": "Kenar uzunlukları 12 cm ve 10 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"44",
+"120",
+"22",
+"46",
+"42"
+],
+"a": 0,
+"x": "Dikdörtgenin çevresi = 2 × (12 + 10) = 44 cm."
+},
+{
+"id": "m235",
+"k": "matematik",
+"q": "Kenar uzunlukları 4 cm ve 3 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"9",
+"14",
+"16",
+"7",
+"12"
+],
+"a": 4,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 4 × 3 = 12 cm²."
+},
+{
+"id": "m236",
+"k": "matematik",
+"q": "Kenar uzunlukları 9 cm ve 3 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"36",
+"12",
+"24",
+"54",
+"27"
+],
+"a": 4,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 9 × 3 = 27 cm²."
+},
+{
+"id": "m237",
+"k": "matematik",
+"q": "Kenar uzunlukları 6 cm ve 11 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"32",
+"34",
+"17",
+"36",
+"66"
+],
+"a": 1,
+"x": "Dikdörtgenin çevresi = 2 × (6 + 11) = 34 cm."
+},
+{
+"id": "m238",
+"k": "matematik",
+"q": "Kenar uzunlukları 4 cm ve 5 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"18",
+"15",
+"9",
+"24",
+"20"
+],
+"a": 4,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 4 × 5 = 20 cm²."
+},
+{
+"id": "m239",
+"k": "matematik",
+"q": "Kenar uzunlukları 7 cm ve 5 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"12",
+"42",
+"30",
+"35",
+"24"
+],
+"a": 3,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 7 × 5 = 35 cm²."
+},
+{
+"id": "m240",
+"k": "matematik",
+"q": "Kenar uzunlukları 6 cm ve 3 cm olan dikdörtgenin çevresi kaç cm’dir?",
+"o": [
+"16",
+"9",
+"36",
+"20",
+"18"
+],
+"a": 4,
+"x": "Dikdörtgenin çevresi = 2 × (6 + 3) = 18 cm."
+},
+{
+"id": "m241",
+"k": "matematik",
+"q": "Kenar uzunlukları 6 cm ve 15 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"42",
+"96",
+"75",
+"21",
+"90"
+],
+"a": 4,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 6 × 15 = 90 cm²."
+},
+{
+"id": "m242",
+"k": "matematik",
+"q": "Kenar uzunlukları 8 cm ve 10 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"70",
+"80",
+"88",
+"36",
+"18"
+],
+"a": 1,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 8 × 10 = 80 cm²."
+},
+{
+"id": "m243",
+"k": "matematik",
+"q": "Kenar uzunlukları 7 cm ve 15 cm olan dikdörtgenin alanı kaç cm²’dir?",
+"o": [
+"44",
+"90",
+"112",
+"22",
+"105"
+],
+"a": 4,
+"x": "Dikdörtgenin alanı = uzun kenar × kısa kenar = 7 × 15 = 105 cm²."
+},
+{
+"id": "m244",
+"k": "matematik",
+"q": "3^3 · 3^1 işleminin sonucu kaçtır?",
+"o": [
+"81",
+"243",
+"12",
+"30",
+"27"
+],
+"a": 0,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 3^3 · 3^1 = 3^4 = 81."
+},
+{
+"id": "m245",
+"k": "matematik",
+"q": "3^2 · 3^3 işleminin sonucu kaçtır?",
+"o": [
+"36",
+"15",
+"81",
+"243",
+"729"
+],
+"a": 3,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 3^2 · 3^3 = 3^5 = 243."
+},
+{
+"id": "m246",
+"k": "matematik",
+"q": "2^2 · 2^3 işleminin sonucu kaçtır?",
+"o": [
+"12",
+"16",
+"64",
+"10",
+"32"
+],
+"a": 4,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 2^2 · 2^3 = 2^5 = 32."
+},
+{
+"id": "m247",
+"k": "matematik",
+"q": "3^4 · 3^1 işleminin sonucu kaçtır?",
+"o": [
+"243",
+"15",
+"729",
+"81",
+"84"
+],
+"a": 0,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 3^4 · 3^1 = 3^5 = 243."
+},
+{
+"id": "m248",
+"k": "matematik",
+"q": "3^3 · 3^2 işleminin sonucu kaçtır?",
+"o": [
+"36",
+"15",
+"81",
+"243",
+"729"
+],
+"a": 3,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 3^3 · 3^2 = 3^5 = 243."
+},
+{
+"id": "m249",
+"k": "matematik",
+"q": "2^3 · 2^3 işleminin sonucu kaçtır?",
+"o": [
+"128",
+"12",
+"32",
+"512",
+"64"
+],
+"a": 4,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 2^3 · 2^3 = 2^6 = 64."
+},
+{
+"id": "m250",
+"k": "matematik",
+"q": "3^2 · 3^2 işleminin sonucu kaçtır?",
+"o": [
+"18",
+"12",
+"81",
+"27",
+"243"
+],
+"a": 2,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 3^2 · 3^2 = 3^4 = 81."
+},
+{
+"id": "m251",
+"k": "matematik",
+"q": "2^4 · 2^2 işleminin sonucu kaçtır?",
+"o": [
+"256",
+"12",
+"128",
+"32",
+"64"
+],
+"a": 4,
+"x": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 2^4 · 2^2 = 2^6 = 64."
+},
+{
+"id": "m252",
+"k": "matematik",
+"q": "3 kişi tek sıra hâlinde kaç farklı şekilde dizilebilir?",
+"o": [
+"8",
+"6",
+"3",
+"9",
+"12"
+],
+"a": 1,
+"x": "3 kişinin sıralanma sayısı 3! = 6."
+},
+{
+"id": "m253",
+"k": "matematik",
+"q": "5 kişi tek sıra hâlinde kaç farklı şekilde dizilebilir?",
+"o": [
+"120",
+"60",
+"20",
+"25",
+"240"
+],
+"a": 0,
+"x": "5 kişinin sıralanma sayısı 5! = 120."
+},
+{
+"id": "m254",
+"k": "matematik",
+"q": "6 kişi tek sıra hâlinde kaç farklı şekilde dizilebilir?",
+"o": [
+"360",
+"30",
+"36",
+"720",
+"1.440"
+],
+"a": 3,
+"x": "6 kişinin sıralanma sayısı 6! = 720."
+},
+{
+"id": "m255",
+"k": "matematik",
+"q": "Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır?",
+"o": [
+"2/3",
+"5/6",
+"1/3",
+"1/2",
+"1/6"
+],
+"a": 3,
+"x": "Zardaki asal sayılar 2, 3 ve 5’tir; 3/6 = 1/2."
+},
+{
+"id": "m256",
+"k": "matematik",
+"q": "Bir zar atıldığında üst yüze 4’ten büyük bir sayı gelme olasılığı kaçtır?",
+"o": [
+"1/2",
+"2/3",
+"1/3",
+"5/6",
+"1/6"
+],
+"a": 2,
+"x": "4’ten büyük sayılar 5 ve 6’dır; 2/6 = 1/3."
+},
+{
+"id": "m257",
+"k": "matematik",
+"q": "Hilesiz bir para iki kez atıldığında ikisinin de yazı gelme olasılığı kaçtır?",
+"o": [
+"1/3",
+"3/4",
+"1/4",
+"1/8",
+"1/2"
+],
+"a": 2,
+"x": "Her atış 1/2; iki atış için 1/2 × 1/2 = 1/4."
+},
+{
+"id": "m258",
+"k": "matematik",
+"q": "İçinde 3 kırmızı ve 5 mavi top bulunan bir torbadan rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+"o": [
+"1/3",
+"5/8",
+"1/2",
+"3/5",
+"3/8"
+],
+"a": 4,
+"x": "Toplam 8 top var, 3’ü kırmızı; olasılık 3/8."
+},
+{
+"id": "m259",
+"k": "matematik",
+"q": "Bir zar atıldığında üst yüze çift sayı gelme olasılığı kaçtır?",
+"o": [
+"1/6",
+"2/3",
+"1/2",
+"1/4",
+"1/3"
+],
+"a": 2,
+"x": "Çift sayılar 2, 4 ve 6’dır; 3/6 = 1/2."
+},
+{
+"id": "m260",
+"k": "matematik",
+"q": "İçinde 4 beyaz ve 6 siyah bilye bulunan bir torbadan rastgele çekilen bilyenin siyah olma olasılığı kaçtır?",
+"o": [
+"2/3",
+"3/5",
+"1/2",
+"2/5",
+"4/5"
+],
+"a": 1,
+"x": "Toplam 10 bilye var, 6’sı siyah; 6/10 = 3/5."
+},
+{
+"id": "m261",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 36’dır. 6 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"48",
+"42",
+"54",
+"72",
+"47"
+],
+"a": 0,
+"x": "Her kardeş 6 yaş büyür; toplam 2 × 6 = 12 artar: 36 + 12 = 48."
+},
+{
+"id": "m262",
+"k": "matematik",
+"q": "3 kardeşin bugünkü yaşları toplamı 40’tır. 3 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"48",
+"49",
+"52",
+"80",
+"43"
+],
+"a": 1,
+"x": "Her kardeş 3 yaş büyür; toplam 3 × 3 = 9 artar: 40 + 9 = 49."
+},
+{
+"id": "m263",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 44’tür. 5 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"59",
+"54",
+"49",
+"88",
+"53"
+],
+"a": 1,
+"x": "Her kardeş 5 yaş büyür; toplam 2 × 5 = 10 artar: 44 + 10 = 54."
+},
+{
+"id": "m264",
+"k": "matematik",
+"q": "3 kardeşin bugünkü yaşları toplamı 56’dır. 3 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"65",
+"68",
+"64",
+"59",
+"112"
+],
+"a": 0,
+"x": "Her kardeş 3 yaş büyür; toplam 3 × 3 = 9 artar: 56 + 9 = 65."
+},
+{
+"id": "m265",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 50’dir. 5 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"100",
+"60",
+"65",
+"59",
+"55"
+],
+"a": 1,
+"x": "Her kardeş 5 yaş büyür; toplam 2 × 5 = 10 artar: 50 + 10 = 60."
+},
+{
+"id": "m266",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 30’dur. 5 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"45",
+"35",
+"60",
+"40",
+"39"
+],
+"a": 3,
+"x": "Her kardeş 5 yaş büyür; toplam 2 × 5 = 10 artar: 30 + 10 = 40."
+},
+{
+"id": "m267",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 56’dır. 4 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"112",
+"64",
+"68",
+"63",
+"60"
+],
+"a": 1,
+"x": "Her kardeş 4 yaş büyür; toplam 2 × 4 = 8 artar: 56 + 8 = 64."
+},
+{
+"id": "m268",
+"k": "matematik",
+"q": "3 kardeşin bugünkü yaşları toplamı 40’tır. 5 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"45",
+"55",
+"80",
+"60",
+"54"
+],
+"a": 1,
+"x": "Her kardeş 5 yaş büyür; toplam 3 × 5 = 15 artar: 40 + 15 = 55."
+},
+{
+"id": "m269",
+"k": "matematik",
+"q": "3 kardeşin bugünkü yaşları toplamı 56’dır. 5 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"70",
+"61",
+"76",
+"112",
+"71"
+],
+"a": 4,
+"x": "Her kardeş 5 yaş büyür; toplam 3 × 5 = 15 artar: 56 + 15 = 71."
+},
+{
+"id": "m270",
+"k": "matematik",
+"q": "2 kardeşin bugünkü yaşları toplamı 30’dur. 6 yıl sonra yaşları toplamı kaç olur?",
+"o": [
+"60",
+"48",
+"42",
+"41",
+"36"
+],
+"a": 2,
+"x": "Her kardeş 6 yaş büyür; toplam 2 × 6 = 12 artar: 30 + 12 = 42."
+},
+{
+"id": "m271",
+"k": "matematik",
+"q": "246 sayısının rakamları toplamı kaçtır?",
+"o": [
+"11",
+"12",
+"14",
+"13",
+"15"
+],
+"a": 1,
+"x": "2 + 4 + 6 = 12."
+},
+{
+"id": "m272",
+"k": "matematik",
+"q": "135 sayısının rakamları toplamı kaçtır?",
+"o": [
+"9",
+"11",
+"12",
+"10",
+"8"
+],
+"a": 0,
+"x": "1 + 3 + 5 = 9."
+},
+{
+"id": "m273",
+"k": "matematik",
+"q": "357 sayısının rakamları toplamı kaçtır?",
+"o": [
+"18",
+"15",
+"14",
+"17",
+"16"
+],
+"a": 1,
+"x": "3 + 5 + 7 = 15."
+},
+{
+"id": "m274",
+"k": "matematik",
+"q": "345 sayısının rakamları toplamı kaçtır?",
+"o": [
+"14",
+"12",
+"15",
+"13",
+"11"
+],
+"a": 1,
+"x": "3 + 4 + 5 = 12."
+},
+{
+"id": "m275",
+"k": "matematik",
+"q": "579 sayısının rakamları toplamı kaçtır?",
+"o": [
+"23",
+"24",
+"20",
+"22",
+"21"
+],
+"a": 4,
+"x": "5 + 7 + 9 = 21."
+},
+{
+"id": "m276",
+"k": "matematik",
+"q": "123 sayısının rakamları toplamı kaçtır?",
+"o": [
+"5",
+"9",
+"7",
+"8",
+"6"
+],
+"a": 4,
+"x": "1 + 2 + 3 = 6."
+},
+{
+"id": "m277",
+"k": "matematik",
+"q": "456 sayısının rakamları toplamı kaçtır?",
+"o": [
+"15",
+"18",
+"17",
+"14",
+"16"
+],
+"a": 0,
+"x": "4 + 5 + 6 = 15."
+},
+{
+"id": "m278",
+"k": "matematik",
+"q": "468 sayısının rakamları toplamı kaçtır?",
+"o": [
+"19",
+"21",
+"17",
+"20",
+"18"
+],
+"a": 4,
+"x": "4 + 6 + 8 = 18."
+},
+{
+"id": "c090",
+"k": "cografya",
+"q": "Van Gölü’nün suyu hangi özelliğiyle bilinir?",
+"o": [
+"Kükürtlüdür",
+"Sodalıdır",
+"Tatlı sudur",
+"Donmaz ve ılıktır",
+"Acı ve tuzlu değildir"
+],
+"a": 1,
+"x": "Van Gölü kapalı havzada yer alır ve suyu sodalıdır; bu nedenle canlı çeşitliliği azdır."
+},
+{
+"id": "c091",
+"k": "cografya",
+"q": "Yeşilırmak’ın taşıdığı alüvyonlarla oluşan delta ovası hangisidir?",
+"o": [
+"Menemen Ovası",
+"Silifke Ovası",
+"Çarşamba Ovası",
+"Söke Ovası",
+"Bafra Ovası"
+],
+"a": 2,
+"x": "Çarşamba Ovası Yeşilırmak’ın; Bafra Ovası ise Kızılırmak’ın oluşturduğu delta ovasıdır."
+},
+{
+"id": "c092",
+"k": "cografya",
+"q": "Büyük Menderes Nehri’nin denize döküldüğü yerde oluşan ova hangisidir?",
+"o": [
+"Çarşamba Ovası",
+"Menemen Ovası",
+"Söke Ovası",
+"Bafra Ovası",
+"Silifke Ovası"
+],
+"a": 2,
+"x": "Büyük Menderes’in taşıdığı alüvyonlar Söke Ovası’nı oluşturmuştur."
+},
+{
+"id": "c093",
+"k": "cografya",
+"q": "Gediz Nehri’nin oluşturduğu delta ovası hangisidir?",
+"o": [
+"Söke Ovası",
+"Menemen Ovası",
+"Bafra Ovası",
+"Çarşamba Ovası",
+"Silifke Ovası"
+],
+"a": 1,
+"x": "Gediz Nehri’nin denize döküldüğü yerde Menemen Ovası oluşmuştur."
+},
+{
+"id": "c094",
+"k": "cografya",
+"q": "Göksu Nehri’nin oluşturduğu delta ovası hangisidir?",
+"o": [
+"Silifke Ovası",
+"Söke Ovası",
+"Menemen Ovası",
+"Çarşamba Ovası",
+"Bafra Ovası"
+],
+"a": 0,
+"x": "Göksu Nehri Mersin’in Silifke ilçesinde Akdeniz’e dökülür ve Silifke Ovası’nı oluşturur."
+},
+{
+"id": "c095",
+"k": "cografya",
+"q": "Türkiye’nin en büyük delta ovası hangisidir?",
+"o": [
+"Çarşamba Ovası",
+"Çukurova",
+"Bafra Ovası",
+"Menemen Ovası",
+"Söke Ovası"
+],
+"a": 1,
+"x": "Seyhan ve Ceyhan nehirlerinin oluşturduğu Çukurova, Türkiye’nin en büyük delta ovasıdır."
+},
+{
+"id": "c096",
+"k": "cografya",
+"q": "Kuzeybatıdan esen soğuk rüzgâra ne ad verilir?",
+"o": [
+"Karayel",
+"Lodos",
+"Keşişleme",
+"Poyraz",
+"Kıble"
+],
+"a": 0,
+"x": "Kuzeybatıdan esen rüzgâr karayel, kuzeydoğudan esen poyraz, güneybatıdan esen lodostur."
+},
+{
+"id": "c097",
+"k": "cografya",
+"q": "Güneydoğudan esen rüzgâra ne ad verilir?",
+"o": [
+"Yıldız",
+"Keşişleme",
+"Lodos",
+"Karayel",
+"Poyraz"
+],
+"a": 1,
+"x": "Güneydoğudan esen rüzgâra keşişleme denir."
+},
+{
+"id": "c098",
+"k": "cografya",
+"q": "Soma ilçesi hangi madenin çıkarılmasıyla bilinir?",
+"o": [
+"Linyit",
+"Bakır",
+"Bor",
+"Krom",
+"Demir"
+],
+"a": 0,
+"x": "Manisa’nın Soma ilçesi Türkiye’nin önemli linyit havzalarındandır."
+},
+{
+"id": "c099",
+"k": "cografya",
+"q": "Sivas’ın Divriği ilçesi hangi maden yataklarıyla bilinir?",
+"o": [
+"Krom",
+"Bor",
+"Demir",
+"Boksit",
+"Linyit"
+],
+"a": 2,
+"x": "Divriği, Türkiye’nin önemli demir yataklarından biridir; Karabük demir-çelik fabrikasına cevher sağlar."
+},
+{
+"id": "c100",
+"k": "cografya",
+"q": "Artvin’deki Murgul hangi madenin çıkarıldığı yerdir?",
+"o": [
+"Krom",
+"Bor",
+"Demir",
+"Bakır",
+"Linyit"
+],
+"a": 3,
+"x": "Murgul (Artvin) ve Ergani (Diyarbakır) Türkiye’nin bilinen bakır yataklarıdır."
+},
+{
+"id": "c101",
+"k": "cografya",
+"q": "Alüminyum üretiminde kullanılan boksit madeni ve tesisiyle bilinen Seydişehir hangi ildedir?",
+"o": [
+"Eskişehir",
+"Manisa",
+"Elazığ",
+"Konya",
+"Zonguldak"
+],
+"a": 3,
+"x": "Seydişehir Konya’ya bağlıdır; Türkiye’nin alüminyum tesisi burada kurulmuştur."
+},
+{
+"id": "c102",
+"k": "cografya",
+"q": "Türkiye’nin ilk nükleer santrali olan Akkuyu Nükleer Santrali hangi ildedir?",
+"o": [
+"Sinop",
+"İzmir",
+"Mersin",
+"Muğla",
+"Antalya"
+],
+"a": 2,
+"x": "Akkuyu Nükleer Santrali Mersin’in Gülnar ilçesindedir."
+},
+{
+"id": "c103",
+"k": "cografya",
+"q": "Hamsi avcılığının en yoğun yapıldığı deniz hangisidir?",
+"o": [
+"Karadeniz",
+"Marmara Denizi",
+"Akdeniz",
+"Ege Denizi",
+"Van Gölü"
+],
+"a": 0,
+"x": "Hamsi, Karadeniz’de en çok avlanan balık türüdür."
+},
+{
+"id": "c104",
+"k": "cografya",
+"q": "Ankara keçisi (tiftik keçisi) yetiştiriciliği en çok hangi bölgemizde yapılır?",
+"o": [
+"Marmara",
+"Ege",
+"İç Anadolu",
+"Akdeniz",
+"Karadeniz"
+],
+"a": 2,
+"x": "Tiftik keçisi yetiştiriciliği başta Ankara olmak üzere İç Anadolu’da yaygındır."
+},
+{
+"id": "c105",
+"k": "cografya",
+"q": "Büyükbaş hayvancılığın yaygın olduğu ve volkanik lav platosu olan yer hangisidir?",
+"o": [
+"Cihanbeyli Platosu",
+"Haymana Platosu",
+"Obruk Platosu",
+"Bozok Platosu",
+"Erzurum-Kars Platosu"
+],
+"a": 4,
+"x": "Erzurum-Kars Platosu lav örtüleriyle oluşmuştur; yaz yağışlarıyla gür çayırlar yetişir ve büyükbaş hayvancılık yaygındır."
+},
+{
+"id": "c106",
+"k": "cografya",
+"q": "Kırmızı mercimek üretiminin en fazla yapıldığı bölgemiz hangisidir?",
+"o": [
+"Marmara",
+"Karadeniz",
+"Ege",
+"Akdeniz",
+"Güneydoğu Anadolu"
+],
+"a": 4,
+"x": "Kırmızı mercimek üretimi başta Şanlıurfa ve Diyarbakır olmak üzere Güneydoğu Anadolu’da yoğunlaşır."
+},
+{
+"id": "c107",
+"k": "cografya",
+"q": "Pamuk üretiminin en fazla yapıldığı ilimiz hangisidir?",
+"o": [
+"Rize",
+"Konya",
+"Malatya",
+"Ordu",
+"Şanlıurfa"
+],
+"a": 4,
+"x": "GAP sulamalarıyla Harran Ovası’nın bulunduğu Şanlıurfa, pamuk üretiminde ilk sıradadır."
+},
+{
+"id": "t100",
+"k": "tarih",
+"q": "Ankara hangi tarihte başkent ilan edilmiştir?",
+"o": [
+"3 Mart 1924",
+"13 Ekim 1923",
+"29 Ekim 1923",
+"23 Nisan 1920",
+"1 Kasım 1922"
+],
+"a": 1,
+"x": "Ankara, 13 Ekim 1923’te kabul edilen kanunla Türkiye’nin başkenti oldu."
+},
+{
+"id": "t101",
+"k": "tarih",
+"q": "Halifelik hangi tarihte kaldırılmıştır?",
+"o": [
+"3 Mart 1924",
+"24 Temmuz 1923",
+"13 Ekim 1923",
+"1 Kasım 1922",
+"29 Ekim 1923"
+],
+"a": 0,
+"x": "Halifelik 3 Mart 1924’te kaldırıldı; aynı gün Tevhid-i Tedrisat Kanunu da kabul edildi."
+},
+{
+"id": "t102",
+"k": "tarih",
+"q": "Şapka Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1931",
+"1928",
+"1923",
+"1934",
+"1925"
+],
+"a": 4,
+"x": "Şapka Kanunu 1925’te kabul edildi."
+},
+{
+"id": "t103",
+"k": "tarih",
+"q": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1934",
+"1923",
+"1928",
+"1924",
+"1926"
+],
+"a": 4,
+"x": "Türk Medeni Kanunu 17 Şubat 1926’da kabul edildi."
+},
+{
+"id": "t104",
+"k": "tarih",
+"q": "Türk kadınına belediye seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1926",
+"1946",
+"1933",
+"1934",
+"1930"
+],
+"a": 4,
+"x": "Kadınlara belediye seçimlerinde 1930’da, muhtarlık seçimlerinde 1933’te, milletvekilliği seçimlerinde 1934’te seçme ve seçilme hakkı tanındı."
+},
+{
+"id": "t105",
+"k": "tarih",
+"q": "Türk kadınına muhtarlık seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1946",
+"1933",
+"1934",
+"1930",
+"1926"
+],
+"a": 1,
+"x": "Muhtarlık seçimlerinde kadınlara seçme ve seçilme hakkı 1933’te verildi."
+},
+{
+"id": "t106",
+"k": "tarih",
+"q": "Türk Tarih Kurumu (Türk Tarihi Tetkik Cemiyeti) hangi yıl kurulmuştur?",
+"o": [
+"1925",
+"1932",
+"1931",
+"1934",
+"1928"
+],
+"a": 2,
+"x": "Türk Tarihi Tetkik Cemiyeti 1931’de kuruldu; Türk Dil Kurumu ise 1932’de kuruldu."
+},
+{
+"id": "t107",
+"k": "tarih",
+"q": "Mustafa Kemal Atatürk hangi tarihte vefat etmiştir?",
+"o": [
+"10 Kasım 1937",
+"10 Kasım 1938",
+"19 Mayıs 1938",
+"30 Ağustos 1938",
+"29 Ekim 1938"
+],
+"a": 1,
+"x": "Atatürk 10 Kasım 1938’de İstanbul’da Dolmabahçe Sarayı’nda vefat etti."
+},
+{
+"id": "t108",
+"k": "tarih",
+"q": "Kurtuluş Savaşı’nda Doğu Cephesi’nin komutanı kimdir?",
+"o": [
+"Fevzi Çakmak",
+"İsmet İnönü",
+"Ali Fuat Cebesoy",
+"Kâzım Karabekir",
+"Refet Bele"
+],
+"a": 3,
+"x": "Doğu Cephesi’nde Ermenilere karşı mücadeleyi Kâzım Karabekir yönetti; savaş Gümrü Antlaşması ile sona erdi."
+},
+{
+"id": "t109",
+"k": "tarih",
+"q": "Güney Cephesi’ndeki direnişleri nedeniyle Antep’e hangi unvan verilmiştir?",
+"o": [
+"Mert",
+"Kahraman",
+"Yiğit",
+"Şanlı",
+"Gazi"
+],
+"a": 4,
+"x": "Antep’e “Gazi”, Maraş’a “Kahraman”, Urfa’ya “Şanlı” unvanı verildi."
+},
+{
+"id": "t110",
+"k": "tarih",
+"q": "Büyük Taarruz hangi tarihte başlamıştır?",
+"o": [
+"11 Ekim 1922",
+"23 Ağustos 1921",
+"9 Eylül 1922",
+"30 Ağustos 1922",
+"26 Ağustos 1922"
+],
+"a": 4,
+"x": "Büyük Taarruz 26 Ağustos 1922’de başladı; 30 Ağustos’ta Başkomutanlık Meydan Muharebesi kazanıldı."
+},
+{
+"id": "t111",
+"k": "tarih",
+"q": "İzmir düşman işgalinden hangi tarihte kurtarılmıştır?",
+"o": [
+"30 Ağustos 1922",
+"26 Ağustos 1922",
+"11 Ekim 1922",
+"9 Eylül 1922",
+"15 Mayıs 1919"
+],
+"a": 3,
+"x": "Türk ordusu 9 Eylül 1922’de İzmir’e girdi."
+},
+{
+"id": "t112",
+"k": "tarih",
+"q": "Lozan Konferansı’nda Türk heyetine kim başkanlık etmiştir?",
+"o": [
+"Kâzım Karabekir",
+"Fevzi Paşa",
+"Ali Fuat Paşa",
+"Rauf Bey",
+"İsmet Paşa"
+],
+"a": 4,
+"x": "Lozan’da Türk heyetinin başkanı İsmet Paşa (İnönü) idi."
+},
+{
+"id": "t113",
+"k": "tarih",
+"q": "Mudanya Ateşkes görüşmelerinde TBMM’yi kim temsil etmiştir?",
+"o": [
+"Fevzi Paşa",
+"Kâzım Karabekir",
+"İsmet Paşa",
+"Rauf Bey",
+"Refet Paşa"
+],
+"a": 2,
+"x": "Mudanya görüşmelerinde TBMM Hükümeti’ni Batı Cephesi Komutanı İsmet Paşa temsil etti."
+},
+{
+"id": "t114",
+"k": "tarih",
+"q": "Erzurum Kongresi hangi tarihte toplanmıştır?",
+"o": [
+"4 Eylül 1919",
+"28 Ocak 1920",
+"19 Mayıs 1919",
+"22 Haziran 1919",
+"23 Temmuz 1919"
+],
+"a": 4,
+"x": "Erzurum Kongresi 23 Temmuz 1919’da toplandı; Sivas Kongresi 4 Eylül 1919’da başladı."
+},
+{
+"id": "t115",
+"k": "tarih",
+"q": "Sivas Kongresi hangi tarihte toplanmıştır?",
+"o": [
+"4 Eylül 1919",
+"23 Nisan 1920",
+"19 Mayıs 1919",
+"23 Temmuz 1919",
+"22 Haziran 1919"
+],
+"a": 0,
+"x": "Sivas Kongresi 4 Eylül 1919’da toplandı."
+},
+{
+"id": "t116",
+"k": "tarih",
+"q": "Amasya Genelgesi hangi tarihte yayımlanmıştır?",
+"o": [
+"4 Eylül 1919",
+"28 Mayıs 1919",
+"23 Temmuz 1919",
+"22 Haziran 1919",
+"19 Mayıs 1919"
+],
+"a": 3,
+"x": "Amasya Genelgesi 22 Haziran 1919’da yayımlandı."
+},
+{
+"id": "t117",
+"k": "tarih",
+"q": "Türkiye’de ilk çok partili genel seçim hangi yıl yapılmıştır?",
+"o": [
+"1930",
+"1950",
+"1946",
+"1923",
+"1960"
+],
+"a": 2,
+"x": "İlk çok partili genel seçim 1946’da yapıldı; 1950 seçimlerinde ise iktidar değişti."
+},
+{
+"id": "t118",
+"k": "tarih",
+"q": "Türkiye NATO’ya hangi yıl üye olmuştur?",
+"o": [
+"1945",
+"1955",
+"1952",
+"1949",
+"1960"
+],
+"a": 2,
+"x": "Türkiye 1952’de NATO’ya katıldı."
+},
+{
+"id": "t119",
+"k": "tarih",
+"q": "Kıbrıs Barış Harekâtı hangi yıl yapılmıştır?",
+"o": [
+"1980",
+"1974",
+"1964",
+"1971",
+"1983"
+],
+"a": 1,
+"x": "Kıbrıs Barış Harekâtı 1974’te gerçekleştirildi."
+},
+{
+"id": "t120",
+"k": "tarih",
+"q": "İstanbul Boğazı’nda Rumeli Hisarı’nı yaptıran padişah kimdir?",
+"o": [
+"Yavuz Sultan Selim",
+"Yıldırım Bayezid",
+"II. Mehmet (Fatih Sultan Mehmet)",
+"II. Murat",
+"Kanuni Sultan Süleyman"
+],
+"a": 2,
+"x": "Rumeli Hisarı (Boğazkesen) İstanbul’un fethinden önce Fatih Sultan Mehmet tarafından yaptırıldı; Anadolu Hisarı’nı Yıldırım Bayezid yaptırdı."
+},
+{
+"id": "t121",
+"k": "tarih",
+"q": "Anadolu Hisarı’nı yaptıran Osmanlı padişahı kimdir?",
+"o": [
+"I. Murat",
+"Fatih Sultan Mehmet",
+"Orhan Bey",
+"II. Murat",
+"Yıldırım Bayezid"
+],
+"a": 4,
+"x": "Anadolu Hisarı (Güzelcehisar) Yıldırım Bayezid döneminde yaptırıldı."
+},
+{
+"id": "t122",
+"k": "tarih",
+"q": "Lale Devri hangi padişah döneminde yaşanmıştır?",
+"o": [
+"IV. Murat",
+"I. Abdülhamid",
+"II. Mahmut",
+"III. Ahmet",
+"III. Selim"
+],
+"a": 3,
+"x": "Lale Devri (1718–1730) III. Ahmet ve sadrazam Nevşehirli Damat İbrahim Paşa dönemidir."
+},
+{
+"id": "t123",
+"k": "tarih",
+"q": "Lale Devri’ni sona erdiren isyan hangisidir?",
+"o": [
+"Kabakçı Mustafa İsyanı",
+"31 Mart Olayı",
+"Vaka-i Hayriye",
+"Patrona Halil İsyanı",
+"Celali İsyanları"
+],
+"a": 3,
+"x": "1730’daki Patrona Halil İsyanı ile Lale Devri sona erdi."
+},
+{
+"id": "t124",
+"k": "tarih",
+"q": "Türkiye İş Bankası hangi yıl kurulmuştur?",
+"o": [
+"1926",
+"1920",
+"1924",
+"1933",
+"1930"
+],
+"a": 2,
+"x": "Türkiye İş Bankası 1924’te kuruldu."
+},
+{
+"id": "v081",
+"k": "vatandaslik",
+"q": "Yüksek Seçim Kurulu kaç asıl ve kaç yedek üyeden oluşur?",
+"o": [
+"5 asıl, 2 yedek",
+"9 asıl, 3 yedek",
+"7 asıl, 7 yedek",
+"11 asıl, 4 yedek",
+"7 asıl, 4 yedek"
+],
+"a": 4,
+"x": "Anayasa’nın 79. maddesine göre YSK yedi asıl ve dört yedek üyeden oluşur."
+},
+{
+"id": "v082",
+"k": "vatandaslik",
+"q": "Anayasa Mahkemesinin 15 üyesinden kaçını TBMM seçer?",
+"o": [
+"4",
+"5",
+"7",
+"12",
+"3"
+],
+"a": 4,
+"x": "Anayasa Mahkemesinin 3 üyesini TBMM, 12 üyesini Cumhurbaşkanı seçer."
+},
+{
+"id": "v083",
+"k": "vatandaslik",
+"q": "Vatan hizmeti Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Siyasi haklar ve ödevler",
+"Yürütme",
+"Kişinin hakları ve ödevleri",
+"Sosyal ve ekonomik haklar",
+"Yargı"
+],
+"a": 0,
+"x": "Anayasa’nın 72. maddesine göre vatan hizmeti her Türk’ün hakkı ve ödevidir; siyasi haklar ve ödevler bölümündedir."
 }
 ]
 }

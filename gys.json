@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-26",
 "not": "GYS ortak konular için özgün sorular; ÖSYM veya kurum sınav sorusu değildir. Mevzuat sorularının altında dayanak maddesi yazar.",
 "items": [
 {
@@ -4313,6 +4313,398 @@
 ],
 "a": 1,
 "x": "Atasözü değersiz görünen şeylerin bir gün gerekebileceğini öğütler."
+},
+{
+"id": "k041",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre hizmet süresi 1 yıldan 10 yıla kadar (10 yıl dâhil) olan memura yılda kaç gün yıllık izin verilir?",
+"o": [
+"25",
+"10",
+"30",
+"15",
+"20"
+],
+"a": 4,
+"x": "Hizmet süresi 1–10 yıl (10 yıl dâhil) olanlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir. (Dayanak: 657 md.102)"
+},
+{
+"id": "k042",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurun eşinin, çocuğunun, kendisinin veya eşinin ana, baba ya da kardeşinin ölümü hâlinde kaç gün mazeret izni verilir?",
+"o": [
+"5",
+"3",
+"10",
+"15",
+"7"
+],
+"a": 4,
+"x": "Bu yakınlardan birinin ölümü hâlinde memura 7 gün mazeret izni verilir. (Dayanak: 657 md.104)"
+},
+{
+"id": "k043",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre bakmakla yükümlü olduğu ağır hasta yakınına refakat eden memura ilk etapta en fazla ne kadar aylıklı refakat izni verilebilir?",
+"o": [
+"1 ay",
+"1 yıl",
+"2 ay",
+"6 ay",
+"3 ay"
+],
+"a": 4,
+"x": "Refakat izni 3 aya kadar verilir; gerekli hâllerde bu süre bir katına kadar uzatılabilir. (Dayanak: 657 md.105)"
+},
+{
+"id": "k044",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre göreve özürsüz olarak bir veya iki gün gelmemek hangi disiplin cezasını gerektirir?",
+"o": [
+"Kademe ilerlemesinin durdurulması",
+"Devlet memurluğundan çıkarma",
+"Aylıktan kesme",
+"Kınama",
+"Uyarma"
+],
+"a": 2,
+"x": "Göreve özürsüz olarak bir veya iki gün gelmemek aylıktan kesme cezasını gerektirir. (Dayanak: 657 md.125)"
+},
+{
+"id": "k045",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre özürsüz veya izinsiz olarak göreve kesintisiz 3–9 gün gelmemek hangi disiplin cezasını gerektirir?",
+"o": [
+"Kademe ilerlemesinin durdurulması",
+"Aylıktan kesme",
+"Kınama",
+"Devlet memurluğundan çıkarma",
+"Uyarma"
+],
+"a": 0,
+"x": "Göreve kesintisiz 3–9 gün özürsüz veya izinsiz gelmemek kademe ilerlemesinin durdurulması cezasını gerektirir. (Dayanak: 657 md.125)"
+},
+{
+"id": "k046",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre bir yıl içinde özürsüz olarak toplam kaç gün göreve gelmeyen memur devlet memurluğundan çıkarılır?",
+"o": [
+"30",
+"10",
+"15",
+"20",
+"45"
+],
+"a": 3,
+"x": "Özürsüz olarak bir yılda toplam 20 gün göreve gelmemek devlet memurluğundan çıkarma cezasını gerektirir. (Dayanak: 657 md.125)"
+},
+{
+"id": "k047",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurlara bulundukları derecede kural olarak ne sıklıkla kademe ilerlemesi verilir?",
+"o": [
+"İki yılda bir kademe",
+"Üç yılda bir kademe",
+"Beş yılda bir kademe",
+"Her yıl bir kademe",
+"Her ay bir kademe"
+],
+"a": 3,
+"x": "Memurlara, bulundukları derecede her yıl bir kademe ilerlemesi verilir; derece yükselmesi için kademe ve kadro şartları aranır. (Dayanak: 657 md.64)"
+},
+{
+"id": "i051",
+"k": "inkilap",
+"q": "Ankara hangi tarihte başkent ilan edilmiştir?",
+"o": [
+"3 Mart 1924",
+"13 Ekim 1923",
+"29 Ekim 1923",
+"23 Nisan 1920",
+"1 Kasım 1922"
+],
+"a": 1,
+"x": "Ankara, 13 Ekim 1923’te kabul edilen kanunla Türkiye’nin başkenti oldu."
+},
+{
+"id": "i052",
+"k": "inkilap",
+"q": "Halifelik hangi tarihte kaldırılmıştır?",
+"o": [
+"3 Mart 1924",
+"24 Temmuz 1923",
+"13 Ekim 1923",
+"1 Kasım 1922",
+"29 Ekim 1923"
+],
+"a": 0,
+"x": "Halifelik 3 Mart 1924’te kaldırıldı; aynı gün Tevhid-i Tedrisat Kanunu da kabul edildi."
+},
+{
+"id": "i053",
+"k": "inkilap",
+"q": "Şapka Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1931",
+"1928",
+"1923",
+"1934",
+"1925"
+],
+"a": 4,
+"x": "Şapka Kanunu 1925’te kabul edildi."
+},
+{
+"id": "i054",
+"k": "inkilap",
+"q": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
+"o": [
+"1934",
+"1923",
+"1928",
+"1924",
+"1926"
+],
+"a": 4,
+"x": "Türk Medeni Kanunu 17 Şubat 1926’da kabul edildi."
+},
+{
+"id": "i055",
+"k": "inkilap",
+"q": "Türk kadınına belediye seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1926",
+"1946",
+"1933",
+"1934",
+"1930"
+],
+"a": 4,
+"x": "Kadınlara belediye seçimlerinde 1930’da, muhtarlık seçimlerinde 1933’te, milletvekilliği seçimlerinde 1934’te seçme ve seçilme hakkı tanındı."
+},
+{
+"id": "i056",
+"k": "inkilap",
+"q": "Türk kadınına muhtarlık seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+"o": [
+"1946",
+"1933",
+"1934",
+"1930",
+"1926"
+],
+"a": 1,
+"x": "Muhtarlık seçimlerinde kadınlara seçme ve seçilme hakkı 1933’te verildi."
+},
+{
+"id": "i057",
+"k": "inkilap",
+"q": "Türk Tarih Kurumu (Türk Tarihi Tetkik Cemiyeti) hangi yıl kurulmuştur?",
+"o": [
+"1925",
+"1932",
+"1931",
+"1934",
+"1928"
+],
+"a": 2,
+"x": "Türk Tarihi Tetkik Cemiyeti 1931’de kuruldu; Türk Dil Kurumu ise 1932’de kuruldu."
+},
+{
+"id": "i058",
+"k": "inkilap",
+"q": "Mustafa Kemal Atatürk hangi tarihte vefat etmiştir?",
+"o": [
+"10 Kasım 1937",
+"10 Kasım 1938",
+"19 Mayıs 1938",
+"30 Ağustos 1938",
+"29 Ekim 1938"
+],
+"a": 1,
+"x": "Atatürk 10 Kasım 1938’de İstanbul’da Dolmabahçe Sarayı’nda vefat etti."
+},
+{
+"id": "i059",
+"k": "inkilap",
+"q": "Kurtuluş Savaşı’nda Doğu Cephesi’nin komutanı kimdir?",
+"o": [
+"Fevzi Çakmak",
+"İsmet İnönü",
+"Ali Fuat Cebesoy",
+"Kâzım Karabekir",
+"Refet Bele"
+],
+"a": 3,
+"x": "Doğu Cephesi’nde Ermenilere karşı mücadeleyi Kâzım Karabekir yönetti; savaş Gümrü Antlaşması ile sona erdi."
+},
+{
+"id": "i060",
+"k": "inkilap",
+"q": "Güney Cephesi’ndeki direnişleri nedeniyle Antep’e hangi unvan verilmiştir?",
+"o": [
+"Mert",
+"Kahraman",
+"Yiğit",
+"Şanlı",
+"Gazi"
+],
+"a": 4,
+"x": "Antep’e “Gazi”, Maraş’a “Kahraman”, Urfa’ya “Şanlı” unvanı verildi."
+},
+{
+"id": "i061",
+"k": "inkilap",
+"q": "Büyük Taarruz hangi tarihte başlamıştır?",
+"o": [
+"11 Ekim 1922",
+"23 Ağustos 1921",
+"9 Eylül 1922",
+"30 Ağustos 1922",
+"26 Ağustos 1922"
+],
+"a": 4,
+"x": "Büyük Taarruz 26 Ağustos 1922’de başladı; 30 Ağustos’ta Başkomutanlık Meydan Muharebesi kazanıldı."
+},
+{
+"id": "i062",
+"k": "inkilap",
+"q": "İzmir düşman işgalinden hangi tarihte kurtarılmıştır?",
+"o": [
+"30 Ağustos 1922",
+"26 Ağustos 1922",
+"11 Ekim 1922",
+"9 Eylül 1922",
+"15 Mayıs 1919"
+],
+"a": 3,
+"x": "Türk ordusu 9 Eylül 1922’de İzmir’e girdi."
+},
+{
+"id": "i063",
+"k": "inkilap",
+"q": "Lozan Konferansı’nda Türk heyetine kim başkanlık etmiştir?",
+"o": [
+"Kâzım Karabekir",
+"Fevzi Paşa",
+"Ali Fuat Paşa",
+"Rauf Bey",
+"İsmet Paşa"
+],
+"a": 4,
+"x": "Lozan’da Türk heyetinin başkanı İsmet Paşa (İnönü) idi."
+},
+{
+"id": "i064",
+"k": "inkilap",
+"q": "Mudanya Ateşkes görüşmelerinde TBMM’yi kim temsil etmiştir?",
+"o": [
+"Fevzi Paşa",
+"Kâzım Karabekir",
+"İsmet Paşa",
+"Rauf Bey",
+"Refet Paşa"
+],
+"a": 2,
+"x": "Mudanya görüşmelerinde TBMM Hükümeti’ni Batı Cephesi Komutanı İsmet Paşa temsil etti."
+},
+{
+"id": "i065",
+"k": "inkilap",
+"q": "Erzurum Kongresi hangi tarihte toplanmıştır?",
+"o": [
+"4 Eylül 1919",
+"28 Ocak 1920",
+"19 Mayıs 1919",
+"22 Haziran 1919",
+"23 Temmuz 1919"
+],
+"a": 4,
+"x": "Erzurum Kongresi 23 Temmuz 1919’da toplandı; Sivas Kongresi 4 Eylül 1919’da başladı."
+},
+{
+"id": "i066",
+"k": "inkilap",
+"q": "Sivas Kongresi hangi tarihte toplanmıştır?",
+"o": [
+"4 Eylül 1919",
+"23 Nisan 1920",
+"19 Mayıs 1919",
+"23 Temmuz 1919",
+"22 Haziran 1919"
+],
+"a": 0,
+"x": "Sivas Kongresi 4 Eylül 1919’da toplandı."
+},
+{
+"id": "i067",
+"k": "inkilap",
+"q": "Amasya Genelgesi hangi tarihte yayımlanmıştır?",
+"o": [
+"4 Eylül 1919",
+"28 Mayıs 1919",
+"23 Temmuz 1919",
+"22 Haziran 1919",
+"19 Mayıs 1919"
+],
+"a": 3,
+"x": "Amasya Genelgesi 22 Haziran 1919’da yayımlandı."
+},
+{
+"id": "i068",
+"k": "inkilap",
+"q": "Türkiye İş Bankası hangi yıl kurulmuştur?",
+"o": [
+"1926",
+"1920",
+"1924",
+"1933",
+"1930"
+],
+"a": 2,
+"x": "Türkiye İş Bankası 1924’te kuruldu."
+},
+{
+"id": "a070",
+"k": "anayasa",
+"q": "Yüksek Seçim Kurulu kaç asıl ve kaç yedek üyeden oluşur?",
+"o": [
+"5 asıl, 2 yedek",
+"9 asıl, 3 yedek",
+"7 asıl, 7 yedek",
+"11 asıl, 4 yedek",
+"7 asıl, 4 yedek"
+],
+"a": 4,
+"x": "Anayasa’nın 79. maddesine göre YSK yedi asıl ve dört yedek üyeden oluşur."
+},
+{
+"id": "a071",
+"k": "anayasa",
+"q": "Anayasa Mahkemesinin 15 üyesinden kaçını TBMM seçer?",
+"o": [
+"4",
+"5",
+"7",
+"12",
+"3"
+],
+"a": 4,
+"x": "Anayasa Mahkemesinin 3 üyesini TBMM, 12 üyesini Cumhurbaşkanı seçer."
+},
+{
+"id": "a072",
+"k": "anayasa",
+"q": "Vatan hizmeti Anayasa’da hangi bölümde düzenlenmiştir?",
+"o": [
+"Siyasi haklar ve ödevler",
+"Yürütme",
+"Kişinin hakları ve ödevleri",
+"Sosyal ve ekonomik haklar",
+"Yargı"
+],
+"a": 0,
+"x": "Anayasa’nın 72. maddesine göre vatan hizmeti her Türk’ün hakkı ve ödevidir; siyasi haklar ve ödevler bölümündedir."
 }
 ]
 }
