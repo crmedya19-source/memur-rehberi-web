@@ -1032,15 +1032,15 @@
  ],
  "offset": 575918232,
  "gun": {
-  "t": "2026-12-27",
-  "gonderilen": 8,
+  "t": "2026-12-28",
+  "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 4,
+  "haber": 0,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-27T23:52+03:00",
+ "son_calisma": "2026-12-28T03:40+03:00",
  "sahip_x": "374577208810919338"
 }
