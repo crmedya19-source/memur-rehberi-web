@@ -4901,6 +4901,1168 @@
 ],
 "a": 3,
 "x": "Veri hazırlama ve kontrol işletmeni için en az ortaöğretim mezunu olmak ve MEB onaylı en az 120 saatlik bilgisayar kullanım belgesine sahip olmak (ya da bilgisayar bölümü mezunu olmak veya iki dönem bilgisayar eğitimi almak) gerekir. (Dayanak: Sağlık Bakanlığı 2025 görevde yükselme sınavı duyurusu)"
+},
+{
+"id": "a073",
+"k": "anayasa",
+"q": "Anayasa’ya göre milletvekili seçilebilme yaşı kaçtır?",
+"o": [
+"18",
+"20",
+"30",
+"25",
+"21"
+],
+"a": 0,
+"x": "2017 değişikliğiyle 18 yaşını dolduran her Türk milletvekili seçilebilir (Anayasa md. 76)."
+},
+{
+"id": "a074",
+"k": "anayasa",
+"q": "Cumhurbaşkanı seçilebilmek için gereken en küçük yaş kaçtır?",
+"o": [
+"50",
+"35",
+"45",
+"30",
+"40"
+],
+"a": 4,
+"x": "Cumhurbaşkanı kırk yaşını doldurmuş, yükseköğrenim yapmış Türk vatandaşları arasından seçilir (Anayasa md. 101)."
+},
+{
+"id": "a075",
+"k": "anayasa",
+"q": "TBMM toplantı yeter sayısı nedir?",
+"o": [
+"Üye tamsayısının dörtte biri (150)",
+"Üye tamsayısının beşte üçü (360)",
+"Üye tamsayısının üçte ikisi (400)",
+"Üye tamsayısının yarısı (300)",
+"Üye tamsayısının üçte biri (200)"
+],
+"a": 4,
+"x": "TBMM üye tamsayısının en az üçte biri ile toplanır (Anayasa md. 96)."
+},
+{
+"id": "a076",
+"k": "anayasa",
+"q": "TBMM’de üçte iki (400) çoğunlukla kabul edilen Anayasa değişikliği için hangisi doğrudur?",
+"o": [
+"Yeniden görüşülmeden yürürlüğe giremez",
+"Anayasa Mahkemesi onayından geçmek zorundadır",
+"Cumhurbaşkanı halkoyuna sunabilir; sunmazsa doğrudan yayımlanır",
+"Mutlaka halkoyuna sunulur",
+"Bir yıl sonra yürürlüğe girer"
+],
+"a": 2,
+"x": "Üye tamsayısının üçte iki çoğunluğuyla kabul edilen değişikliği Cumhurbaşkanı halkoyuna sunabilir (Anayasa md. 175)."
+},
+{
+"id": "a077",
+"k": "anayasa",
+"q": "Anayasa’nın değiştirilemeyecek ve değiştirilmesi teklif edilemeyecek hükümleri ilk kaç maddedir?",
+"o": [
+"İlk 2 madde",
+"İlk 4 madde",
+"İlk 5 madde",
+"İlk 3 madde",
+"İlk 10 madde"
+],
+"a": 3,
+"x": "Anayasa md. 4’e göre ilk üç madde değiştirilemez ve değiştirilmesi teklif edilemez."
+},
+{
+"id": "a078",
+"k": "anayasa",
+"q": "Türkiye’de Anayasa Mahkemesi ilk kez hangi anayasa ile kurulmuştur?",
+"o": [
+"1921 Anayasası",
+"1982 Anayasası",
+"1876 Kanun-i Esasi",
+"1924 Anayasası",
+"1961 Anayasası"
+],
+"a": 4,
+"x": "Anayasa Mahkemesi 1961 Anayasası ile kurulmuştur."
+},
+{
+"id": "a079",
+"k": "anayasa",
+"q": "Cumhurbaşkanının halk tarafından seçilmesini öngören Anayasa değişikliği hangi yıl halkoyuyla kabul edilmiştir?",
+"o": [
+"2014",
+"2007",
+"2017",
+"2010",
+"2002"
+],
+"a": 1,
+"x": "Cumhurbaşkanının halk tarafından seçilmesi 2007 halkoylamasıyla kabul edilmiş, ilk seçim 2014’te yapılmıştır."
+},
+{
+"id": "a080",
+"k": "anayasa",
+"q": "Cumhurbaşkanlığı Hükûmet Sistemi’ni getiren Anayasa değişikliği hangi yıl halkoyuna sunulmuştur?",
+"o": [
+"2017",
+"2014",
+"2010",
+"2018",
+"2007"
+],
+"a": 0,
+"x": "Cumhurbaşkanlığı Hükûmet Sistemi’ni getiren değişiklik 16 Nisan 2017’de halkoyuyla kabul edilmiştir."
+},
+{
+"id": "d082",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ezcane",
+"rotar",
+"eşortman",
+"şöför",
+"birkaç"
+],
+"a": 4,
+"x": "Doğru yazım “birkaç”dir. Diğerlerinin doğrusu: eczane, şoför, eşofman, rötar (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d083",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yumurta",
+"süpriz",
+"antreman",
+"metod",
+"herkez"
+],
+"a": 0,
+"x": "Doğru yazım “yumurta”dir. Diğerlerinin doğrusu: herkes, antrenman, sürpriz, metot (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d084",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"çikolata",
+"labaratuvar",
+"rast gele",
+"hiç bir",
+"pisikoloji"
+],
+"a": 0,
+"x": "Doğru yazım “çikolata”dir. Diğerlerinin doğrusu: rastgele, hiçbir, psikoloji, laboratuvar (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d085",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hoşçakal",
+"şöför",
+"ampül",
+"kılavuz",
+"labaratuvar"
+],
+"a": 3,
+"x": "Doğru yazım “kılavuz”dir. Diğerlerinin doğrusu: şoför, hoşça kal, laboratuvar, ampul (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d086",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"tıraş",
+"ardarda",
+"dinazor",
+"orjinal"
+],
+"a": 1,
+"x": "Doğru yazım “tıraş”dir. Diğerlerinin doğrusu: art arda, eşofman, orijinal, dinozor (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d087",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yımırta",
+"metod",
+"kuvaför",
+"rotar",
+"eşofman"
+],
+"a": 4,
+"x": "Doğru yazım “eşofman”dir. Diğerlerinin doğrusu: kuaför, rötar, metot, yumurta (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d088",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"büsküvi",
+"traş",
+"orjinal",
+"deterjan",
+"dinazor"
+],
+"a": 3,
+"x": "Doğru yazım “deterjan”dir. Diğerlerinin doğrusu: bisküvi, orijinal, tıraş, dinozor (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d089",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yanlız",
+"sandaviç",
+"meyve",
+"herkez",
+"otobus"
+],
+"a": 2,
+"x": "Doğru yazım “meyve”dir. Diğerlerinin doğrusu: herkes, yalnız, sandviç, otobüs (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d090",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yanlız",
+"meeting",
+"otobüs",
+"kuvaför",
+"fasülye"
+],
+"a": 2,
+"x": "Doğru yazım “otobüs”dir. Diğerlerinin doğrusu: miting, kuaför, fasulye, yalnız (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d091",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ardarda",
+"yımırta",
+"yalnış",
+"aşçı",
+"ezcane"
+],
+"a": 3,
+"x": "Doğru yazım “aşçı”dir. Diğerlerinin doğrusu: art arda, yanlış, yumurta, eczane (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d092",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pek çok",
+"ahçı",
+"metod",
+"acenta",
+"büsküvi"
+],
+"a": 0,
+"x": "Doğru yazım “pek çok”dir. Diğerlerinin doğrusu: acente, metot, bisküvi, aşçı (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d093",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"çukulata",
+"eczane",
+"birşey",
+"meyva",
+"traş"
+],
+"a": 1,
+"x": "Doğru yazım “eczane”dir. Diğerlerinin doğrusu: çikolata, bir şey, meyve, tıraş (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d094",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"entellektüel",
+"bisklet",
+"kirbik",
+"bir kaç",
+"şoför"
+],
+"a": 4,
+"x": "Doğru yazım “şoför”dir. Diğerlerinin doğrusu: kirpik, bisiklet, birkaç, entelektüel (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d095",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ardarda",
+"sandviç",
+"otobus",
+"pisikoloji",
+"eşortman"
+],
+"a": 1,
+"x": "Doğru yazım “sandviç”dir. Diğerlerinin doğrusu: psikoloji, otobüs, art arda, eşofman (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d096",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"otobus",
+"orjinal",
+"hiç bir",
+"meeting",
+"hoşça kal"
+],
+"a": 4,
+"x": "Doğru yazım “hoşça kal”dir. Diğerlerinin doğrusu: miting, orijinal, otobüs, hiçbir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d097",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"dinozor",
+"kirbik",
+"porfesör",
+"büsküvi",
+"makina"
+],
+"a": 0,
+"x": "Doğru yazım “dinozor”dir. Diğerlerinin doğrusu: profesör, bisküvi, makine, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d098",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"makiyaj",
+"şemşiye",
+"ahçı",
+"çukulata",
+"ampul"
+],
+"a": 4,
+"x": "Doğru yazım “ampul”dir. Diğerlerinin doğrusu: makyaj, şemsiye, aşçı, çikolata (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d099",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"herkez",
+"ardarda",
+"egzoz",
+"şöför"
+],
+"a": 3,
+"x": "Doğru yazım “egzoz”dir. Diğerlerinin doğrusu: eşofman, herkes, art arda, şoför (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d100",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"meyva",
+"psikoloji",
+"büsküvi",
+"otobus",
+"ampül"
+],
+"a": 1,
+"x": "Doğru yazım “psikoloji”dir. Diğerlerinin doğrusu: otobüs, bisküvi, meyve, ampul (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d101",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hiç bir",
+"kontür",
+"antrenman",
+"rotar",
+"orjinal"
+],
+"a": 2,
+"x": "Doğru yazım “antrenman”dir. Diğerlerinin doğrusu: rötar, orijinal, kontör, hiçbir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d102",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"acenta",
+"ampül",
+"rast gele",
+"pantolon",
+"dinazor"
+],
+"a": 3,
+"x": "Doğru yazım “pantolon”dir. Diğerlerinin doğrusu: dinozor, ampul, rastgele, acente (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d103",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"ampül",
+"klavuz",
+"ahçı",
+"art arda"
+],
+"a": 4,
+"x": "Doğru yazım “art arda”dir. Diğerlerinin doğrusu: aşçı, eşofman, ampul, kılavuz (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d104",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pekçok",
+"kirbik",
+"ardarda",
+"porfesör",
+"herkes"
+],
+"a": 4,
+"x": "Doğru yazım “herkes”dir. Diğerlerinin doğrusu: art arda, pek çok, profesör, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d105",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hiçbir",
+"orjinal",
+"ampül",
+"makiyaj",
+"fasülye"
+],
+"a": 0,
+"x": "Doğru yazım “hiçbir”dir. Diğerlerinin doğrusu: fasulye, orijinal, ampul, makyaj (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d106",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"bir kaç",
+"fasulye",
+"herşey",
+"klavuz",
+"entellektüel"
+],
+"a": 1,
+"x": "Doğru yazım “fasulye”dir. Diğerlerinin doğrusu: kılavuz, birkaç, her şey, entelektüel (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d107",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"sandaviç",
+"metod",
+"ardarda",
+"hiç bir",
+"acente"
+],
+"a": 4,
+"x": "Doğru yazım “acente”dir. Diğerlerinin doğrusu: metot, hiçbir, art arda, sandviç (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d108",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"rast gele",
+"makiyaj",
+"orjinal",
+"bir kaç",
+"rötar"
+],
+"a": 4,
+"x": "Doğru yazım “rötar”dir. Diğerlerinin doğrusu: birkaç, rastgele, makyaj, orijinal (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d109",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"şöför",
+"makina",
+"televizyon",
+"yalnış",
+"eşortman"
+],
+"a": 2,
+"x": "Doğru yazım “televizyon”dir. Diğerlerinin doğrusu: şoför, makine, eşofman, yanlış (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d110",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"kirbik",
+"ampül",
+"kafeterya",
+"pisikoloji",
+"orjinal"
+],
+"a": 2,
+"x": "Doğru yazım “kafeterya”dir. Diğerlerinin doğrusu: orijinal, ampul, psikoloji, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d111",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"klavuz",
+"meeting",
+"orijinal",
+"entellektüel",
+"yanlız"
+],
+"a": 2,
+"x": "Doğru yazım “orijinal”dir. Diğerlerinin doğrusu: entelektüel, yalnız, miting, kılavuz (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d112",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pantalon",
+"her şey",
+"ahçı",
+"bir kaç",
+"meyva"
+],
+"a": 1,
+"x": "Doğru yazım “her şey”dir. Diğerlerinin doğrusu: aşçı, pantolon, birkaç, meyve (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d113",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"bisklet",
+"pantalon",
+"sürpriz",
+"traş",
+"meyva"
+],
+"a": 2,
+"x": "Doğru yazım “sürpriz”dir. Diğerlerinin doğrusu: tıraş, bisiklet, meyve, pantolon (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d114",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ezcane",
+"kirpik",
+"ahçı",
+"ampül",
+"çukulata"
+],
+"a": 1,
+"x": "Doğru yazım “kirpik”dir. Diğerlerinin doğrusu: aşçı, ampul, eczane, çikolata (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d115",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"labaratuvar",
+"makine",
+"pisikoloji",
+"traş",
+"rast gele"
+],
+"a": 1,
+"x": "Doğru yazım “makine”dir. Diğerlerinin doğrusu: psikoloji, laboratuvar, rastgele, tıraş (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d116",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"yanlız",
+"sandviç",
+"her şey",
+"profesör",
+"aşçı"
+],
+"a": 0,
+"x": "“yanlız” yanlış yazılmıştır; doğrusu “yalnız”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d117",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisklet",
+"kuaför",
+"birkaç",
+"fasulye",
+"entelektüel"
+],
+"a": 0,
+"x": "“bisklet” yanlış yazılmıştır; doğrusu “bisiklet”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d118",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makine",
+"kafeterya",
+"acente",
+"her şey",
+"herkez"
+],
+"a": 4,
+"x": "“herkez” yanlış yazılmıştır; doğrusu “herkes”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d119",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pek çok",
+"televizyon",
+"kılavuz",
+"sandaviç",
+"art arda"
+],
+"a": 3,
+"x": "“sandaviç” yanlış yazılmıştır; doğrusu “sandviç”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d120",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisküvi",
+"makine",
+"antrenman",
+"kirbik",
+"orijinal"
+],
+"a": 3,
+"x": "“kirbik” yanlış yazılmıştır; doğrusu “kirpik”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d121",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"eczane",
+"herşey",
+"dinozor",
+"pek çok",
+"çikolata"
+],
+"a": 1,
+"x": "“herşey” yanlış yazılmıştır; doğrusu “her şey”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d122",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"ampul",
+"birçok",
+"rast gele",
+"kuaför",
+"yalnız"
+],
+"a": 2,
+"x": "“rast gele” yanlış yazılmıştır; doğrusu “rastgele”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d123",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"metot",
+"fasülye",
+"kılavuz",
+"bisküvi",
+"psikoloji"
+],
+"a": 1,
+"x": "“fasülye” yanlış yazılmıştır; doğrusu “fasulye”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d124",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"psikoloji",
+"yalnış",
+"profesör",
+"rötar",
+"dinozor"
+],
+"a": 1,
+"x": "“yalnış” yanlış yazılmıştır; doğrusu “yanlış”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d125",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"herkes",
+"çikolata",
+"birşey",
+"dinozor",
+"profesör"
+],
+"a": 2,
+"x": "“birşey” yanlış yazılmıştır; doğrusu “bir şey”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d126",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şemsiye",
+"ahçı",
+"birkaç",
+"hiçbir",
+"ampul"
+],
+"a": 1,
+"x": "“ahçı” yanlış yazılmıştır; doğrusu “aşçı”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d127",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"eşortman",
+"birkaç",
+"yalnız",
+"miting",
+"eczane"
+],
+"a": 0,
+"x": "“eşortman” yanlış yazılmıştır; doğrusu “eşofman”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d128",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"tıraş",
+"labaratuvar",
+"kılavuz",
+"orijinal"
+],
+"a": 2,
+"x": "“labaratuvar” yanlış yazılmıştır; doğrusu “laboratuvar”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d129",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"sandviç",
+"pantolon",
+"psikoloji",
+"metot",
+"rotar"
+],
+"a": 4,
+"x": "“rotar” yanlış yazılmıştır; doğrusu “rötar”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d130",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisiklet",
+"acenta",
+"ampul",
+"sürpriz",
+"yumurta"
+],
+"a": 1,
+"x": "“acenta” yanlış yazılmıştır; doğrusu “acente”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d131",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"rötar",
+"yanlış",
+"psikoloji",
+"yımırta",
+"pantolon"
+],
+"a": 3,
+"x": "“yımırta” yanlış yazılmıştır; doğrusu “yumurta”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d132",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hoşçakal",
+"rötar",
+"otobüs",
+"pek çok",
+"her şey"
+],
+"a": 0,
+"x": "“hoşçakal” yanlış yazılmıştır; doğrusu “hoşça kal”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d133",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"metot",
+"dinozor",
+"art arda",
+"hiç bir",
+"acente"
+],
+"a": 3,
+"x": "“hiç bir” yanlış yazılmıştır; doğrusu “hiçbir”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d134",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"sandviç",
+"dinazor",
+"miting",
+"eczane",
+"orijinal"
+],
+"a": 1,
+"x": "“dinazor” yanlış yazılmıştır; doğrusu “dinozor”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d135",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birçok",
+"hoşça kal",
+"birkaç",
+"klavuz",
+"psikoloji"
+],
+"a": 3,
+"x": "“klavuz” yanlış yazılmıştır; doğrusu “kılavuz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d136",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makiyaj",
+"makine",
+"bir şey",
+"yalnız",
+"her şey"
+],
+"a": 0,
+"x": "“makiyaj” yanlış yazılmıştır; doğrusu “makyaj”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d137",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"televizyon",
+"makyaj",
+"kuvaför",
+"rastgele",
+"ampul"
+],
+"a": 2,
+"x": "“kuvaför” yanlış yazılmıştır; doğrusu “kuaför”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d138",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"profesör",
+"birkaç",
+"kafeterya",
+"entellektüel",
+"yanlış"
+],
+"a": 3,
+"x": "“entellektüel” yanlış yazılmıştır; doğrusu “entelektüel”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d139",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pisikoloji",
+"tıraş",
+"egzoz",
+"hiçbir",
+"eczane"
+],
+"a": 0,
+"x": "“pisikoloji” yanlış yazılmıştır; doğrusu “psikoloji”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d140",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birçok",
+"hoşça kal",
+"laboratuvar",
+"makine",
+"otobus"
+],
+"a": 4,
+"x": "“otobus” yanlış yazılmıştır; doğrusu “otobüs”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d141",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"tıraş",
+"herkes",
+"eczane",
+"kontür",
+"pek çok"
+],
+"a": 3,
+"x": "“kontür” yanlış yazılmıştır; doğrusu “kontör”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d142",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"profesör",
+"meyve",
+"şemsiye",
+"miting",
+"pantalon"
+],
+"a": 4,
+"x": "“pantalon” yanlış yazılmıştır; doğrusu “pantolon”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d143",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"acente",
+"bir kaç",
+"fasulye",
+"eşofman"
+],
+"a": 2,
+"x": "“bir kaç” yanlış yazılmıştır; doğrusu “birkaç”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d144",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"otobüs",
+"egzoz",
+"rastgele",
+"tıraş",
+"bir çok"
+],
+"a": 4,
+"x": "“bir çok” yanlış yazılmıştır; doğrusu “birçok”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d145",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"süpriz",
+"kuaför",
+"bisiklet",
+"makyaj",
+"eczane"
+],
+"a": 0,
+"x": "“süpriz” yanlış yazılmıştır; doğrusu “sürpriz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d146",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pekçok",
+"makine",
+"art arda",
+"kirpik",
+"çikolata"
+],
+"a": 0,
+"x": "“pekçok” yanlış yazılmıştır; doğrusu “pek çok”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d147",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hiçbir",
+"egzos",
+"kirpik",
+"art arda",
+"birçok"
+],
+"a": 1,
+"x": "“egzos” yanlış yazılmıştır; doğrusu “egzoz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d148",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"telefizyon",
+"kafeterya",
+"art arda",
+"kontör",
+"birkaç"
+],
+"a": 0,
+"x": "“telefizyon” yanlış yazılmıştır; doğrusu “televizyon”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d149",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makyaj",
+"herkes",
+"antrenman",
+"yalnız",
+"ezcane"
+],
+"a": 4,
+"x": "“ezcane” yanlış yazılmıştır; doğrusu “eczane”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d150",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"acente",
+"makina",
+"art arda",
+"şemsiye",
+"dinozor"
+],
+"a": 1,
+"x": "“makina” yanlış yazılmıştır; doğrusu “makine”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d151",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"traş",
+"makyaj",
+"meyve",
+"kuaför",
+"antrenman"
+],
+"a": 0,
+"x": "“traş” yanlış yazılmıştır; doğrusu “tıraş”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d152",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birkaç",
+"büsküvi",
+"profesör",
+"deterjan",
+"metot"
+],
+"a": 1,
+"x": "“büsküvi” yanlış yazılmıştır; doğrusu “bisküvi”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d153",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"tıraş",
+"her şey",
+"rötar",
+"porfesör"
+],
+"a": 4,
+"x": "“porfesör” yanlış yazılmıştır; doğrusu “profesör”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d154",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"televizyon",
+"çukulata",
+"makyaj",
+"miting",
+"metot"
+],
+"a": 1,
+"x": "“çukulata” yanlış yazılmıştır; doğrusu “çikolata”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d155",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"meeting",
+"televizyon",
+"metot",
+"bisküvi",
+"yumurta"
+],
+"a": 0,
+"x": "“meeting” yanlış yazılmıştır; doğrusu “miting”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d156",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hiçbir",
+"rötar",
+"kafeterya",
+"kılavuz",
+"deterjen"
+],
+"a": 4,
+"x": "“deterjen” yanlış yazılmıştır; doğrusu “deterjan”dir (TDK Yazım Kılavuzu)."
 }
 ]
 }

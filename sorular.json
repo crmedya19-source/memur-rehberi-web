@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-28",
 "not": "Sorular Memur Mevzuat için özgün olarak hazırlanmıştır; ÖSYM sorusu değildir.",
 "items": [
 {
@@ -9423,6 +9423,6642 @@
 ],
 "a": 0,
 "x": "Anayasa’nın 72. maddesine göre vatan hizmeti her Türk’ün hakkı ve ödevidir; siyasi haklar ve ödevler bölümündedir."
+},
+{
+"id": "m279",
+"k": "matematik",
+"q": "280 sayısının %80’i kaçtır?",
+"o": [
+"210",
+"224",
+"448",
+"2.240",
+"238"
+],
+"a": 1,
+"x": "280 × 80 / 100 = 224."
+},
+{
+"id": "m280",
+"k": "matematik",
+"q": "120 sayısının %25’i kaçtır?",
+"o": [
+"24",
+"36",
+"30",
+"60",
+"300"
+],
+"a": 2,
+"x": "120 × 25 / 100 = 30."
+},
+{
+"id": "m281",
+"k": "matematik",
+"q": "260 sayısının %30’u kaçtır?",
+"o": [
+"65",
+"78",
+"780",
+"91",
+"156"
+],
+"a": 1,
+"x": "260 × 30 / 100 = 78."
+},
+{
+"id": "m282",
+"k": "matematik",
+"q": "680 sayısının %25’i kaçtır?",
+"o": [
+"170",
+"1.700",
+"340",
+"204",
+"136"
+],
+"a": 0,
+"x": "680 × 25 / 100 = 170."
+},
+{
+"id": "m283",
+"k": "matematik",
+"q": "120 sayısının %75’i kaçtır?",
+"o": [
+"900",
+"180",
+"84",
+"90",
+"96"
+],
+"a": 3,
+"x": "120 × 75 / 100 = 90."
+},
+{
+"id": "m284",
+"k": "matematik",
+"q": "680 sayısının %35’i kaçtır?",
+"o": [
+"476",
+"272",
+"238",
+"204",
+"2.380"
+],
+"a": 2,
+"x": "680 × 35 / 100 = 238."
+},
+{
+"id": "m285",
+"k": "matematik",
+"q": "260 sayısının %45’i kaçtır?",
+"o": [
+"130",
+"1.170",
+"234",
+"104",
+"117"
+],
+"a": 4,
+"x": "260 × 45 / 100 = 117."
+},
+{
+"id": "m286",
+"k": "matematik",
+"q": "180 sayısının %25’i kaçtır?",
+"o": [
+"45",
+"36",
+"450",
+"54",
+"90"
+],
+"a": 0,
+"x": "180 × 25 / 100 = 45."
+},
+{
+"id": "m287",
+"k": "matematik",
+"q": "460 sayısının %20’si kaçtır?",
+"o": [
+"920",
+"92",
+"69",
+"115",
+"184"
+],
+"a": 1,
+"x": "460 × 20 / 100 = 92."
+},
+{
+"id": "m288",
+"k": "matematik",
+"q": "480 sayısının %10’u kaçtır?",
+"o": [
+"72",
+"24",
+"96",
+"480",
+"48"
+],
+"a": 4,
+"x": "480 × 10 / 100 = 48."
+},
+{
+"id": "m289",
+"k": "matematik",
+"q": "640 sayısının %80’i kaçtır?",
+"o": [
+"512",
+"5.120",
+"480",
+"1.024",
+"544"
+],
+"a": 0,
+"x": "640 × 80 / 100 = 512."
+},
+{
+"id": "m290",
+"k": "matematik",
+"q": "920 sayısının %80’i kaçtır?",
+"o": [
+"7.360",
+"1.472",
+"690",
+"736",
+"782"
+],
+"a": 3,
+"x": "920 × 80 / 100 = 736."
+},
+{
+"id": "m291",
+"k": "matematik",
+"q": "280 sayısının %75’i kaçtır?",
+"o": [
+"210",
+"196",
+"420",
+"2.100",
+"224"
+],
+"a": 0,
+"x": "280 × 75 / 100 = 210."
+},
+{
+"id": "m292",
+"k": "matematik",
+"q": "880 sayısının %30’u kaçtır?",
+"o": [
+"2.640",
+"220",
+"308",
+"264",
+"528"
+],
+"a": 3,
+"x": "880 × 30 / 100 = 264."
+},
+{
+"id": "m293",
+"k": "matematik",
+"q": "320 sayısının %25’i kaçtır?",
+"o": [
+"160",
+"64",
+"96",
+"80",
+"800"
+],
+"a": 3,
+"x": "320 × 25 / 100 = 80."
+},
+{
+"id": "m294",
+"k": "matematik",
+"q": "220 sayısının %20’si kaçtır?",
+"o": [
+"55",
+"440",
+"88",
+"33",
+"44"
+],
+"a": 4,
+"x": "220 × 20 / 100 = 44."
+},
+{
+"id": "m295",
+"k": "matematik",
+"q": "540 sayısının %60’ı kaçtır?",
+"o": [
+"324",
+"3.240",
+"648",
+"297",
+"351"
+],
+"a": 0,
+"x": "540 × 60 / 100 = 324."
+},
+{
+"id": "m296",
+"k": "matematik",
+"q": "60 sayısının %60’ı kaçtır?",
+"o": [
+"72",
+"33",
+"36",
+"39",
+"360"
+],
+"a": 2,
+"x": "60 × 60 / 100 = 36."
+},
+{
+"id": "m297",
+"k": "matematik",
+"q": "780 sayısının %15’i kaçtır?",
+"o": [
+"234",
+"117",
+"78",
+"1.170",
+"156"
+],
+"a": 1,
+"x": "780 × 15 / 100 = 117."
+},
+{
+"id": "m298",
+"k": "matematik",
+"q": "900 sayısının %20’si kaçtır?",
+"o": [
+"1.800",
+"135",
+"360",
+"180",
+"225"
+],
+"a": 3,
+"x": "900 × 20 / 100 = 180."
+},
+{
+"id": "m299",
+"k": "matematik",
+"q": "400 sayısının %35’i kaçtır?",
+"o": [
+"1.400",
+"140",
+"120",
+"280",
+"160"
+],
+"a": 1,
+"x": "400 × 35 / 100 = 140."
+},
+{
+"id": "m300",
+"k": "matematik",
+"q": "920 sayısının %35’i kaçtır?",
+"o": [
+"368",
+"276",
+"644",
+"3.220",
+"322"
+],
+"a": 4,
+"x": "920 × 35 / 100 = 322."
+},
+{
+"id": "m301",
+"k": "matematik",
+"q": "940 sayısının %25’i kaçtır?",
+"o": [
+"235",
+"188",
+"282",
+"2.350",
+"470"
+],
+"a": 0,
+"x": "940 × 25 / 100 = 235."
+},
+{
+"id": "m302",
+"k": "matematik",
+"q": "300 sayısının %15’i kaçtır?",
+"o": [
+"60",
+"30",
+"45",
+"450",
+"90"
+],
+"a": 2,
+"x": "300 × 15 / 100 = 45."
+},
+{
+"id": "m303",
+"k": "matematik",
+"q": "500 sayısının %20’si kaçtır?",
+"o": [
+"100",
+"200",
+"75",
+"125",
+"1.000"
+],
+"a": 0,
+"x": "500 × 20 / 100 = 100."
+},
+{
+"id": "m304",
+"k": "matematik",
+"q": "320 sayısının %60’ı kaçtır?",
+"o": [
+"384",
+"208",
+"192",
+"176",
+"1.920"
+],
+"a": 2,
+"x": "320 × 60 / 100 = 192."
+},
+{
+"id": "m305",
+"k": "matematik",
+"q": "260 sayısının %75’i kaçtır?",
+"o": [
+"1.950",
+"182",
+"390",
+"208",
+"195"
+],
+"a": 4,
+"x": "260 × 75 / 100 = 195."
+},
+{
+"id": "m306",
+"k": "matematik",
+"q": "140 sayısının %60’ı kaçtır?",
+"o": [
+"91",
+"168",
+"77",
+"84",
+"840"
+],
+"a": 3,
+"x": "140 × 60 / 100 = 84."
+},
+{
+"id": "m307",
+"k": "matematik",
+"q": "820 sayısının %30’u kaçtır?",
+"o": [
+"492",
+"287",
+"246",
+"2.460",
+"205"
+],
+"a": 2,
+"x": "820 × 30 / 100 = 246."
+},
+{
+"id": "m308",
+"k": "matematik",
+"q": "960 sayısının %40’ı kaçtır?",
+"o": [
+"432",
+"384",
+"336",
+"3.840",
+"768"
+],
+"a": 1,
+"x": "960 × 40 / 100 = 384."
+},
+{
+"id": "m309",
+"k": "matematik",
+"q": "Hangi sayının %50’si 300’dür?",
+"o": [
+"1.200",
+"650",
+"600",
+"300",
+"1.500"
+],
+"a": 2,
+"x": "Sayı x olsun: x × 50 / 100 = 300 ⇒ x = 300 × 100 / 50 = 600."
+},
+{
+"id": "m310",
+"k": "matematik",
+"q": "Hangi sayının %40’ı 180’dir?",
+"o": [
+"720",
+"270",
+"490",
+"900",
+"450"
+],
+"a": 4,
+"x": "Sayı x olsun: x × 40 / 100 = 180 ⇒ x = 180 × 100 / 40 = 450."
+},
+{
+"id": "m311",
+"k": "matematik",
+"q": "Hangi sayının %40’ı 156’dır?",
+"o": [
+"234",
+"780",
+"430",
+"390",
+"624"
+],
+"a": 3,
+"x": "Sayı x olsun: x × 40 / 100 = 156 ⇒ x = 156 × 100 / 40 = 390."
+},
+{
+"id": "m312",
+"k": "matematik",
+"q": "Hangi sayının %75’i 810’dur?",
+"o": [
+"6.075",
+"1.155",
+"270",
+"1.080",
+"2.160"
+],
+"a": 3,
+"x": "Sayı x olsun: x × 75 / 100 = 810 ⇒ x = 810 × 100 / 75 = 1.080."
+},
+{
+"id": "m313",
+"k": "matematik",
+"q": "Hangi sayının %20’si 108’dir?",
+"o": [
+"1.080",
+"432",
+"560",
+"540",
+"216"
+],
+"a": 3,
+"x": "Sayı x olsun: x × 20 / 100 = 108 ⇒ x = 108 × 100 / 20 = 540."
+},
+{
+"id": "m314",
+"k": "matematik",
+"q": "Hangi sayının %40’ı 108’dir?",
+"o": [
+"270",
+"432",
+"162",
+"540",
+"310"
+],
+"a": 0,
+"x": "Sayı x olsun: x × 40 / 100 = 108 ⇒ x = 108 × 100 / 40 = 270."
+},
+{
+"id": "m315",
+"k": "matematik",
+"q": "Hangi sayının %75’i 765’tir?",
+"o": [
+"1.020",
+"255",
+"2.040",
+"5.737",
+"1.095"
+],
+"a": 0,
+"x": "Sayı x olsun: x × 75 / 100 = 765 ⇒ x = 765 × 100 / 75 = 1.020."
+},
+{
+"id": "m316",
+"k": "matematik",
+"q": "Hangi sayının %40’ı 204’tür?",
+"o": [
+"816",
+"306",
+"1.020",
+"550",
+"510"
+],
+"a": 4,
+"x": "Sayı x olsun: x × 40 / 100 = 204 ⇒ x = 204 × 100 / 40 = 510."
+},
+{
+"id": "m317",
+"k": "matematik",
+"q": "Hangi sayının %10’u 75’tir?",
+"o": [
+"75",
+"1.500",
+"750",
+"675",
+"760"
+],
+"a": 2,
+"x": "Sayı x olsun: x × 10 / 100 = 75 ⇒ x = 75 × 100 / 10 = 750."
+},
+{
+"id": "m318",
+"k": "matematik",
+"q": "Hangi sayının %10’u 96’dır?",
+"o": [
+"864",
+"960",
+"1.920",
+"96",
+"970"
+],
+"a": 1,
+"x": "Sayı x olsun: x × 10 / 100 = 96 ⇒ x = 96 × 100 / 10 = 960."
+},
+{
+"id": "m319",
+"k": "matematik",
+"q": "Hangi sayının %10’u 9’dur?",
+"o": [
+"90",
+"9",
+"180",
+"81",
+"100"
+],
+"a": 0,
+"x": "Sayı x olsun: x × 10 / 100 = 9 ⇒ x = 9 × 100 / 10 = 90."
+},
+{
+"id": "m320",
+"k": "matematik",
+"q": "Hangi sayının %20’si 240’tır?",
+"o": [
+"960",
+"480",
+"1.200",
+"1.220",
+"2.400"
+],
+"a": 2,
+"x": "Sayı x olsun: x × 20 / 100 = 240 ⇒ x = 240 × 100 / 20 = 1.200."
+},
+{
+"id": "m321",
+"k": "matematik",
+"q": "Hangi sayının %50’si 180’dir?",
+"o": [
+"180",
+"900",
+"360",
+"410",
+"720"
+],
+"a": 2,
+"x": "Sayı x olsun: x × 50 / 100 = 180 ⇒ x = 180 × 100 / 50 = 360."
+},
+{
+"id": "m322",
+"k": "matematik",
+"q": "Hangi sayının %20’si 204’tür?",
+"o": [
+"816",
+"1.020",
+"408",
+"2.040",
+"1.040"
+],
+"a": 1,
+"x": "Sayı x olsun: x × 20 / 100 = 204 ⇒ x = 204 × 100 / 20 = 1.020."
+},
+{
+"id": "m323",
+"k": "matematik",
+"q": "Hangi sayının %25’i 285’tir?",
+"o": [
+"712",
+"1.140",
+"1.165",
+"2.280",
+"855"
+],
+"a": 1,
+"x": "Sayı x olsun: x × 25 / 100 = 285 ⇒ x = 285 × 100 / 25 = 1.140."
+},
+{
+"id": "m324",
+"k": "matematik",
+"q": "Hangi sayının %50’si 585’tir?",
+"o": [
+"1.170",
+"2.925",
+"2.340",
+"585",
+"1.220"
+],
+"a": 0,
+"x": "Sayı x olsun: x × 50 / 100 = 585 ⇒ x = 585 × 100 / 50 = 1.170."
+},
+{
+"id": "m325",
+"k": "matematik",
+"q": "Hangi sayının %40’ı 468’dir?",
+"o": [
+"702",
+"2.340",
+"1.872",
+"1.170",
+"1.210"
+],
+"a": 3,
+"x": "Sayı x olsun: x × 40 / 100 = 468 ⇒ x = 468 × 100 / 40 = 1.170."
+},
+{
+"id": "m326",
+"k": "matematik",
+"q": "Hangi sayının %10’u 6’dır?",
+"o": [
+"60",
+"70",
+"6",
+"120",
+"54"
+],
+"a": 0,
+"x": "Sayı x olsun: x × 10 / 100 = 6 ⇒ x = 6 × 100 / 10 = 60."
+},
+{
+"id": "m327",
+"k": "matematik",
+"q": "Hangi sayının %75’i 675’tir?",
+"o": [
+"225",
+"900",
+"975",
+"1.800",
+"5.062"
+],
+"a": 1,
+"x": "Sayı x olsun: x × 75 / 100 = 675 ⇒ x = 675 × 100 / 75 = 900."
+},
+{
+"id": "m328",
+"k": "matematik",
+"q": "Hangi sayının %25’i 180’dir?",
+"o": [
+"540",
+"745",
+"1.440",
+"720",
+"450"
+],
+"a": 3,
+"x": "Sayı x olsun: x × 25 / 100 = 180 ⇒ x = 180 × 100 / 25 = 720."
+},
+{
+"id": "m329",
+"k": "matematik",
+"q": "Saatte 50 km hızla giden bir araç 4 saatte kaç km yol alır?",
+"o": [
+"200",
+"150",
+"250",
+"210",
+"90"
+],
+"a": 0,
+"x": "Yol = hız × zaman = 50 × 4 = 200 km."
+},
+{
+"id": "m330",
+"k": "matematik",
+"q": "Saatte 40 km hızla giden bir araç 4 saatte kaç km yol alır?",
+"o": [
+"80",
+"200",
+"170",
+"120",
+"160"
+],
+"a": 4,
+"x": "Yol = hız × zaman = 40 × 4 = 160 km."
+},
+{
+"id": "m331",
+"k": "matematik",
+"q": "Saatte 70 km hızla giden bir araç 4 saatte kaç km yol alır?",
+"o": [
+"350",
+"290",
+"280",
+"110",
+"210"
+],
+"a": 2,
+"x": "Yol = hız × zaman = 70 × 4 = 280 km."
+},
+{
+"id": "m332",
+"k": "matematik",
+"q": "Saatte 40 km hızla giden bir araç 3 saatte kaç km yol alır?",
+"o": [
+"70",
+"80",
+"120",
+"130",
+"160"
+],
+"a": 2,
+"x": "Yol = hız × zaman = 40 × 3 = 120 km."
+},
+{
+"id": "m333",
+"k": "matematik",
+"q": "Saatte 45 km hızla giden bir araç 5 saatte kaç km yol alır?",
+"o": [
+"180",
+"270",
+"95",
+"235",
+"225"
+],
+"a": 4,
+"x": "Yol = hız × zaman = 45 × 5 = 225 km."
+},
+{
+"id": "m334",
+"k": "matematik",
+"q": "Saatte 50 km hızla giden bir araç 5 saatte kaç km yol alır?",
+"o": [
+"100",
+"300",
+"250",
+"260",
+"200"
+],
+"a": 2,
+"x": "Yol = hız × zaman = 50 × 5 = 250 km."
+},
+{
+"id": "m335",
+"k": "matematik",
+"q": "Saatte 75 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"150",
+"75",
+"95",
+"160",
+"225"
+],
+"a": 0,
+"x": "Yol = hız × zaman = 75 × 2 = 150 km."
+},
+{
+"id": "m336",
+"k": "matematik",
+"q": "Saatte 72 km hızla giden bir araç 3 saatte kaç km yol alır?",
+"o": [
+"102",
+"144",
+"226",
+"216",
+"288"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 72 × 3 = 216 km."
+},
+{
+"id": "m337",
+"k": "matematik",
+"q": "Saatte 60 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"180",
+"60",
+"120",
+"130",
+"80"
+],
+"a": 2,
+"x": "Yol = hız × zaman = 60 × 2 = 120 km."
+},
+{
+"id": "m338",
+"k": "matematik",
+"q": "Saatte 70 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"90",
+"210",
+"70",
+"140",
+"150"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 70 × 2 = 140 km."
+},
+{
+"id": "m339",
+"k": "matematik",
+"q": "Saatte 90 km hızla giden bir araç 4 saatte kaç km yol alır?",
+"o": [
+"130",
+"370",
+"270",
+"450",
+"360"
+],
+"a": 4,
+"x": "Yol = hız × zaman = 90 × 4 = 360 km."
+},
+{
+"id": "m340",
+"k": "matematik",
+"q": "Saatte 100 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"120",
+"300",
+"210",
+"200",
+"100"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 100 × 2 = 200 km."
+},
+{
+"id": "m341",
+"k": "matematik",
+"q": "Saatte 50 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"110",
+"150",
+"100",
+"70",
+"50"
+],
+"a": 2,
+"x": "Yol = hız × zaman = 50 × 2 = 100 km."
+},
+{
+"id": "m342",
+"k": "matematik",
+"q": "Saatte 100 km hızla giden bir araç 6 saatte kaç km yol alır?",
+"o": [
+"610",
+"500",
+"160",
+"600",
+"700"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 100 × 6 = 600 km."
+},
+{
+"id": "m343",
+"k": "matematik",
+"q": "Saatte 80 km hızla giden bir araç 3 saatte kaç km yol alır?",
+"o": [
+"240",
+"110",
+"160",
+"320",
+"250"
+],
+"a": 0,
+"x": "Yol = hız × zaman = 80 × 3 = 240 km."
+},
+{
+"id": "m344",
+"k": "matematik",
+"q": "Saatte 50 km hızla giden bir araç 6 saatte kaç km yol alır?",
+"o": [
+"250",
+"300",
+"310",
+"110",
+"350"
+],
+"a": 1,
+"x": "Yol = hız × zaman = 50 × 6 = 300 km."
+},
+{
+"id": "m345",
+"k": "matematik",
+"q": "Saatte 45 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"135",
+"100",
+"45",
+"90",
+"65"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 45 × 2 = 90 km."
+},
+{
+"id": "m346",
+"k": "matematik",
+"q": "Saatte 120 km hızla giden bir araç 5 saatte kaç km yol alır?",
+"o": [
+"720",
+"610",
+"170",
+"600",
+"480"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 120 × 5 = 600 km."
+},
+{
+"id": "m347",
+"k": "matematik",
+"q": "Saatte 70 km hızla giden bir araç 3 saatte kaç km yol alır?",
+"o": [
+"210",
+"100",
+"220",
+"140",
+"280"
+],
+"a": 0,
+"x": "Yol = hız × zaman = 70 × 3 = 210 km."
+},
+{
+"id": "m348",
+"k": "matematik",
+"q": "Saatte 120 km hızla giden bir araç 2 saatte kaç km yol alır?",
+"o": [
+"140",
+"120",
+"250",
+"240",
+"360"
+],
+"a": 3,
+"x": "Yol = hız × zaman = 120 × 2 = 240 km."
+},
+{
+"id": "m349",
+"k": "matematik",
+"q": "160 km’lik yolu 2 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"70",
+"80",
+"85",
+"90",
+"160"
+],
+"a": 1,
+"x": "Hız = yol / zaman = 160 / 2 = 80 km/sa."
+},
+{
+"id": "m350",
+"k": "matematik",
+"q": "400 km’lik yolu 4 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"80",
+"110",
+"100",
+"200",
+"90"
+],
+"a": 2,
+"x": "Hız = yol / zaman = 400 / 4 = 100 km/sa."
+},
+{
+"id": "m351",
+"k": "matematik",
+"q": "360 km’lik yolu 3 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"130",
+"110",
+"240",
+"90",
+"120"
+],
+"a": 4,
+"x": "Hız = yol / zaman = 360 / 3 = 120 km/sa."
+},
+{
+"id": "m352",
+"k": "matematik",
+"q": "300 km’lik yolu 3 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"75",
+"200",
+"90",
+"110",
+"100"
+],
+"a": 4,
+"x": "Hız = yol / zaman = 300 / 3 = 100 km/sa."
+},
+{
+"id": "m353",
+"k": "matematik",
+"q": "200 km’lik yolu 5 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"45",
+"40",
+"50",
+"30",
+"80"
+],
+"a": 1,
+"x": "Hız = yol / zaman = 200 / 5 = 40 km/sa."
+},
+{
+"id": "m354",
+"k": "matematik",
+"q": "480 km’lik yolu 4 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"130",
+"120",
+"96",
+"110",
+"240"
+],
+"a": 1,
+"x": "Hız = yol / zaman = 480 / 4 = 120 km/sa."
+},
+{
+"id": "m355",
+"k": "matematik",
+"q": "360 km’lik yolu 4 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"90",
+"100",
+"72",
+"180",
+"80"
+],
+"a": 0,
+"x": "Hız = yol / zaman = 360 / 4 = 90 km/sa."
+},
+{
+"id": "m356",
+"k": "matematik",
+"q": "240 km’lik yolu 4 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"70",
+"60",
+"120",
+"50",
+"48"
+],
+"a": 1,
+"x": "Hız = yol / zaman = 240 / 4 = 60 km/sa."
+},
+{
+"id": "m357",
+"k": "matematik",
+"q": "200 km’lik yolu 2 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"100",
+"200",
+"110",
+"105",
+"90"
+],
+"a": 0,
+"x": "Hız = yol / zaman = 200 / 2 = 100 km/sa."
+},
+{
+"id": "m358",
+"k": "matematik",
+"q": "500 km’lik yolu 5 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"200",
+"90",
+"105",
+"110",
+"100"
+],
+"a": 4,
+"x": "Hız = yol / zaman = 500 / 5 = 100 km/sa."
+},
+{
+"id": "m359",
+"k": "matematik",
+"q": "120 km’lik yolu 2 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"50",
+"120",
+"40",
+"60",
+"70"
+],
+"a": 3,
+"x": "Hız = yol / zaman = 120 / 2 = 60 km/sa."
+},
+{
+"id": "m360",
+"k": "matematik",
+"q": "80 km’lik yolu 2 saatte alan bir aracın ortalama hızı saatte kaç km’dir?",
+"o": [
+"45",
+"30",
+"40",
+"80",
+"50"
+],
+"a": 2,
+"x": "Hız = yol / zaman = 80 / 2 = 40 km/sa."
+},
+{
+"id": "m361",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 12 günde, Veli tek başına 24 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"8",
+"9",
+"10",
+"18",
+"12"
+],
+"a": 0,
+"x": "Ali günde işin 1/12’ini, Veli 1/24’ini yapar. Birlikte 1/12 + 1/24 = 1/8; iş 8 günde biter."
+},
+{
+"id": "m362",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 6 günde, Veli tek başına 30 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"5",
+"7",
+"24",
+"6",
+"18"
+],
+"a": 0,
+"x": "Ali günde işin 1/6’ini, Veli 1/30’ini yapar. Birlikte 1/6 + 1/30 = 1/5; iş 5 günde biter."
+},
+{
+"id": "m363",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 15 günde, Veli tek başına 30 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"10",
+"15",
+"22",
+"11",
+"12"
+],
+"a": 0,
+"x": "Ali günde işin 1/15’ini, Veli 1/30’ini yapar. Birlikte 1/15 + 1/30 = 1/10; iş 10 günde biter."
+},
+{
+"id": "m364",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 5 günde, Veli tek başına 20 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"6",
+"4",
+"15",
+"5",
+"12"
+],
+"a": 1,
+"x": "Ali günde işin 1/5’ini, Veli 1/20’ini yapar. Birlikte 1/5 + 1/20 = 1/4; iş 4 günde biter."
+},
+{
+"id": "m365",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 4 günde, Veli tek başına 12 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"4",
+"2",
+"8",
+"3",
+"5"
+],
+"a": 3,
+"x": "Ali günde işin 1/4’ini, Veli 1/12’ini yapar. Birlikte 1/4 + 1/12 = 1/3; iş 3 günde biter."
+},
+{
+"id": "m366",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 21 günde, Veli tek başına 28 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"7",
+"13",
+"24",
+"12",
+"14"
+],
+"a": 3,
+"x": "Ali günde işin 1/21’ini, Veli 1/28’ini yapar. Birlikte 1/21 + 1/28 = 1/12; iş 12 günde biter."
+},
+{
+"id": "m367",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 20 günde, Veli tek başına 30 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"14",
+"10",
+"13",
+"25",
+"12"
+],
+"a": 4,
+"x": "Ali günde işin 1/20’ini, Veli 1/30’ini yapar. Birlikte 1/20 + 1/30 = 1/12; iş 12 günde biter."
+},
+{
+"id": "m368",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 8 günde, Veli tek başına 24 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"5",
+"7",
+"8",
+"6",
+"16"
+],
+"a": 3,
+"x": "Ali günde işin 1/8’ini, Veli 1/24’ini yapar. Birlikte 1/8 + 1/24 = 1/6; iş 6 günde biter."
+},
+{
+"id": "m369",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 9 günde, Veli tek başına 18 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"13",
+"6",
+"7",
+"8",
+"9"
+],
+"a": 1,
+"x": "Ali günde işin 1/9’ini, Veli 1/18’ini yapar. Birlikte 1/9 + 1/18 = 1/6; iş 6 günde biter."
+},
+{
+"id": "m370",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 10 günde, Veli tek başına 40 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"8",
+"30",
+"25",
+"10",
+"9"
+],
+"a": 0,
+"x": "Ali günde işin 1/10’ini, Veli 1/40’ini yapar. Birlikte 1/10 + 1/40 = 1/8; iş 8 günde biter."
+},
+{
+"id": "m371",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 12 günde, Veli tek başına 36 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"11",
+"9",
+"24",
+"10",
+"8"
+],
+"a": 1,
+"x": "Ali günde işin 1/12’ini, Veli 1/36’ini yapar. Birlikte 1/12 + 1/36 = 1/9; iş 9 günde biter."
+},
+{
+"id": "m372",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 6 günde, Veli tek başına 12 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"9",
+"6",
+"5",
+"3",
+"4"
+],
+"a": 4,
+"x": "Ali günde işin 1/6’ini, Veli 1/12’ini yapar. Birlikte 1/6 + 1/12 = 1/4; iş 4 günde biter."
+},
+{
+"id": "m373",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 24 günde, Veli tek başına 40 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"15",
+"14",
+"17",
+"16",
+"32"
+],
+"a": 0,
+"x": "Ali günde işin 1/24’ini, Veli 1/40’ini yapar. Birlikte 1/24 + 1/40 = 1/15; iş 15 günde biter."
+},
+{
+"id": "m374",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 10 günde, Veli tek başına 15 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"12",
+"8",
+"6",
+"7",
+"5"
+],
+"a": 2,
+"x": "Ali günde işin 1/10’ini, Veli 1/15’ini yapar. Birlikte 1/10 + 1/15 = 1/6; iş 6 günde biter."
+},
+{
+"id": "m375",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 18 günde, Veli tek başına 36 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"12",
+"13",
+"18",
+"14",
+"27"
+],
+"a": 0,
+"x": "Ali günde işin 1/18’ini, Veli 1/36’ini yapar. Birlikte 1/18 + 1/36 = 1/12; iş 12 günde biter."
+},
+{
+"id": "m376",
+"k": "matematik",
+"q": "Bir işi Ali tek başına 14 günde, Veli tek başına 35 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+"o": [
+"21",
+"11",
+"24",
+"12",
+"10"
+],
+"a": 4,
+"x": "Ali günde işin 1/14’ini, Veli 1/35’ini yapar. Birlikte 1/14 + 1/35 = 1/10; iş 10 günde biter."
+},
+{
+"id": "m377",
+"k": "matematik",
+"q": "Bir babanın yaşı 34, oğlunun yaşı 14’tür. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"8",
+"20",
+"6",
+"7",
+"5"
+],
+"a": 2,
+"x": "y yıl sonra 34 + y = 2 × (14 + y) ⇒ 34 + y = 28 + 2y ⇒ y = 6."
+},
+{
+"id": "m378",
+"k": "matematik",
+"q": "Bir babanın yaşı 46, oğlunun yaşı 17’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"13",
+"11",
+"12",
+"29",
+"14"
+],
+"a": 2,
+"x": "y yıl sonra 46 + y = 2 × (17 + y) ⇒ 46 + y = 34 + 2y ⇒ y = 12."
+},
+{
+"id": "m379",
+"k": "matematik",
+"q": "Bir babanın yaşı 38, oğlunun yaşı 16’dır. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"8",
+"6",
+"7",
+"5",
+"22"
+],
+"a": 1,
+"x": "y yıl sonra 38 + y = 2 × (16 + y) ⇒ 38 + y = 32 + 2y ⇒ y = 6."
+},
+{
+"id": "m380",
+"k": "matematik",
+"q": "Bir babanın yaşı 35, oğlunun yaşı 11’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"14",
+"13",
+"15",
+"24",
+"12"
+],
+"a": 1,
+"x": "y yıl sonra 35 + y = 2 × (11 + y) ⇒ 35 + y = 22 + 2y ⇒ y = 13."
+},
+{
+"id": "m381",
+"k": "matematik",
+"q": "Bir babanın yaşı 36, oğlunun yaşı 17’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"4",
+"1",
+"19",
+"2",
+"3"
+],
+"a": 3,
+"x": "y yıl sonra 36 + y = 2 × (17 + y) ⇒ 36 + y = 34 + 2y ⇒ y = 2."
+},
+{
+"id": "m382",
+"k": "matematik",
+"q": "Bir babanın yaşı 41, oğlunun yaşı 14’tür. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"27",
+"14",
+"15",
+"13",
+"12"
+],
+"a": 3,
+"x": "y yıl sonra 41 + y = 2 × (14 + y) ⇒ 41 + y = 28 + 2y ⇒ y = 13."
+},
+{
+"id": "m383",
+"k": "matematik",
+"q": "Bir babanın yaşı 41, oğlunun yaşı 18’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"7",
+"5",
+"6",
+"4",
+"23"
+],
+"a": 1,
+"x": "y yıl sonra 41 + y = 2 × (18 + y) ⇒ 41 + y = 36 + 2y ⇒ y = 5."
+},
+{
+"id": "m384",
+"k": "matematik",
+"q": "Bir babanın yaşı 32, oğlunun yaşı 10’dur. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"22",
+"11",
+"13",
+"14",
+"12"
+],
+"a": 4,
+"x": "y yıl sonra 32 + y = 2 × (10 + y) ⇒ 32 + y = 20 + 2y ⇒ y = 12."
+},
+{
+"id": "m385",
+"k": "matematik",
+"q": "Bir babanın yaşı 29, oğlunun yaşı 10’dur. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"19",
+"9",
+"11",
+"8",
+"10"
+],
+"a": 1,
+"x": "y yıl sonra 29 + y = 2 × (10 + y) ⇒ 29 + y = 20 + 2y ⇒ y = 9."
+},
+{
+"id": "m386",
+"k": "matematik",
+"q": "Bir babanın yaşı 43, oğlunun yaşı 17’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"9",
+"11",
+"10",
+"8",
+"26"
+],
+"a": 0,
+"x": "y yıl sonra 43 + y = 2 × (17 + y) ⇒ 43 + y = 34 + 2y ⇒ y = 9."
+},
+{
+"id": "m387",
+"k": "matematik",
+"q": "Bir babanın yaşı 38, oğlunun yaşı 15’tir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"23",
+"10",
+"9",
+"8",
+"7"
+],
+"a": 3,
+"x": "y yıl sonra 38 + y = 2 × (15 + y) ⇒ 38 + y = 30 + 2y ⇒ y = 8."
+},
+{
+"id": "m388",
+"k": "matematik",
+"q": "Bir babanın yaşı 35, oğlunun yaşı 12’dir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"10",
+"23",
+"12",
+"13",
+"11"
+],
+"a": 4,
+"x": "y yıl sonra 35 + y = 2 × (12 + y) ⇒ 35 + y = 24 + 2y ⇒ y = 11."
+},
+{
+"id": "m389",
+"k": "matematik",
+"q": "Bir babanın yaşı 40, oğlunun yaşı 15’tir. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"25",
+"9",
+"12",
+"10",
+"11"
+],
+"a": 3,
+"x": "y yıl sonra 40 + y = 2 × (15 + y) ⇒ 40 + y = 30 + 2y ⇒ y = 10."
+},
+{
+"id": "m390",
+"k": "matematik",
+"q": "Bir babanın yaşı 30, oğlunun yaşı 10’dur. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"12",
+"11",
+"9",
+"20",
+"10"
+],
+"a": 4,
+"x": "y yıl sonra 30 + y = 2 × (10 + y) ⇒ 30 + y = 20 + 2y ⇒ y = 10."
+},
+{
+"id": "m391",
+"k": "matematik",
+"q": "Bir babanın yaşı 47, oğlunun yaşı 19’dur. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+"o": [
+"10",
+"9",
+"11",
+"8",
+"28"
+],
+"a": 1,
+"x": "y yıl sonra 47 + y = 2 × (19 + y) ⇒ 47 + y = 38 + 2y ⇒ y = 9."
+},
+{
+"id": "m392",
+"k": "matematik",
+"q": "8.000 TL, yıllık %50 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"12.000",
+"4.800",
+"8.000",
+"2.000",
+"4.000"
+],
+"a": 4,
+"x": "Faiz = anapara × oran × süre / 100 = 8.000 × 50 × 1 / 100 = 4.000 TL."
+},
+{
+"id": "m393",
+"k": "matematik",
+"q": "20.000 TL, yıllık %50 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"50.000",
+"10.000",
+"31.000",
+"30.000",
+"32.000"
+],
+"a": 3,
+"x": "Faiz = anapara × oran × süre / 100 = 20.000 × 50 × 3 / 100 = 30.000 TL."
+},
+{
+"id": "m394",
+"k": "matematik",
+"q": "4.000 TL, yıllık %30 basit faizle 2 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"6.400",
+"2.400",
+"2.800",
+"1.200",
+"2.600"
+],
+"a": 1,
+"x": "Faiz = anapara × oran × süre / 100 = 4.000 × 30 × 2 / 100 = 2.400 TL."
+},
+{
+"id": "m395",
+"k": "matematik",
+"q": "4.000 TL, yıllık %40 basit faizle 2 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"3.600",
+"3.200",
+"1.600",
+"3.400",
+"7.200"
+],
+"a": 1,
+"x": "Faiz = anapara × oran × süre / 100 = 4.000 × 40 × 2 / 100 = 3.200 TL."
+},
+{
+"id": "m396",
+"k": "matematik",
+"q": "1.000 TL, yıllık %15 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"450",
+"500",
+"1.450",
+"550",
+"150"
+],
+"a": 0,
+"x": "Faiz = anapara × oran × süre / 100 = 1.000 × 15 × 3 / 100 = 450 TL."
+},
+{
+"id": "m397",
+"k": "matematik",
+"q": "8.000 TL, yıllık %12 basit faizle 2 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"2.720",
+"9.920",
+"1.920",
+"960",
+"2.320"
+],
+"a": 2,
+"x": "Faiz = anapara × oran × süre / 100 = 8.000 × 12 × 2 / 100 = 1.920 TL."
+},
+{
+"id": "m398",
+"k": "matematik",
+"q": "10.000 TL, yıllık %40 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"12.500",
+"12.000",
+"22.000",
+"4.000",
+"13.000"
+],
+"a": 1,
+"x": "Faiz = anapara × oran × süre / 100 = 10.000 × 40 × 3 / 100 = 12.000 TL."
+},
+{
+"id": "m399",
+"k": "matematik",
+"q": "20.000 TL, yıllık %50 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"10.000",
+"20.000",
+"30.000",
+"5.000",
+"12.000"
+],
+"a": 0,
+"x": "Faiz = anapara × oran × süre / 100 = 20.000 × 50 × 1 / 100 = 10.000 TL."
+},
+{
+"id": "m400",
+"k": "matematik",
+"q": "2.500 TL, yıllık %40 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"3.000",
+"1.000",
+"3.125",
+"3.250",
+"5.500"
+],
+"a": 0,
+"x": "Faiz = anapara × oran × süre / 100 = 2.500 × 40 × 3 / 100 = 3.000 TL."
+},
+{
+"id": "m401",
+"k": "matematik",
+"q": "1.000 TL, yıllık %10 basit faizle 2 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"250",
+"100",
+"300",
+"200",
+"1.200"
+],
+"a": 3,
+"x": "Faiz = anapara × oran × süre / 100 = 1.000 × 10 × 2 / 100 = 200 TL."
+},
+{
+"id": "m402",
+"k": "matematik",
+"q": "2.500 TL, yıllık %25 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"4.375",
+"625",
+"2.125",
+"2.000",
+"1.875"
+],
+"a": 4,
+"x": "Faiz = anapara × oran × süre / 100 = 2.500 × 25 × 3 / 100 = 1.875 TL."
+},
+{
+"id": "m403",
+"k": "matematik",
+"q": "4.000 TL, yıllık %15 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"1.000",
+"300",
+"600",
+"4.600",
+"1.200"
+],
+"a": 2,
+"x": "Faiz = anapara × oran × süre / 100 = 4.000 × 15 × 1 / 100 = 600 TL."
+},
+{
+"id": "m404",
+"k": "matematik",
+"q": "2.000 TL, yıllık %50 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"3.000",
+"1.000",
+"3.200",
+"3.100",
+"5.000"
+],
+"a": 0,
+"x": "Faiz = anapara × oran × süre / 100 = 2.000 × 50 × 3 / 100 = 3.000 TL."
+},
+{
+"id": "m405",
+"k": "matematik",
+"q": "2.500 TL, yıllık %15 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"3.625",
+"1.250",
+"1.125",
+"1.375",
+"375"
+],
+"a": 2,
+"x": "Faiz = anapara × oran × süre / 100 = 2.500 × 15 × 3 / 100 = 1.125 TL."
+},
+{
+"id": "m406",
+"k": "matematik",
+"q": "5.000 TL, yıllık %40 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"2.500",
+"7.000",
+"1.000",
+"2.000",
+"4.000"
+],
+"a": 3,
+"x": "Faiz = anapara × oran × süre / 100 = 5.000 × 40 × 1 / 100 = 2.000 TL."
+},
+{
+"id": "m407",
+"k": "matematik",
+"q": "2.000 TL, yıllık %25 basit faizle 2 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"3.000",
+"1.100",
+"1.200",
+"500",
+"1.000"
+],
+"a": 4,
+"x": "Faiz = anapara × oran × süre / 100 = 2.000 × 25 × 2 / 100 = 1.000 TL."
+},
+{
+"id": "m408",
+"k": "matematik",
+"q": "2.000 TL, yıllık %30 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"800",
+"600",
+"1.200",
+"2.600",
+"300"
+],
+"a": 1,
+"x": "Faiz = anapara × oran × süre / 100 = 2.000 × 30 × 1 / 100 = 600 TL."
+},
+{
+"id": "m409",
+"k": "matematik",
+"q": "20.000 TL, yıllık %25 basit faizle 1 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"7.000",
+"2.500",
+"5.000",
+"25.000",
+"10.000"
+],
+"a": 2,
+"x": "Faiz = anapara × oran × süre / 100 = 20.000 × 25 × 1 / 100 = 5.000 TL."
+},
+{
+"id": "m410",
+"k": "matematik",
+"q": "8.000 TL, yıllık %12 basit faizle 3 yıl bankada tutulursa kaç TL faiz getirir?",
+"o": [
+"2.880",
+"3.680",
+"960",
+"10.880",
+"3.280"
+],
+"a": 0,
+"x": "Faiz = anapara × oran × süre / 100 = 8.000 × 12 × 3 / 100 = 2.880 TL."
+},
+{
+"id": "m411",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 50° ve 35°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"130",
+"275",
+"95",
+"85",
+"105"
+],
+"a": 2,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 50 − 35 = 95°."
+},
+{
+"id": "m412",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 45° ve 95°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"135",
+"50",
+"220",
+"40",
+"30"
+],
+"a": 3,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 45 − 95 = 40°."
+},
+{
+"id": "m413",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 25° ve 40°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"125",
+"155",
+"295",
+"105",
+"115"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 25 − 40 = 115°."
+},
+{
+"id": "m414",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 65° ve 50°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"65",
+"245",
+"115",
+"75",
+"55"
+],
+"a": 0,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 65 − 50 = 65°."
+},
+{
+"id": "m415",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 115° ve 40°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"15",
+"25",
+"65",
+"35",
+"205"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 115 − 40 = 25°."
+},
+{
+"id": "m416",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 55° ve 75°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"125",
+"50",
+"60",
+"230",
+"40"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 55 − 75 = 50°."
+},
+{
+"id": "m417",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 110° ve 40°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"40",
+"210",
+"30",
+"20",
+"70"
+],
+"a": 2,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 110 − 40 = 30°."
+},
+{
+"id": "m418",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 110° ve 50°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"30",
+"200",
+"10",
+"70",
+"20"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 110 − 50 = 20°."
+},
+{
+"id": "m419",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 120° ve 40°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"60",
+"10",
+"30",
+"200",
+"20"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 120 − 40 = 20°."
+},
+{
+"id": "m420",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 60° ve 50°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"250",
+"60",
+"70",
+"80",
+"120"
+],
+"a": 2,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 60 − 50 = 70°."
+},
+{
+"id": "m421",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 60° ve 105°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"25",
+"15",
+"5",
+"195",
+"120"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 60 − 105 = 15°."
+},
+{
+"id": "m422",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 100° ve 65°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"5",
+"195",
+"25",
+"80",
+"15"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 100 − 65 = 15°."
+},
+{
+"id": "m423",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 40° ve 70°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"250",
+"70",
+"140",
+"60",
+"80"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 40 − 70 = 70°."
+},
+{
+"id": "m424",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 30° ve 20°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"150",
+"310",
+"140",
+"120",
+"130"
+],
+"a": 4,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 30 − 20 = 130°."
+},
+{
+"id": "m425",
+"k": "matematik",
+"q": "Bir üçgenin iki iç açısı 25° ve 50°’dir. Üçüncü açısı kaç derecedir?",
+"o": [
+"285",
+"105",
+"95",
+"115",
+"155"
+],
+"a": 1,
+"x": "Üçgenin iç açıları toplamı 180°’dir: 180 − 25 − 50 = 105°."
+},
+{
+"id": "m426",
+"k": "matematik",
+"q": "Bir kenarı 17 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"289",
+"34",
+"272",
+"306",
+"68"
+],
+"a": 0,
+"x": "Karenin alanı kenar × kenar = 17 × 17 = 289 cm²."
+},
+{
+"id": "m427",
+"k": "matematik",
+"q": "Bir kenarı 8 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"64",
+"72",
+"56",
+"16",
+"32"
+],
+"a": 0,
+"x": "Karenin alanı kenar × kenar = 8 × 8 = 64 cm²."
+},
+{
+"id": "m428",
+"k": "matematik",
+"q": "Bir kenarı 22 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"88",
+"484",
+"462",
+"506",
+"44"
+],
+"a": 1,
+"x": "Karenin alanı kenar × kenar = 22 × 22 = 484 cm²."
+},
+{
+"id": "m429",
+"k": "matematik",
+"q": "Bir kenarı 10 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"110",
+"100",
+"90",
+"20",
+"40"
+],
+"a": 1,
+"x": "Karenin alanı kenar × kenar = 10 × 10 = 100 cm²."
+},
+{
+"id": "m430",
+"k": "matematik",
+"q": "Bir kenarı 24 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"600",
+"552",
+"48",
+"96",
+"576"
+],
+"a": 4,
+"x": "Karenin alanı kenar × kenar = 24 × 24 = 576 cm²."
+},
+{
+"id": "m431",
+"k": "matematik",
+"q": "Bir kenarı 18 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"36",
+"306",
+"342",
+"72",
+"324"
+],
+"a": 4,
+"x": "Karenin alanı kenar × kenar = 18 × 18 = 324 cm²."
+},
+{
+"id": "m432",
+"k": "matematik",
+"q": "Bir kenarı 21 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"420",
+"441",
+"84",
+"462",
+"42"
+],
+"a": 1,
+"x": "Karenin alanı kenar × kenar = 21 × 21 = 441 cm²."
+},
+{
+"id": "m433",
+"k": "matematik",
+"q": "Bir kenarı 12 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"24",
+"156",
+"48",
+"132",
+"144"
+],
+"a": 4,
+"x": "Karenin alanı kenar × kenar = 12 × 12 = 144 cm²."
+},
+{
+"id": "m434",
+"k": "matematik",
+"q": "Bir kenarı 25 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"600",
+"625",
+"650",
+"50",
+"100"
+],
+"a": 1,
+"x": "Karenin alanı kenar × kenar = 25 × 25 = 625 cm²."
+},
+{
+"id": "m435",
+"k": "matematik",
+"q": "Bir kenarı 20 cm olan karenin alanı kaç cm²’dir?",
+"o": [
+"40",
+"380",
+"80",
+"400",
+"420"
+],
+"a": 3,
+"x": "Karenin alanı kenar × kenar = 20 × 20 = 400 cm²."
+},
+{
+"id": "m436",
+"k": "matematik",
+"q": "Çevresi 12 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"13",
+"12",
+"16",
+"15",
+"9"
+],
+"a": 4,
+"x": "Kenar = 12 / 4 = 3 cm; alan = 3 × 3 = 9 cm²."
+},
+{
+"id": "m437",
+"k": "matematik",
+"q": "Çevresi 116 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"145",
+"116",
+"845",
+"841",
+"900"
+],
+"a": 3,
+"x": "Kenar = 116 / 4 = 29 cm; alan = 29 × 29 = 841 cm²."
+},
+{
+"id": "m438",
+"k": "matematik",
+"q": "Çevresi 44 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"121",
+"55",
+"125",
+"144",
+"44"
+],
+"a": 0,
+"x": "Kenar = 44 / 4 = 11 cm; alan = 11 × 11 = 121 cm²."
+},
+{
+"id": "m439",
+"k": "matematik",
+"q": "Çevresi 64 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"80",
+"260",
+"289",
+"64",
+"256"
+],
+"a": 4,
+"x": "Kenar = 64 / 4 = 16 cm; alan = 16 × 16 = 256 cm²."
+},
+{
+"id": "m440",
+"k": "matematik",
+"q": "Çevresi 48 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"48",
+"169",
+"60",
+"144",
+"148"
+],
+"a": 3,
+"x": "Kenar = 48 / 4 = 12 cm; alan = 12 × 12 = 144 cm²."
+},
+{
+"id": "m441",
+"k": "matematik",
+"q": "Çevresi 32 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"64",
+"81",
+"68",
+"32",
+"40"
+],
+"a": 0,
+"x": "Kenar = 32 / 4 = 8 cm; alan = 8 × 8 = 64 cm²."
+},
+{
+"id": "m442",
+"k": "matematik",
+"q": "Çevresi 28 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"53",
+"64",
+"49",
+"35",
+"28"
+],
+"a": 2,
+"x": "Kenar = 28 / 4 = 7 cm; alan = 7 × 7 = 49 cm²."
+},
+{
+"id": "m443",
+"k": "matematik",
+"q": "Çevresi 68 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"324",
+"293",
+"85",
+"289",
+"68"
+],
+"a": 3,
+"x": "Kenar = 68 / 4 = 17 cm; alan = 17 × 17 = 289 cm²."
+},
+{
+"id": "m444",
+"k": "matematik",
+"q": "Çevresi 52 cm olan bir karenin alanı kaç cm²’dir?",
+"o": [
+"196",
+"169",
+"173",
+"52",
+"65"
+],
+"a": 1,
+"x": "Kenar = 52 / 4 = 13 cm; alan = 13 × 13 = 169 cm²."
+},
+{
+"id": "m445",
+"k": "matematik",
+"q": "988 sayısının 7 ile bölümünden kalan kaçtır?",
+"o": [
+"5",
+"0",
+"1",
+"4",
+"2"
+],
+"a": 2,
+"x": "988 = 7 × 141 + 1; kalan 1."
+},
+{
+"id": "m446",
+"k": "matematik",
+"q": "507 sayısının 7 ile bölümünden kalan kaçtır?",
+"o": [
+"3",
+"2",
+"5",
+"6",
+"4"
+],
+"a": 0,
+"x": "507 = 7 × 72 + 3; kalan 3."
+},
+{
+"id": "m447",
+"k": "matematik",
+"q": "544 sayısının 8 ile bölümünden kalan kaçtır?",
+"o": [
+"3",
+"4",
+"0",
+"1",
+"5"
+],
+"a": 2,
+"x": "544 = 8 × 68 + 0; kalan 0."
+},
+{
+"id": "m448",
+"k": "matematik",
+"q": "951 sayısının 11 ile bölümünden kalan kaçtır?",
+"o": [
+"5",
+"0",
+"2",
+"4",
+"3"
+],
+"a": 0,
+"x": "951 = 11 × 86 + 5; kalan 5."
+},
+{
+"id": "m449",
+"k": "matematik",
+"q": "137 sayısının 6 ile bölümünden kalan kaçtır?",
+"o": [
+"4",
+"5",
+"0",
+"3",
+"1"
+],
+"a": 1,
+"x": "137 = 6 × 22 + 5; kalan 5."
+},
+{
+"id": "m450",
+"k": "matematik",
+"q": "470 sayısının 8 ile bölümünden kalan kaçtır?",
+"o": [
+"0",
+"1",
+"2",
+"4",
+"6"
+],
+"a": 4,
+"x": "470 = 8 × 58 + 6; kalan 6."
+},
+{
+"id": "m451",
+"k": "matematik",
+"q": "100 sayısının 11 ile bölümünden kalan kaçtır?",
+"o": [
+"5",
+"3",
+"1",
+"6",
+"2"
+],
+"a": 2,
+"x": "100 = 11 × 9 + 1; kalan 1."
+},
+{
+"id": "m452",
+"k": "matematik",
+"q": "285 sayısının 6 ile bölümünden kalan kaçtır?",
+"o": [
+"2",
+"3",
+"4",
+"1",
+"0"
+],
+"a": 1,
+"x": "285 = 6 × 47 + 3; kalan 3."
+},
+{
+"id": "m453",
+"k": "matematik",
+"q": "951 sayısının 8 ile bölümünden kalan kaçtır?",
+"o": [
+"1",
+"3",
+"0",
+"7",
+"5"
+],
+"a": 3,
+"x": "951 = 8 × 118 + 7; kalan 7."
+},
+{
+"id": "m454",
+"k": "matematik",
+"q": "544 sayısının 6 ile bölümünden kalan kaçtır?",
+"o": [
+"2",
+"1",
+"4",
+"0",
+"5"
+],
+"a": 2,
+"x": "544 = 6 × 90 + 4; kalan 4."
+},
+{
+"id": "m455",
+"k": "matematik",
+"q": "248 sayısının 7 ile bölümünden kalan kaçtır?",
+"o": [
+"5",
+"0",
+"2",
+"3",
+"6"
+],
+"a": 3,
+"x": "248 = 7 × 35 + 3; kalan 3."
+},
+{
+"id": "m456",
+"k": "matematik",
+"q": "988 sayısının 5 ile bölümünden kalan kaçtır?",
+"o": [
+"0",
+"4",
+"1",
+"2",
+"3"
+],
+"a": 4,
+"x": "988 = 5 × 197 + 3; kalan 3."
+},
+{
+"id": "m457",
+"k": "matematik",
+"q": "211 sayısının 5 ile bölümünden kalan kaçtır?",
+"o": [
+"4",
+"0",
+"3",
+"2",
+"1"
+],
+"a": 4,
+"x": "211 = 5 × 42 + 1; kalan 1."
+},
+{
+"id": "m458",
+"k": "matematik",
+"q": "692 sayısının 11 ile bölümünden kalan kaçtır?",
+"o": [
+"10",
+"3",
+"2",
+"0",
+"5"
+],
+"a": 0,
+"x": "692 = 11 × 62 + 10; kalan 10."
+},
+{
+"id": "m459",
+"k": "matematik",
+"q": "803 sayısının 7 ile bölümünden kalan kaçtır?",
+"o": [
+"5",
+"4",
+"3",
+"1",
+"6"
+],
+"a": 0,
+"x": "803 = 7 × 114 + 5; kalan 5."
+},
+{
+"id": "m460",
+"k": "matematik",
+"q": "914 sayısının 8 ile bölümünden kalan kaçtır?",
+"o": [
+"4",
+"2",
+"5",
+"6",
+"1"
+],
+"a": 1,
+"x": "914 = 8 × 114 + 2; kalan 2."
+},
+{
+"id": "m461",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 100 TL ise 12 kg elma kaç TL’dir?",
+"o": [
+"220",
+"300",
+"310",
+"290",
+"1.200"
+],
+"a": 1,
+"x": "1 kg elma 100 / 4 = 25 TL; 12 kg = 25 × 12 = 300 TL."
+},
+{
+"id": "m462",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 300 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"910",
+"900",
+"890",
+"2.700",
+"390"
+],
+"a": 1,
+"x": "1 kg elma 300 / 3 = 100 TL; 9 kg = 100 × 9 = 900 TL."
+},
+{
+"id": "m463",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 360 TL ise 8 kg elma kaç TL’dir?",
+"o": [
+"2.880",
+"710",
+"730",
+"440",
+"720"
+],
+"a": 4,
+"x": "1 kg elma 360 / 4 = 90 TL; 8 kg = 90 × 8 = 720 TL."
+},
+{
+"id": "m464",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 240 TL ise 10 kg elma kaç TL’dir?",
+"o": [
+"340",
+"800",
+"790",
+"2.400",
+"810"
+],
+"a": 1,
+"x": "1 kg elma 240 / 3 = 80 TL; 10 kg = 80 × 10 = 800 TL."
+},
+{
+"id": "m465",
+"k": "matematik",
+"q": "5 kg elmanın fiyatı 300 TL ise 8 kg elma kaç TL’dir?",
+"o": [
+"2.400",
+"490",
+"470",
+"480",
+"380"
+],
+"a": 3,
+"x": "1 kg elma 300 / 5 = 60 TL; 8 kg = 60 × 8 = 480 TL."
+},
+{
+"id": "m466",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 150 TL ise 12 kg elma kaç TL’dir?",
+"o": [
+"270",
+"440",
+"1.800",
+"450",
+"460"
+],
+"a": 3,
+"x": "1 kg elma 150 / 4 = 37,5 TL; 12 kg = 37,5 × 12 = 450 TL."
+},
+{
+"id": "m467",
+"k": "matematik",
+"q": "2 kg elmanın fiyatı 200 TL ise 7 kg elma kaç TL’dir?",
+"o": [
+"700",
+"270",
+"710",
+"690",
+"1.400"
+],
+"a": 0,
+"x": "1 kg elma 200 / 2 = 100 TL; 7 kg = 100 × 7 = 700 TL."
+},
+{
+"id": "m468",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 360 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"1.080",
+"3.240",
+"450",
+"1.070",
+"1.090"
+],
+"a": 0,
+"x": "1 kg elma 360 / 3 = 120 TL; 9 kg = 120 × 9 = 1.080 TL."
+},
+{
+"id": "m469",
+"k": "matematik",
+"q": "6 kg elmanın fiyatı 300 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"450",
+"390",
+"2.700",
+"440",
+"460"
+],
+"a": 0,
+"x": "1 kg elma 300 / 6 = 50 TL; 9 kg = 50 × 9 = 450 TL."
+},
+{
+"id": "m470",
+"k": "matematik",
+"q": "5 kg elmanın fiyatı 150 TL ise 10 kg elma kaç TL’dir?",
+"o": [
+"1.500",
+"250",
+"300",
+"290",
+"310"
+],
+"a": 2,
+"x": "1 kg elma 150 / 5 = 30 TL; 10 kg = 30 × 10 = 300 TL."
+},
+{
+"id": "m471",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 150 TL ise 7 kg elma kaç TL’dir?",
+"o": [
+"340",
+"1.050",
+"350",
+"360",
+"220"
+],
+"a": 2,
+"x": "1 kg elma 150 / 3 = 50 TL; 7 kg = 50 × 7 = 350 TL."
+},
+{
+"id": "m472",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 300 TL ise 12 kg elma kaç TL’dir?",
+"o": [
+"3.600",
+"420",
+"1.210",
+"1.190",
+"1.200"
+],
+"a": 4,
+"x": "1 kg elma 300 / 3 = 100 TL; 12 kg = 100 × 12 = 1.200 TL."
+},
+{
+"id": "m473",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 360 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"3.240",
+"450",
+"820",
+"810",
+"800"
+],
+"a": 3,
+"x": "1 kg elma 360 / 4 = 90 TL; 9 kg = 90 × 9 = 810 TL."
+},
+{
+"id": "m474",
+"k": "matematik",
+"q": "5 kg elmanın fiyatı 200 TL ise 7 kg elma kaç TL’dir?",
+"o": [
+"270",
+"480",
+"1.400",
+"280",
+"290"
+],
+"a": 3,
+"x": "1 kg elma 200 / 5 = 40 TL; 7 kg = 40 × 7 = 280 TL."
+},
+{
+"id": "m475",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 200 TL ise 8 kg elma kaç TL’dir?",
+"o": [
+"410",
+"1.600",
+"390",
+"280",
+"400"
+],
+"a": 4,
+"x": "1 kg elma 200 / 4 = 50 TL; 8 kg = 50 × 8 = 400 TL."
+},
+{
+"id": "m476",
+"k": "matematik",
+"q": "2 kg elmanın fiyatı 360 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"1.620",
+"1.630",
+"450",
+"3.240",
+"1.610"
+],
+"a": 0,
+"x": "1 kg elma 360 / 2 = 180 TL; 9 kg = 180 × 9 = 1.620 TL."
+},
+{
+"id": "m477",
+"k": "matematik",
+"q": "4 kg elmanın fiyatı 360 TL ise 12 kg elma kaç TL’dir?",
+"o": [
+"4.320",
+"1.080",
+"1.090",
+"1.070",
+"480"
+],
+"a": 1,
+"x": "1 kg elma 360 / 4 = 90 TL; 12 kg = 90 × 12 = 1.080 TL."
+},
+{
+"id": "m478",
+"k": "matematik",
+"q": "3 kg elmanın fiyatı 240 TL ise 9 kg elma kaç TL’dir?",
+"o": [
+"730",
+"710",
+"330",
+"2.160",
+"720"
+],
+"a": 4,
+"x": "1 kg elma 240 / 3 = 80 TL; 9 kg = 80 × 9 = 720 TL."
+},
+{
+"id": "m479",
+"k": "matematik",
+"q": "2 işçi bir işi 10 günde bitiriyor. Aynı hızda çalışan 5 işçi bu işi kaç günde bitirir?",
+"o": [
+"10",
+"4",
+"25",
+"3",
+"5"
+],
+"a": 1,
+"x": "İş miktarı 2 × 10 = 20 işçi-gün; 20 / 5 = 4 gün."
+},
+{
+"id": "m480",
+"k": "matematik",
+"q": "4 işçi bir işi 15 günde bitiriyor. Aynı hızda çalışan 6 işçi bu işi kaç günde bitirir?",
+"o": [
+"9",
+"11",
+"15",
+"12",
+"10"
+],
+"a": 4,
+"x": "İş miktarı 4 × 15 = 60 işçi-gün; 60 / 6 = 10 gün."
+},
+{
+"id": "m481",
+"k": "matematik",
+"q": "2 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 3 işçi bu işi kaç günde bitirir?",
+"o": [
+"9",
+"4",
+"3",
+"6",
+"5"
+],
+"a": 1,
+"x": "İş miktarı 2 × 6 = 12 işçi-gün; 12 / 3 = 4 gün."
+},
+{
+"id": "m482",
+"k": "matematik",
+"q": "10 işçi bir işi 9 günde bitiriyor. Aynı hızda çalışan 15 işçi bu işi kaç günde bitirir?",
+"o": [
+"7",
+"8",
+"6",
+"5",
+"9"
+],
+"a": 2,
+"x": "İş miktarı 10 × 9 = 90 işçi-gün; 90 / 15 = 6 gün."
+},
+{
+"id": "m483",
+"k": "matematik",
+"q": "5 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 6 işçi bu işi kaç günde bitirir?",
+"o": [
+"5",
+"7",
+"4",
+"6",
+"9"
+],
+"a": 0,
+"x": "İş miktarı 5 × 6 = 30 işçi-gün; 30 / 6 = 5 gün."
+},
+{
+"id": "m484",
+"k": "matematik",
+"q": "12 işçi bir işi 20 günde bitiriyor. Aynı hızda çalışan 4 işçi bu işi kaç günde bitirir?",
+"o": [
+"60",
+"61",
+"62",
+"59",
+"20"
+],
+"a": 0,
+"x": "İş miktarı 12 × 20 = 240 işçi-gün; 240 / 4 = 60 gün."
+},
+{
+"id": "m485",
+"k": "matematik",
+"q": "10 işçi bir işi 15 günde bitiriyor. Aynı hızda çalışan 6 işçi bu işi kaç günde bitirir?",
+"o": [
+"24",
+"26",
+"9",
+"25",
+"15"
+],
+"a": 3,
+"x": "İş miktarı 10 × 15 = 150 işçi-gün; 150 / 6 = 25 gün."
+},
+{
+"id": "m486",
+"k": "matematik",
+"q": "4 işçi bir işi 24 günde bitiriyor. Aynı hızda çalışan 6 işçi bu işi kaç günde bitirir?",
+"o": [
+"15",
+"36",
+"16",
+"17",
+"24"
+],
+"a": 2,
+"x": "İş miktarı 4 × 24 = 96 işçi-gün; 96 / 6 = 16 gün."
+},
+{
+"id": "m487",
+"k": "matematik",
+"q": "12 işçi bir işi 6 günde bitiriyor. Aynı hızda çalışan 3 işçi bu işi kaç günde bitirir?",
+"o": [
+"23",
+"26",
+"6",
+"25",
+"24"
+],
+"a": 4,
+"x": "İş miktarı 12 × 6 = 72 işçi-gün; 72 / 3 = 24 gün."
+},
+{
+"id": "m488",
+"k": "matematik",
+"q": "3 işçi bir işi 15 günde bitiriyor. Aynı hızda çalışan 5 işçi bu işi kaç günde bitirir?",
+"o": [
+"9",
+"8",
+"15",
+"10",
+"25"
+],
+"a": 0,
+"x": "İş miktarı 3 × 15 = 45 işçi-gün; 45 / 5 = 9 gün."
+},
+{
+"id": "m489",
+"k": "matematik",
+"q": "4 işçi bir işi 12 günde bitiriyor. Aynı hızda çalışan 3 işçi bu işi kaç günde bitirir?",
+"o": [
+"12",
+"17",
+"15",
+"9",
+"16"
+],
+"a": 4,
+"x": "İş miktarı 4 × 12 = 48 işçi-gün; 48 / 3 = 16 gün."
+},
+{
+"id": "m490",
+"k": "matematik",
+"q": "2 işçi bir işi 24 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+"o": [
+"7",
+"6",
+"5",
+"24",
+"96"
+],
+"a": 1,
+"x": "İş miktarı 2 × 24 = 48 işçi-gün; 48 / 8 = 6 gün."
+},
+{
+"id": "m491",
+"k": "matematik",
+"q": "6 işçi bir işi 8 günde bitiriyor. Aynı hızda çalışan 4 işçi bu işi kaç günde bitirir?",
+"o": [
+"14",
+"8",
+"13",
+"12",
+"11"
+],
+"a": 3,
+"x": "İş miktarı 6 × 8 = 48 işçi-gün; 48 / 4 = 12 gün."
+},
+{
+"id": "m492",
+"k": "matematik",
+"q": "6 işçi bir işi 20 günde bitiriyor. Aynı hızda çalışan 10 işçi bu işi kaç günde bitirir?",
+"o": [
+"20",
+"14",
+"12",
+"13",
+"11"
+],
+"a": 2,
+"x": "İş miktarı 6 × 20 = 120 işçi-gün; 120 / 10 = 12 gün."
+},
+{
+"id": "m493",
+"k": "matematik",
+"q": "6 işçi bir işi 24 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+"o": [
+"32",
+"19",
+"18",
+"24",
+"17"
+],
+"a": 2,
+"x": "İş miktarı 6 × 24 = 144 işçi-gün; 144 / 8 = 18 gün."
+},
+{
+"id": "m494",
+"k": "matematik",
+"q": "8 işçi bir işi 12 günde bitiriyor. Aynı hızda çalışan 4 işçi bu işi kaç günde bitirir?",
+"o": [
+"24",
+"23",
+"12",
+"6",
+"25"
+],
+"a": 0,
+"x": "İş miktarı 8 × 12 = 96 işçi-gün; 96 / 4 = 24 gün."
+},
+{
+"id": "m495",
+"k": "matematik",
+"q": "2 işçi bir işi 18 günde bitiriyor. Aynı hızda çalışan 12 işçi bu işi kaç günde bitirir?",
+"o": [
+"18",
+"4",
+"3",
+"2",
+"108"
+],
+"a": 2,
+"x": "İş miktarı 2 × 18 = 36 işçi-gün; 36 / 12 = 3 gün."
+},
+{
+"id": "m496",
+"k": "matematik",
+"q": "2 işçi bir işi 12 günde bitiriyor. Aynı hızda çalışan 8 işçi bu işi kaç günde bitirir?",
+"o": [
+"12",
+"48",
+"2",
+"3",
+"4"
+],
+"a": 3,
+"x": "İş miktarı 2 × 12 = 24 işçi-gün; 24 / 8 = 3 gün."
+},
+{
+"id": "m497",
+"k": "matematik",
+"q": "Bir esnaf 400 TL’ye aldığı malı 440 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%15",
+"%90",
+"%5",
+"%20",
+"%10"
+],
+"a": 4,
+"x": "Kâr 440 − 400 = 40 TL; kâr oranı 40 / 400 × 100 = %10."
+},
+{
+"id": "m498",
+"k": "matematik",
+"q": "Bir esnaf 2.500 TL’ye aldığı malı 3.000 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%25",
+"%30",
+"%15",
+"%20",
+"%40"
+],
+"a": 3,
+"x": "Kâr 3.000 − 2.500 = 500 TL; kâr oranı 500 / 2.500 × 100 = %20."
+},
+{
+"id": "m499",
+"k": "matematik",
+"q": "Bir esnaf 1.200 TL’ye aldığı malı 1.500 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%25",
+"%35",
+"%50",
+"%20"
+],
+"a": 1,
+"x": "Kâr 1.500 − 1.200 = 300 TL; kâr oranı 300 / 1.200 × 100 = %25."
+},
+{
+"id": "m500",
+"k": "matematik",
+"q": "Bir esnaf 200 TL’ye aldığı malı 230 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%10",
+"%20",
+"%15",
+"%30",
+"%25"
+],
+"a": 2,
+"x": "Kâr 230 − 200 = 30 TL; kâr oranı 30 / 200 × 100 = %15."
+},
+{
+"id": "m501",
+"k": "matematik",
+"q": "Bir esnaf 200 TL’ye aldığı malı 300 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%45",
+"%55",
+"%50",
+"%60",
+"%100"
+],
+"a": 2,
+"x": "Kâr 300 − 200 = 100 TL; kâr oranı 100 / 200 × 100 = %50."
+},
+{
+"id": "m502",
+"k": "matematik",
+"q": "Bir esnaf 2.000 TL’ye aldığı malı 2.600 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%40",
+"%35",
+"%25",
+"%60"
+],
+"a": 0,
+"x": "Kâr 2.600 − 2.000 = 600 TL; kâr oranı 600 / 2.000 × 100 = %30."
+},
+{
+"id": "m503",
+"k": "matematik",
+"q": "Bir esnaf 1.000 TL’ye aldığı malı 1.200 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%40",
+"%25",
+"%30",
+"%15",
+"%20"
+],
+"a": 4,
+"x": "Kâr 1.200 − 1.000 = 200 TL; kâr oranı 200 / 1.000 × 100 = %20."
+},
+{
+"id": "m504",
+"k": "matematik",
+"q": "Bir esnaf 1.000 TL’ye aldığı malı 1.250 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%35",
+"%50",
+"%30",
+"%25",
+"%20"
+],
+"a": 3,
+"x": "Kâr 1.250 − 1.000 = 250 TL; kâr oranı 250 / 1.000 × 100 = %25."
+},
+{
+"id": "m505",
+"k": "matematik",
+"q": "Bir esnaf 500 TL’ye aldığı malı 550 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%15",
+"%5",
+"%10",
+"%90",
+"%20"
+],
+"a": 2,
+"x": "Kâr 550 − 500 = 50 TL; kâr oranı 50 / 500 × 100 = %10."
+},
+{
+"id": "m506",
+"k": "matematik",
+"q": "Bir esnaf 1.200 TL’ye aldığı malı 1.440 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%20",
+"%15",
+"%40",
+"%25"
+],
+"a": 1,
+"x": "Kâr 1.440 − 1.200 = 240 TL; kâr oranı 240 / 1.200 × 100 = %20."
+},
+{
+"id": "m507",
+"k": "matematik",
+"q": "Bir esnaf 2.500 TL’ye aldığı malı 3.750 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%55",
+"%100",
+"%50",
+"%45",
+"%60"
+],
+"a": 2,
+"x": "Kâr 3.750 − 2.500 = 1.250 TL; kâr oranı 1.250 / 2.500 × 100 = %50."
+},
+{
+"id": "m508",
+"k": "matematik",
+"q": "Bir esnaf 2.500 TL’ye aldığı malı 3.250 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%40",
+"%60",
+"%30",
+"%25",
+"%35"
+],
+"a": 2,
+"x": "Kâr 3.250 − 2.500 = 750 TL; kâr oranı 750 / 2.500 × 100 = %30."
+},
+{
+"id": "m509",
+"k": "matematik",
+"q": "Bir esnaf 2.000 TL’ye aldığı malı 2.300 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%15",
+"%25",
+"%10",
+"%20",
+"%30"
+],
+"a": 0,
+"x": "Kâr 2.300 − 2.000 = 300 TL; kâr oranı 300 / 2.000 × 100 = %15."
+},
+{
+"id": "m510",
+"k": "matematik",
+"q": "Bir esnaf 500 TL’ye aldığı malı 750 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%100",
+"%50",
+"%60",
+"%45",
+"%55"
+],
+"a": 1,
+"x": "Kâr 750 − 500 = 250 TL; kâr oranı 250 / 500 × 100 = %50."
+},
+{
+"id": "m511",
+"k": "matematik",
+"q": "Bir esnaf 2.000 TL’ye aldığı malı 2.500 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%50",
+"%35",
+"%25",
+"%30",
+"%20"
+],
+"a": 2,
+"x": "Kâr 2.500 − 2.000 = 500 TL; kâr oranı 500 / 2.000 × 100 = %25."
+},
+{
+"id": "m512",
+"k": "matematik",
+"q": "Bir esnaf 500 TL’ye aldığı malı 625 TL’ye satıyor. Esnafın kâr oranı yüzde kaçtır?",
+"o": [
+"%50",
+"%25",
+"%30",
+"%20",
+"%35"
+],
+"a": 1,
+"x": "Kâr 625 − 500 = 125 TL; kâr oranı 125 / 500 × 100 = %25."
+},
+{
+"id": "m513",
+"k": "matematik",
+"q": "180 gram suya 20 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%15",
+"%10",
+"%13",
+"%5",
+"%20"
+],
+"a": 1,
+"x": "Toplam karışım 180 + 20 = 200 g; tuz oranı 20 / 200 × 100 = %10."
+},
+{
+"id": "m514",
+"k": "matematik",
+"q": "120 gram suya 30 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%20",
+"%15",
+"%25",
+"%40"
+],
+"a": 1,
+"x": "Toplam karışım 120 + 30 = 150 g; tuz oranı 30 / 150 × 100 = %20."
+},
+{
+"id": "m515",
+"k": "matematik",
+"q": "60 gram suya 40 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%43",
+"%35",
+"%80",
+"%45",
+"%40"
+],
+"a": 4,
+"x": "Toplam karışım 60 + 40 = 100 g; tuz oranı 40 / 100 × 100 = %40."
+},
+{
+"id": "m516",
+"k": "matematik",
+"q": "200 gram suya 50 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%40",
+"%30",
+"%20",
+"%25",
+"%15"
+],
+"a": 2,
+"x": "Toplam karışım 200 + 50 = 250 g; tuz oranı 50 / 250 × 100 = %20."
+},
+{
+"id": "m517",
+"k": "matematik",
+"q": "60 gram suya 20 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%28",
+"%20",
+"%50",
+"%25"
+],
+"a": 4,
+"x": "Toplam karışım 60 + 20 = 80 g; tuz oranı 20 / 80 × 100 = %25."
+},
+{
+"id": "m518",
+"k": "matematik",
+"q": "90 gram suya 10 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%13",
+"%20",
+"%10",
+"%15",
+"%5"
+],
+"a": 2,
+"x": "Toplam karışım 90 + 10 = 100 g; tuz oranı 10 / 100 × 100 = %10."
+},
+{
+"id": "m519",
+"k": "matematik",
+"q": "150 gram suya 50 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%28",
+"%30",
+"%50",
+"%20",
+"%25"
+],
+"a": 4,
+"x": "Toplam karışım 150 + 50 = 200 g; tuz oranı 50 / 200 × 100 = %25."
+},
+{
+"id": "m520",
+"k": "matematik",
+"q": "120 gram suya 40 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%50",
+"%28",
+"%25",
+"%20",
+"%30"
+],
+"a": 2,
+"x": "Toplam karışım 120 + 40 = 160 g; tuz oranı 40 / 160 × 100 = %25."
+},
+{
+"id": "m521",
+"k": "matematik",
+"q": "80 gram suya 20 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%25",
+"%30",
+"%15",
+"%20",
+"%40"
+],
+"a": 3,
+"x": "Toplam karışım 80 + 20 = 100 g; tuz oranı 20 / 100 × 100 = %20."
+},
+{
+"id": "m522",
+"k": "matematik",
+"q": "90 gram suya 30 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%25",
+"%28",
+"%50",
+"%20",
+"%30"
+],
+"a": 0,
+"x": "Toplam karışım 90 + 30 = 120 g; tuz oranı 30 / 120 × 100 = %25."
+},
+{
+"id": "m523",
+"k": "matematik",
+"q": "40 gram suya 40 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%55",
+"%50",
+"%45",
+"%60",
+"%100"
+],
+"a": 1,
+"x": "Toplam karışım 40 + 40 = 80 g; tuz oranı 40 / 80 × 100 = %50."
+},
+{
+"id": "m524",
+"k": "matematik",
+"q": "40 gram suya 10 gram tuz katılarak tuzlu su elde ediliyor. Karışımın tuz oranı yüzde kaçtır?",
+"o": [
+"%30",
+"%20",
+"%40",
+"%15",
+"%25"
+],
+"a": 1,
+"x": "Toplam karışım 40 + 10 = 50 g; tuz oranı 10 / 50 × 100 = %20."
+},
+{
+"id": "m525",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 2 basamaklı en büyük doğal sayı kaçtır?",
+"o": [
+"12",
+"10",
+"99",
+"89",
+"98"
+],
+"a": 4,
+"x": "En büyük sayı için rakamlar büyükten küçüğe dizilir: 98."
+},
+{
+"id": "m526",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 3 basamaklı en büyük doğal sayı kaçtır?",
+"o": [
+"100",
+"999",
+"123",
+"978",
+"987"
+],
+"a": 4,
+"x": "En büyük sayı için rakamlar büyükten küçüğe dizilir: 987."
+},
+{
+"id": "m527",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 4 basamaklı en büyük doğal sayı kaçtır?",
+"o": [
+"1.000",
+"9.999",
+"1.234",
+"9.876",
+"9.870"
+],
+"a": 3,
+"x": "En büyük sayı için rakamlar büyükten küçüğe dizilir: 9876."
+},
+{
+"id": "m528",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 2 basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"99",
+"89",
+"97",
+"10",
+"12"
+],
+"a": 3,
+"x": "En küçük sayı için rakamlar küçükten büyüğe (ilk basamak 0 olamaz) dizilir: 10."
+},
+{
+"id": "m529",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 3 basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"102",
+"100",
+"123",
+"999",
+"987"
+],
+"a": 0,
+"x": "En küçük sayı için rakamlar küçükten büyüğe (ilk basamak 0 olamaz) dizilir: 102."
+},
+{
+"id": "m530",
+"k": "matematik",
+"q": "Rakamları birbirinden farklı 4 basamaklı en küçük doğal sayı kaçtır?",
+"o": [
+"1.023",
+"1.000",
+"9.999",
+"9.870",
+"1.234"
+],
+"a": 0,
+"x": "En küçük sayı için rakamlar küçükten büyüğe (ilk basamak 0 olamaz) dizilir: 1023."
+},
+{
+"id": "m531",
+"k": "matematik",
+"q": "1/5 + 9/10 işleminin sonucu kaçtır?",
+"o": [
+"11/10",
+"27/25",
+"28/25",
+"2/3",
+"9/50"
+],
+"a": 0,
+"x": "Paydalar eşitlenir: 1/5 + 9/10 = 11/10."
+},
+{
+"id": "m532",
+"k": "matematik",
+"q": "1/6 + 3/10 işleminin sonucu kaçtır?",
+"o": [
+"29/60",
+"9/20",
+"7/15",
+"1/20",
+"1/4"
+],
+"a": 2,
+"x": "Paydalar eşitlenir: 1/6 + 3/10 = 7/15."
+},
+{
+"id": "m533",
+"k": "matematik",
+"q": "1/4 + 3/10 işleminin sonucu kaçtır?",
+"o": [
+"23/40",
+"2/7",
+"11/20",
+"21/40",
+"3/40"
+],
+"a": 2,
+"x": "Paydalar eşitlenir: 1/4 + 3/10 = 11/20."
+},
+{
+"id": "m534",
+"k": "matematik",
+"q": "1/5 + 7/9 işleminin sonucu kaçtır?",
+"o": [
+"44/45",
+"43/45",
+"4/7",
+"7/45",
+"1"
+],
+"a": 0,
+"x": "Paydalar eşitlenir: 1/5 + 7/9 = 44/45."
+},
+{
+"id": "m535",
+"k": "matematik",
+"q": "1/5 + 1/3 işleminin sonucu kaçtır?",
+"o": [
+"7/15",
+"8/15",
+"1/4",
+"3/5",
+"1/15"
+],
+"a": 1,
+"x": "Paydalar eşitlenir: 1/5 + 1/3 = 8/15."
+},
+{
+"id": "m536",
+"k": "matematik",
+"q": "1/4 + 5/6 işleminin sonucu kaçtır?",
+"o": [
+"5/24",
+"9/8",
+"3/5",
+"13/12",
+"25/24"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 1/4 + 5/6 = 13/12."
+},
+{
+"id": "m537",
+"k": "matematik",
+"q": "2/5 + 3/10 işleminin sonucu kaçtır?",
+"o": [
+"7/10",
+"1/3",
+"3/25",
+"18/25",
+"17/25"
+],
+"a": 0,
+"x": "Paydalar eşitlenir: 2/5 + 3/10 = 7/10."
+},
+{
+"id": "m538",
+"k": "matematik",
+"q": "4/5 + 3/4 işleminin sonucu kaçtır?",
+"o": [
+"7/9",
+"8/5",
+"3/2",
+"3/5",
+"31/20"
+],
+"a": 4,
+"x": "Paydalar eşitlenir: 4/5 + 3/4 = 31/20."
+},
+{
+"id": "m539",
+"k": "matematik",
+"q": "2/5 + 8/9 işleminin sonucu kaçtır?",
+"o": [
+"19/15",
+"5/7",
+"16/45",
+"59/45",
+"58/45"
+],
+"a": 4,
+"x": "Paydalar eşitlenir: 2/5 + 8/9 = 58/45."
+},
+{
+"id": "m540",
+"k": "matematik",
+"q": "5/6 + 7/8 işleminin sonucu kaçtır?",
+"o": [
+"83/48",
+"6/7",
+"27/16",
+"41/24",
+"35/48"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 5/6 + 7/8 = 41/24."
+},
+{
+"id": "m541",
+"k": "matematik",
+"q": "1/6 + 4/9 işleminin sonucu kaçtır?",
+"o": [
+"17/27",
+"2/27",
+"16/27",
+"1/3",
+"11/18"
+],
+"a": 4,
+"x": "Paydalar eşitlenir: 1/6 + 4/9 = 11/18."
+},
+{
+"id": "m542",
+"k": "matematik",
+"q": "1/3 + 1/10 işleminin sonucu kaçtır?",
+"o": [
+"7/15",
+"1/30",
+"2/13",
+"2/5",
+"13/30"
+],
+"a": 4,
+"x": "Paydalar eşitlenir: 1/3 + 1/10 = 13/30."
+},
+{
+"id": "m543",
+"k": "matematik",
+"q": "2/3 + 4/9 işleminin sonucu kaçtır?",
+"o": [
+"29/27",
+"10/9",
+"8/27",
+"31/27",
+"1/2"
+],
+"a": 1,
+"x": "Paydalar eşitlenir: 2/3 + 4/9 = 10/9."
+},
+{
+"id": "m544",
+"k": "matematik",
+"q": "1/6 + 5/8 işleminin sonucu kaçtır?",
+"o": [
+"3/7",
+"37/48",
+"13/16",
+"19/24",
+"5/48"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 1/6 + 5/8 = 19/24."
+},
+{
+"id": "m545",
+"k": "matematik",
+"q": "2/3 + 5/12 işleminin sonucu kaçtır?",
+"o": [
+"19/18",
+"5/18",
+"10/9",
+"13/12",
+"7/15"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 2/3 + 5/12 = 13/12."
+},
+{
+"id": "m546",
+"k": "matematik",
+"q": "5/6 + 3/10 işleminin sonucu kaçtır?",
+"o": [
+"1/4",
+"17/15",
+"23/20",
+"67/60",
+"1/2"
+],
+"a": 1,
+"x": "Paydalar eşitlenir: 5/6 + 3/10 = 17/15."
+},
+{
+"id": "m547",
+"k": "matematik",
+"q": "3/4 + 1/10 işleminin sonucu kaçtır?",
+"o": [
+"7/8",
+"3/40",
+"2/7",
+"33/40",
+"17/20"
+],
+"a": 4,
+"x": "Paydalar eşitlenir: 3/4 + 1/10 = 17/20."
+},
+{
+"id": "m548",
+"k": "matematik",
+"q": "1/6 + 2/9 işleminin sonucu kaçtır?",
+"o": [
+"1/27",
+"1/5",
+"11/27",
+"7/18",
+"10/27"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 1/6 + 2/9 = 7/18."
+},
+{
+"id": "m549",
+"k": "matematik",
+"q": "1/2 + 5/9 işleminin sonucu kaçtır?",
+"o": [
+"5/18",
+"10/9",
+"6/11",
+"19/18",
+"1"
+],
+"a": 3,
+"x": "Paydalar eşitlenir: 1/2 + 5/9 = 19/18."
+},
+{
+"id": "m550",
+"k": "matematik",
+"q": "3/4 + 1/6 işleminin sonucu kaçtır?",
+"o": [
+"1/8",
+"11/12",
+"7/8",
+"23/24",
+"2/5"
+],
+"a": 1,
+"x": "Paydalar eşitlenir: 3/4 + 1/6 = 11/12."
+},
+{
+"id": "m551",
+"k": "matematik",
+"q": "Bir ürüne önce %10, sonra yeni fiyat üzerinden %50 zam yapılıyor. Ürünün fiyatı toplam yüzde kaç artmıştır?",
+"o": [
+"%70",
+"%50",
+"%65",
+"%75",
+"%60"
+],
+"a": 2,
+"x": "İlk fiyat 100 olsun: %10 zamla 110, %50 zamla 165 olur; toplam artış %65."
+},
+{
+"id": "m552",
+"k": "matematik",
+"q": "Bir ürüne önce %50, sonra yeni fiyat üzerinden %10 zam yapılıyor. Ürünün fiyatı toplam yüzde kaç artmıştır?",
+"o": [
+"%65",
+"%50",
+"%60",
+"%70",
+"%75"
+],
+"a": 0,
+"x": "İlk fiyat 100 olsun: %50 zamla 150, %10 zamla 165 olur; toplam artış %65."
+},
+{
+"id": "m553",
+"k": "matematik",
+"q": "Bir ürüne önce %20, sonra yeni fiyat üzerinden %10 zam yapılıyor. Ürünün fiyatı toplam yüzde kaç artmıştır?",
+"o": [
+"%20",
+"%30",
+"%32",
+"%27",
+"%37"
+],
+"a": 2,
+"x": "İlk fiyat 100 olsun: %20 zamla 120, %10 zamla 132 olur; toplam artış %32."
+},
+{
+"id": "m554",
+"k": "matematik",
+"q": "Bir ürüne önce %20, sonra yeni fiyat üzerinden %20 zam yapılıyor. Ürünün fiyatı toplam yüzde kaç artmıştır?",
+"o": [
+"%40",
+"%54",
+"%39",
+"%49",
+"%44"
+],
+"a": 4,
+"x": "İlk fiyat 100 olsun: %20 zamla 120, %20 zamla 144 olur; toplam artış %44."
+},
+{
+"id": "m555",
+"k": "matematik",
+"q": "Saat tam 1.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"60",
+"30",
+"120",
+"90",
+"45"
+],
+"a": 1,
+"x": "Her saat aralığı 30°’dir. 1.00’da aradaki açı 1 × 30 = 30°; küçük açı 30°."
+},
+{
+"id": "m556",
+"k": "matematik",
+"q": "Saat tam 2.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"150",
+"90",
+"30",
+"75",
+"60"
+],
+"a": 4,
+"x": "Her saat aralığı 30°’dir. 2.00’da aradaki açı 2 × 30 = 60°; küçük açı 60°."
+},
+{
+"id": "m557",
+"k": "matematik",
+"q": "Saat tam 3.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"60",
+"180",
+"90",
+"105",
+"120"
+],
+"a": 2,
+"x": "Her saat aralığı 30°’dir. 3.00’da aradaki açı 3 × 30 = 90°; küçük açı 90°."
+},
+{
+"id": "m558",
+"k": "matematik",
+"q": "Saat tam 4.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"135",
+"150",
+"210",
+"120",
+"90"
+],
+"a": 3,
+"x": "Her saat aralığı 30°’dir. 4.00’da aradaki açı 4 × 30 = 120°; küçük açı 120°."
+},
+{
+"id": "m559",
+"k": "matematik",
+"q": "Saat tam 5.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"120",
+"150",
+"165",
+"180",
+"240"
+],
+"a": 1,
+"x": "Her saat aralığı 30°’dir. 5.00’da aradaki açı 5 × 30 = 150°; küçük açı 150°."
+},
+{
+"id": "m560",
+"k": "matematik",
+"q": "Saat tam 6.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"270",
+"195",
+"150",
+"210",
+"180"
+],
+"a": 4,
+"x": "Her saat aralığı 30°’dir. 6.00’da aradaki açı 6 × 30 = 180°; küçük açı 180°."
+},
+{
+"id": "m561",
+"k": "matematik",
+"q": "Saat tam 7.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"150",
+"180",
+"120",
+"210",
+"165"
+],
+"a": 0,
+"x": "Her saat aralığı 30°’dir. 7.00’da aradaki açı 7 × 30 = 210°; küçük açı 150°."
+},
+{
+"id": "m562",
+"k": "matematik",
+"q": "Saat tam 8.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"240",
+"150",
+"90",
+"135",
+"120"
+],
+"a": 4,
+"x": "Her saat aralığı 30°’dir. 8.00’da aradaki açı 8 × 30 = 240°; küçük açı 120°."
+},
+{
+"id": "m563",
+"k": "matematik",
+"q": "Saat tam 9.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"60",
+"120",
+"270",
+"90",
+"105"
+],
+"a": 3,
+"x": "Her saat aralığı 30°’dir. 9.00’da aradaki açı 9 × 30 = 270°; küçük açı 90°."
+},
+{
+"id": "m564",
+"k": "matematik",
+"q": "Saat tam 10.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"75",
+"90",
+"300",
+"30",
+"60"
+],
+"a": 4,
+"x": "Her saat aralığı 30°’dir. 10.00’da aradaki açı 10 × 30 = 300°; küçük açı 60°."
+},
+{
+"id": "m565",
+"k": "matematik",
+"q": "Saat tam 11.00’da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+"o": [
+"60",
+"45",
+"30",
+"330",
+"90"
+],
+"a": 2,
+"x": "Her saat aralığı 30°’dir. 11.00’da aradaki açı 11 × 30 = 330°; küçük açı 30°."
+},
+{
+"id": "m566",
+"k": "matematik",
+"q": "Alanı 161 m² olan dikdörtgen bir bahçenin kısa kenarı 7 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"60",
+"161",
+"30",
+"92",
+"62"
+],
+"a": 0,
+"x": "Uzun kenar 161 / 7 = 23 m; çevre 2 × (7 + 23) = 60 m."
+},
+{
+"id": "m567",
+"k": "matematik",
+"q": "Alanı 264 m² olan dikdörtgen bir bahçenin kısa kenarı 12 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"88",
+"264",
+"34",
+"70",
+"68"
+],
+"a": 4,
+"x": "Uzun kenar 264 / 12 = 22 m; çevre 2 × (12 + 22) = 68 m."
+},
+{
+"id": "m568",
+"k": "matematik",
+"q": "Alanı 24 m² olan dikdörtgen bir bahçenin kısa kenarı 3 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"24",
+"20",
+"22",
+"11",
+"32"
+],
+"a": 2,
+"x": "Uzun kenar 24 / 3 = 8 m; çevre 2 × (3 + 8) = 22 m."
+},
+{
+"id": "m569",
+"k": "matematik",
+"q": "Alanı 285 m² olan dikdörtgen bir bahçenin kısa kenarı 15 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"68",
+"285",
+"34",
+"76",
+"70"
+],
+"a": 0,
+"x": "Uzun kenar 285 / 15 = 19 m; çevre 2 × (15 + 19) = 68 m."
+},
+{
+"id": "m570",
+"k": "matematik",
+"q": "Alanı 126 m² olan dikdörtgen bir bahçenin kısa kenarı 7 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"126",
+"52",
+"72",
+"50",
+"25"
+],
+"a": 3,
+"x": "Uzun kenar 126 / 7 = 18 m; çevre 2 × (7 + 18) = 50 m."
+},
+{
+"id": "m571",
+"k": "matematik",
+"q": "Alanı 264 m² olan dikdörtgen bir bahçenin kısa kenarı 11 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"72",
+"35",
+"70",
+"96",
+"264"
+],
+"a": 2,
+"x": "Uzun kenar 264 / 11 = 24 m; çevre 2 × (11 + 24) = 70 m."
+},
+{
+"id": "m572",
+"k": "matematik",
+"q": "Alanı 21 m² olan dikdörtgen bir bahçenin kısa kenarı 3 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"28",
+"22",
+"10",
+"21",
+"20"
+],
+"a": 4,
+"x": "Uzun kenar 21 / 3 = 7 m; çevre 2 × (3 + 7) = 20 m."
+},
+{
+"id": "m573",
+"k": "matematik",
+"q": "Alanı 18 m² olan dikdörtgen bir bahçenin kısa kenarı 3 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"24",
+"9",
+"16",
+"18",
+"20"
+],
+"a": 3,
+"x": "Uzun kenar 18 / 3 = 6 m; çevre 2 × (3 + 6) = 18 m."
+},
+{
+"id": "m574",
+"k": "matematik",
+"q": "Alanı 90 m² olan dikdörtgen bir bahçenin kısa kenarı 9 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"38",
+"36",
+"40",
+"19",
+"90"
+],
+"a": 0,
+"x": "Uzun kenar 90 / 9 = 10 m; çevre 2 × (9 + 10) = 38 m."
+},
+{
+"id": "m575",
+"k": "matematik",
+"q": "Alanı 138 m² olan dikdörtgen bir bahçenin kısa kenarı 6 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"58",
+"29",
+"92",
+"138",
+"60"
+],
+"a": 0,
+"x": "Uzun kenar 138 / 6 = 23 m; çevre 2 × (6 + 23) = 58 m."
+},
+{
+"id": "m576",
+"k": "matematik",
+"q": "Alanı 252 m² olan dikdörtgen bir bahçenin kısa kenarı 12 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"252",
+"33",
+"84",
+"68",
+"66"
+],
+"a": 4,
+"x": "Uzun kenar 252 / 12 = 21 m; çevre 2 × (12 + 21) = 66 m."
+},
+{
+"id": "m577",
+"k": "matematik",
+"q": "Alanı 418 m² olan dikdörtgen bir bahçenin kısa kenarı 19 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"82",
+"84",
+"88",
+"41",
+"418"
+],
+"a": 0,
+"x": "Uzun kenar 418 / 19 = 22 m; çevre 2 × (19 + 22) = 82 m."
+},
+{
+"id": "m578",
+"k": "matematik",
+"q": "Alanı 187 m² olan dikdörtgen bir bahçenin kısa kenarı 11 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"187",
+"58",
+"56",
+"68",
+"28"
+],
+"a": 2,
+"x": "Uzun kenar 187 / 11 = 17 m; çevre 2 × (11 + 17) = 56 m."
+},
+{
+"id": "m579",
+"k": "matematik",
+"q": "Alanı 320 m² olan dikdörtgen bir bahçenin kısa kenarı 16 m’dir. Bahçenin çevresi kaç m’dir?",
+"o": [
+"36",
+"72",
+"74",
+"320",
+"80"
+],
+"a": 1,
+"x": "Uzun kenar 320 / 16 = 20 m; çevre 2 × (16 + 20) = 72 m."
+},
+{
+"id": "c108",
+"k": "cografya",
+"q": "Diyarbakır ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Akdeniz Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 4,
+"x": "Diyarbakır, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c109",
+"k": "cografya",
+"q": "Kilis ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 3,
+"x": "Kilis, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c110",
+"k": "cografya",
+"q": "Hakkari ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi"
+],
+"a": 3,
+"x": "Hakkari, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c111",
+"k": "cografya",
+"q": "Uşak ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Ege Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 1,
+"x": "Uşak, Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c112",
+"k": "cografya",
+"q": "Burdur ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Ege Bölgesi",
+"İç Anadolu Bölgesi"
+],
+"a": 2,
+"x": "Burdur, Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c113",
+"k": "cografya",
+"q": "Van ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 2,
+"x": "Van, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c114",
+"k": "cografya",
+"q": "Eskişehir ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Doğu Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"İç Anadolu Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 3,
+"x": "Eskişehir, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c115",
+"k": "cografya",
+"q": "Hatay ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Doğu Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Akdeniz Bölgesi",
+"Ege Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 2,
+"x": "Hatay, Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c116",
+"k": "cografya",
+"q": "Kırşehir ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"İç Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Akdeniz Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 1,
+"x": "Kırşehir, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c117",
+"k": "cografya",
+"q": "Ardahan ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Ege Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 4,
+"x": "Ardahan, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c118",
+"k": "cografya",
+"q": "Ağrı ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Doğu Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 0,
+"x": "Ağrı, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c119",
+"k": "cografya",
+"q": "Muğla ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 4,
+"x": "Muğla, Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c120",
+"k": "cografya",
+"q": "Bursa ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"Marmara Bölgesi",
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 1,
+"x": "Bursa, Marmara Bölgesi’nde yer alır."
+},
+{
+"id": "c121",
+"k": "cografya",
+"q": "Iğdır ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi",
+"Ege Bölgesi"
+],
+"a": 1,
+"x": "Iğdır, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c122",
+"k": "cografya",
+"q": "Bayburt ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Karadeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi"
+],
+"a": 1,
+"x": "Bayburt, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c123",
+"k": "cografya",
+"q": "Karaman ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 1,
+"x": "Karaman, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c124",
+"k": "cografya",
+"q": "Mersin ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 0,
+"x": "Mersin, Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c125",
+"k": "cografya",
+"q": "Şırnak ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"Marmara Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 0,
+"x": "Şırnak, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c126",
+"k": "cografya",
+"q": "Adana ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 3,
+"x": "Adana, Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c127",
+"k": "cografya",
+"q": "Aksaray ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 3,
+"x": "Aksaray, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c128",
+"k": "cografya",
+"q": "Çorum ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"İç Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 2,
+"x": "Çorum, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c129",
+"k": "cografya",
+"q": "Muş ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 2,
+"x": "Muş, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c130",
+"k": "cografya",
+"q": "Balıkesir ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 4,
+"x": "Balıkesir, Marmara Bölgesi’nde yer alır."
+},
+{
+"id": "c131",
+"k": "cografya",
+"q": "Bolu ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 3,
+"x": "Bolu, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c132",
+"k": "cografya",
+"q": "Tekirdağ ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 2,
+"x": "Tekirdağ, Marmara Bölgesi’nde yer alır."
+},
+{
+"id": "c133",
+"k": "cografya",
+"q": "Sinop ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"İç Anadolu Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 2,
+"x": "Sinop, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c134",
+"k": "cografya",
+"q": "Artvin ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 4,
+"x": "Artvin, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c135",
+"k": "cografya",
+"q": "Sakarya ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Ege Bölgesi"
+],
+"a": 0,
+"x": "Sakarya, Marmara Bölgesi’nde yer alır."
+},
+{
+"id": "c136",
+"k": "cografya",
+"q": "Yozgat ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Akdeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 0,
+"x": "Yozgat, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c137",
+"k": "cografya",
+"q": "Sivas ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Ege Bölgesi",
+"Akdeniz Bölgesi",
+"İç Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 2,
+"x": "Sivas, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c138",
+"k": "cografya",
+"q": "Karabük ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Akdeniz Bölgesi",
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 1,
+"x": "Karabük, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c139",
+"k": "cografya",
+"q": "Antalya ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Ege Bölgesi",
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 3,
+"x": "Antalya, Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c140",
+"k": "cografya",
+"q": "Amasya ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Doğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi"
+],
+"a": 0,
+"x": "Amasya, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c141",
+"k": "cografya",
+"q": "Kayseri ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi"
+],
+"a": 0,
+"x": "Kayseri, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c142",
+"k": "cografya",
+"q": "Elazığ ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Ege Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 4,
+"x": "Elazığ, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c143",
+"k": "cografya",
+"q": "Zonguldak ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Marmara Bölgesi",
+"İç Anadolu Bölgesi"
+],
+"a": 2,
+"x": "Zonguldak, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c144",
+"k": "cografya",
+"q": "Kırıkkale ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Ege Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 0,
+"x": "Kırıkkale, İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c145",
+"k": "cografya",
+"q": "Manisa ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"İç Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Ege Bölgesi",
+"Akdeniz Bölgesi"
+],
+"a": 3,
+"x": "Manisa, Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c146",
+"k": "cografya",
+"q": "Gaziantep ili hangi coğrafi bölgede yer alır?",
+"o": [
+"İç Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Ege Bölgesi"
+],
+"a": 3,
+"x": "Gaziantep, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c147",
+"k": "cografya",
+"q": "Afyonkarahisar ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Karadeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Marmara Bölgesi",
+"Ege Bölgesi"
+],
+"a": 4,
+"x": "Afyonkarahisar, Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c148",
+"k": "cografya",
+"q": "Düzce ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 4,
+"x": "Düzce, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c149",
+"k": "cografya",
+"q": "Şanlıurfa ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Marmara Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"Akdeniz Bölgesi",
+"Güneydoğu Anadolu Bölgesi"
+],
+"a": 4,
+"x": "Şanlıurfa, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c150",
+"k": "cografya",
+"q": "Bartın ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Güneydoğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"İç Anadolu Bölgesi",
+"Karadeniz Bölgesi",
+"Doğu Anadolu Bölgesi"
+],
+"a": 3,
+"x": "Bartın, Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c151",
+"k": "cografya",
+"q": "Bitlis ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Akdeniz Bölgesi",
+"İç Anadolu Bölgesi",
+"Doğu Anadolu Bölgesi",
+"Ege Bölgesi",
+"Marmara Bölgesi"
+],
+"a": 2,
+"x": "Bitlis, Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c152",
+"k": "cografya",
+"q": "Batman ili hangi coğrafi bölgede yer alır?",
+"o": [
+"Ege Bölgesi",
+"Marmara Bölgesi",
+"Güneydoğu Anadolu Bölgesi",
+"Akdeniz Bölgesi",
+"Karadeniz Bölgesi"
+],
+"a": 2,
+"x": "Batman, Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c153",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Marmara Bölgesi’nde yer almaz?",
+"o": [
+"Bursa",
+"Karabük",
+"Balıkesir",
+"Yalova",
+"Tekirdağ"
+],
+"a": 1,
+"x": "Bursa, Yalova, Balıkesir, Tekirdağ Marmara Bölgesi’ndedir; Karabük ise Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c154",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Marmara Bölgesi’nde yer almaz?",
+"o": [
+"Çanakkale",
+"Yalova",
+"Aydın",
+"Bursa",
+"Kocaeli"
+],
+"a": 2,
+"x": "Kocaeli, Bursa, Çanakkale, Yalova Marmara Bölgesi’ndedir; Aydın ise Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c155",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Marmara Bölgesi’nde yer almaz?",
+"o": [
+"Bursa",
+"Kocaeli",
+"Sakarya",
+"Karaman",
+"Balıkesir"
+],
+"a": 3,
+"x": "Sakarya, Kocaeli, Bursa, Balıkesir Marmara Bölgesi’ndedir; Karaman ise İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c156",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Ege Bölgesi’nde yer almaz?",
+"o": [
+"İzmir",
+"Muğla",
+"Kütahya",
+"Afyonkarahisar",
+"Van"
+],
+"a": 4,
+"x": "Afyonkarahisar, İzmir, Kütahya, Muğla Ege Bölgesi’ndedir; Van ise Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c157",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Ege Bölgesi’nde yer almaz?",
+"o": [
+"Denizli",
+"Aydın",
+"İzmir",
+"Erzurum",
+"Manisa"
+],
+"a": 3,
+"x": "Denizli, Aydın, İzmir, Manisa Ege Bölgesi’ndedir; Erzurum ise Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c158",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Ege Bölgesi’nde yer almaz?",
+"o": [
+"Denizli",
+"Uşak",
+"Bartın",
+"Muğla",
+"İzmir"
+],
+"a": 2,
+"x": "İzmir, Denizli, Muğla, Uşak Ege Bölgesi’ndedir; Bartın ise Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c159",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Akdeniz Bölgesi’nde yer almaz?",
+"o": [
+"Kahramanmaraş",
+"Isparta",
+"Mersin",
+"Antalya",
+"Malatya"
+],
+"a": 4,
+"x": "Mersin, Kahramanmaraş, Antalya, Isparta Akdeniz Bölgesi’ndedir; Malatya ise Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c160",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Akdeniz Bölgesi’nde yer almaz?",
+"o": [
+"Burdur",
+"Kastamonu",
+"Hatay",
+"Adana",
+"Isparta"
+],
+"a": 1,
+"x": "Adana, Hatay, Isparta, Burdur Akdeniz Bölgesi’ndedir; Kastamonu ise Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c161",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Akdeniz Bölgesi’nde yer almaz?",
+"o": [
+"Kahramanmaraş",
+"Adana",
+"Muğla",
+"Hatay",
+"Mersin"
+],
+"a": 2,
+"x": "Kahramanmaraş, Adana, Mersin, Hatay Akdeniz Bölgesi’ndedir; Muğla ise Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c162",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi İç Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Niğde",
+"Ankara",
+"Amasya",
+"Kayseri",
+"Karaman"
+],
+"a": 2,
+"x": "Ankara, Karaman, Niğde, Kayseri İç Anadolu Bölgesi’ndedir; Amasya ise Karadeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c163",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi İç Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Yozgat",
+"Sivas",
+"Niğde",
+"Ankara",
+"Gaziantep"
+],
+"a": 4,
+"x": "Sivas, Niğde, Yozgat, Ankara İç Anadolu Bölgesi’ndedir; Gaziantep ise Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c164",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi İç Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Kayseri",
+"Çankırı",
+"Sivas",
+"Uşak",
+"Nevşehir"
+],
+"a": 3,
+"x": "Nevşehir, Çankırı, Kayseri, Sivas İç Anadolu Bölgesi’ndedir; Uşak ise Ege Bölgesi’nde yer alır."
+},
+{
+"id": "c165",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Karadeniz Bölgesi’nde yer almaz?",
+"o": [
+"Ordu",
+"Tokat",
+"Düzce",
+"Karaman",
+"Bolu"
+],
+"a": 3,
+"x": "Düzce, Bolu, Ordu, Tokat Karadeniz Bölgesi’ndedir; Karaman ise İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c166",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Karadeniz Bölgesi’nde yer almaz?",
+"o": [
+"Bingöl",
+"Amasya",
+"Bolu",
+"Bartın",
+"Sinop"
+],
+"a": 0,
+"x": "Bartın, Sinop, Bolu, Amasya Karadeniz Bölgesi’ndedir; Bingöl ise Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c167",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Karadeniz Bölgesi’nde yer almaz?",
+"o": [
+"Tokat",
+"Hatay",
+"Gümüşhane",
+"Artvin",
+"Samsun"
+],
+"a": 1,
+"x": "Gümüşhane, Tokat, Artvin, Samsun Karadeniz Bölgesi’ndedir; Hatay ise Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c168",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Doğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Iğdır",
+"Elazığ",
+"Tunceli",
+"Ardahan",
+"Kilis"
+],
+"a": 4,
+"x": "Tunceli, Elazığ, Ardahan, Iğdır Doğu Anadolu Bölgesi’ndedir; Kilis ise Güneydoğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c169",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Doğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Hakkari",
+"Erzincan",
+"Edirne",
+"Iğdır",
+"Malatya"
+],
+"a": 2,
+"x": "Hakkari, Malatya, Erzincan, Iğdır Doğu Anadolu Bölgesi’ndedir; Edirne ise Marmara Bölgesi’nde yer alır."
+},
+{
+"id": "c170",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Doğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Van",
+"Malatya",
+"Elazığ",
+"Sivas",
+"Bingöl"
+],
+"a": 3,
+"x": "Elazığ, Malatya, Van, Bingöl Doğu Anadolu Bölgesi’ndedir; Sivas ise İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c171",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Güneydoğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Ardahan",
+"Batman",
+"Siirt",
+"Kilis",
+"Diyarbakır"
+],
+"a": 0,
+"x": "Siirt, Diyarbakır, Kilis, Batman Güneydoğu Anadolu Bölgesi’ndedir; Ardahan ise Doğu Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "c172",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Güneydoğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Adıyaman",
+"Diyarbakır",
+"Şırnak",
+"Siirt",
+"Antalya"
+],
+"a": 4,
+"x": "Şırnak, Siirt, Adıyaman, Diyarbakır Güneydoğu Anadolu Bölgesi’ndedir; Antalya ise Akdeniz Bölgesi’nde yer alır."
+},
+{
+"id": "c173",
+"k": "cografya",
+"q": "Aşağıdaki illerden hangisi Güneydoğu Anadolu Bölgesi’nde yer almaz?",
+"o": [
+"Gaziantep",
+"Karaman",
+"Mardin",
+"Batman",
+"Siirt"
+],
+"a": 1,
+"x": "Batman, Gaziantep, Siirt, Mardin Güneydoğu Anadolu Bölgesi’ndedir; Karaman ise İç Anadolu Bölgesi’nde yer alır."
+},
+{
+"id": "t125",
+"k": "tarih",
+"q": "Çaldıran Savaşı (1514) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"IV. Mehmet",
+"VI. Mehmet (Vahdettin)",
+"I. Selim (Yavuz)",
+"III. Ahmet",
+"II. Mustafa"
+],
+"a": 2,
+"x": "Çaldıran Savaşı (1514), I. Selim (Yavuz) döneminde gerçekleşmiştir."
+},
+{
+"id": "t126",
+"k": "tarih",
+"q": "Mercidabık Savaşı (1516) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"II. Abdülhamit",
+"VI. Mehmet (Vahdettin)",
+"I. Selim (Yavuz)",
+"I. Süleyman (Kanuni)",
+"II. Mahmut"
+],
+"a": 2,
+"x": "Mercidabık Savaşı (1516), I. Selim (Yavuz) döneminde gerçekleşmiştir."
+},
+{
+"id": "t127",
+"k": "tarih",
+"q": "Ridaniye Savaşı (1517) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"II. Mustafa",
+"I. Abdülhamit",
+"I. Selim (Yavuz)",
+"VI. Mehmet (Vahdettin)",
+"I. Bayezid (Yıldırım)"
+],
+"a": 2,
+"x": "Ridaniye Savaşı (1517), I. Selim (Yavuz) döneminde gerçekleşmiştir."
+},
+{
+"id": "t128",
+"k": "tarih",
+"q": "Preveze Deniz Savaşı (1538) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"III. Ahmet",
+"I. Ahmet",
+"I. Süleyman (Kanuni)",
+"II. Selim",
+"I. Murat"
+],
+"a": 2,
+"x": "Preveze Deniz Savaşı (1538), I. Süleyman (Kanuni) döneminde gerçekleşmiştir."
+},
+{
+"id": "t129",
+"k": "tarih",
+"q": "I. Kosova Savaşı (1389) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Abdülhamit",
+"I. Murat",
+"Abdülmecit",
+"III. Ahmet",
+"III. Selim"
+],
+"a": 1,
+"x": "I. Kosova Savaşı (1389), I. Murat döneminde gerçekleşmiştir."
+},
+{
+"id": "t130",
+"k": "tarih",
+"q": "Ankara Savaşı (1402) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Selim (Yavuz)",
+"II. Mahmut",
+"II. Abdülhamit",
+"I. Abdülhamit",
+"I. Bayezid (Yıldırım)"
+],
+"a": 4,
+"x": "Ankara Savaşı (1402), I. Bayezid (Yıldırım) döneminde gerçekleşmiştir."
+},
+{
+"id": "t131",
+"k": "tarih",
+"q": "II. Kosova Savaşı (1448) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Bayezid (Yıldırım)",
+"VI. Mehmet (Vahdettin)",
+"I. Süleyman (Kanuni)",
+"II. Murat",
+"I. Murat"
+],
+"a": 3,
+"x": "II. Kosova Savaşı (1448), II. Murat döneminde gerçekleşmiştir."
+},
+{
+"id": "t132",
+"k": "tarih",
+"q": "Otlukbeli Savaşı (1473) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"II. Mahmut",
+"II. Mehmet (Fatih)",
+"I. Murat",
+"IV. Mehmet",
+"III. Selim"
+],
+"a": 1,
+"x": "Otlukbeli Savaşı (1473), II. Mehmet (Fatih) döneminde gerçekleşmiştir."
+},
+{
+"id": "t133",
+"k": "tarih",
+"q": "Yeniçeri Ocağı’nın kaldırılması (1826) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Ahmet",
+"II. Mahmut",
+"I. Murat",
+"III. Ahmet",
+"II. Mustafa"
+],
+"a": 1,
+"x": "Yeniçeri Ocağı’nın kaldırılması (1826), II. Mahmut döneminde gerçekleşmiştir."
+},
+{
+"id": "t134",
+"k": "tarih",
+"q": "Islahat Fermanı’nın ilanı (1856) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Süleyman (Kanuni)",
+"III. Selim",
+"Abdülmecit",
+"II. Abdülhamit",
+"Orhan Bey"
+],
+"a": 2,
+"x": "Islahat Fermanı’nın ilanı (1856), Abdülmecit döneminde gerçekleşmiştir."
+},
+{
+"id": "t135",
+"k": "tarih",
+"q": "I. Meşrutiyet’in ilanı (1876) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"III. Selim",
+"II. Abdülhamit",
+"IV. Murat",
+"I. Süleyman (Kanuni)",
+"I. Selim (Yavuz)"
+],
+"a": 1,
+"x": "I. Meşrutiyet’in ilanı (1876), II. Abdülhamit döneminde gerçekleşmiştir."
+},
+{
+"id": "t136",
+"k": "tarih",
+"q": "Karlofça Antlaşması (1699) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"III. Ahmet",
+"II. Mehmet (Fatih)",
+"I. Ahmet",
+"II. Mustafa",
+"I. Selim (Yavuz)"
+],
+"a": 3,
+"x": "Karlofça Antlaşması (1699), II. Mustafa döneminde gerçekleşmiştir."
+},
+{
+"id": "t137",
+"k": "tarih",
+"q": "Pasarofça Antlaşması (1718) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"VI. Mehmet (Vahdettin)",
+"II. Murat",
+"IV. Murat",
+"III. Ahmet",
+"I. Ahmet"
+],
+"a": 3,
+"x": "Pasarofça Antlaşması (1718), III. Ahmet döneminde gerçekleşmiştir."
+},
+{
+"id": "t138",
+"k": "tarih",
+"q": "Küçük Kaynarca Antlaşması (1774) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"IV. Mehmet",
+"I. Murat",
+"II. Selim",
+"VI. Mehmet (Vahdettin)",
+"I. Abdülhamit"
+],
+"a": 4,
+"x": "Küçük Kaynarca Antlaşması (1774), I. Abdülhamit döneminde gerçekleşmiştir."
+},
+{
+"id": "t139",
+"k": "tarih",
+"q": "Zitvatorok Antlaşması (1606) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"II. Mahmut",
+"I. Selim (Yavuz)",
+"I. Ahmet",
+"II. Abdülhamit",
+"I. Süleyman (Kanuni)"
+],
+"a": 2,
+"x": "Zitvatorok Antlaşması (1606), I. Ahmet döneminde gerçekleşmiştir."
+},
+{
+"id": "t140",
+"k": "tarih",
+"q": "Kasr-ı Şirin Antlaşması (1639) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Süleyman (Kanuni)",
+"IV. Murat",
+"I. Abdülhamit",
+"II. Selim",
+"I. Murat"
+],
+"a": 1,
+"x": "Kasr-ı Şirin Antlaşması (1639), IV. Murat döneminde gerçekleşmiştir."
+},
+{
+"id": "t141",
+"k": "tarih",
+"q": "Bursa’nın fethi (1326) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"II. Mahmut",
+"Orhan Bey",
+"II. Mehmet (Fatih)",
+"II. Selim",
+"I. Murat"
+],
+"a": 1,
+"x": "Bursa’nın fethi (1326), Orhan Bey döneminde gerçekleşmiştir."
+},
+{
+"id": "t142",
+"k": "tarih",
+"q": "Kıbrıs’ın fethi (1571) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"IV. Mehmet",
+"I. Abdülhamit",
+"II. Selim",
+"I. Süleyman (Kanuni)",
+"Orhan Bey"
+],
+"a": 2,
+"x": "Kıbrıs’ın fethi (1571), II. Selim döneminde gerçekleşmiştir."
+},
+{
+"id": "t143",
+"k": "tarih",
+"q": "Belgrad’ın fethi (1521) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Ahmet",
+"I. Süleyman (Kanuni)",
+"I. Abdülhamit",
+"Orhan Bey",
+"II. Mahmut"
+],
+"a": 1,
+"x": "Belgrad’ın fethi (1521), I. Süleyman (Kanuni) döneminde gerçekleşmiştir."
+},
+{
+"id": "t144",
+"k": "tarih",
+"q": "Rodos’un fethi (1522) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"IV. Mehmet",
+"II. Mustafa",
+"Orhan Bey",
+"I. Süleyman (Kanuni)",
+"II. Murat"
+],
+"a": 3,
+"x": "Rodos’un fethi (1522), I. Süleyman (Kanuni) döneminde gerçekleşmiştir."
+},
+{
+"id": "t145",
+"k": "tarih",
+"q": "I. Viyana Kuşatması (1529) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Ahmet",
+"II. Murat",
+"I. Süleyman (Kanuni)",
+"I. Abdülhamit",
+"II. Selim"
+],
+"a": 2,
+"x": "I. Viyana Kuşatması (1529), I. Süleyman (Kanuni) döneminde gerçekleşmiştir."
+},
+{
+"id": "t146",
+"k": "tarih",
+"q": "II. Viyana Kuşatması (1683) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"IV. Mehmet",
+"I. Ahmet",
+"II. Abdülhamit",
+"I. Abdülhamit",
+"IV. Murat"
+],
+"a": 0,
+"x": "II. Viyana Kuşatması (1683), IV. Mehmet döneminde gerçekleşmiştir."
+},
+{
+"id": "t147",
+"k": "tarih",
+"q": "Mondros Ateşkes Antlaşması (1918) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"I. Ahmet",
+"Orhan Bey",
+"VI. Mehmet (Vahdettin)",
+"II. Murat",
+"II. Selim"
+],
+"a": 2,
+"x": "Mondros Ateşkes Antlaşması (1918), VI. Mehmet (Vahdettin) döneminde gerçekleşmiştir."
+},
+{
+"id": "t148",
+"k": "tarih",
+"q": "Sevr Antlaşması’nın imzalanması (1920) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+"o": [
+"Orhan Bey",
+"I. Abdülhamit",
+"VI. Mehmet (Vahdettin)",
+"IV. Murat",
+"IV. Mehmet"
+],
+"a": 2,
+"x": "Sevr Antlaşması’nın imzalanması (1920), VI. Mehmet (Vahdettin) döneminde gerçekleşmiştir."
+},
+{
+"id": "v084",
+"k": "vatandaslik",
+"q": "Anayasa’ya göre milletvekili seçilebilme yaşı kaçtır?",
+"o": [
+"18",
+"20",
+"30",
+"25",
+"21"
+],
+"a": 0,
+"x": "2017 değişikliğiyle 18 yaşını dolduran her Türk milletvekili seçilebilir (Anayasa md. 76)."
+},
+{
+"id": "v085",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanı seçilebilmek için gereken en küçük yaş kaçtır?",
+"o": [
+"50",
+"35",
+"45",
+"30",
+"40"
+],
+"a": 4,
+"x": "Cumhurbaşkanı kırk yaşını doldurmuş, yükseköğrenim yapmış Türk vatandaşları arasından seçilir (Anayasa md. 101)."
+},
+{
+"id": "v086",
+"k": "vatandaslik",
+"q": "TBMM toplantı yeter sayısı nedir?",
+"o": [
+"Üye tamsayısının dörtte biri (150)",
+"Üye tamsayısının beşte üçü (360)",
+"Üye tamsayısının üçte ikisi (400)",
+"Üye tamsayısının yarısı (300)",
+"Üye tamsayısının üçte biri (200)"
+],
+"a": 4,
+"x": "TBMM üye tamsayısının en az üçte biri ile toplanır (Anayasa md. 96)."
+},
+{
+"id": "v087",
+"k": "vatandaslik",
+"q": "TBMM’de üçte iki (400) çoğunlukla kabul edilen Anayasa değişikliği için hangisi doğrudur?",
+"o": [
+"Yeniden görüşülmeden yürürlüğe giremez",
+"Anayasa Mahkemesi onayından geçmek zorundadır",
+"Cumhurbaşkanı halkoyuna sunabilir; sunmazsa doğrudan yayımlanır",
+"Mutlaka halkoyuna sunulur",
+"Bir yıl sonra yürürlüğe girer"
+],
+"a": 2,
+"x": "Üye tamsayısının üçte iki çoğunluğuyla kabul edilen değişikliği Cumhurbaşkanı halkoyuna sunabilir (Anayasa md. 175)."
+},
+{
+"id": "v088",
+"k": "vatandaslik",
+"q": "Anayasa’nın değiştirilemeyecek ve değiştirilmesi teklif edilemeyecek hükümleri ilk kaç maddedir?",
+"o": [
+"İlk 2 madde",
+"İlk 4 madde",
+"İlk 5 madde",
+"İlk 3 madde",
+"İlk 10 madde"
+],
+"a": 3,
+"x": "Anayasa md. 4’e göre ilk üç madde değiştirilemez ve değiştirilmesi teklif edilemez."
+},
+{
+"id": "v089",
+"k": "vatandaslik",
+"q": "Türkiye’de Anayasa Mahkemesi ilk kez hangi anayasa ile kurulmuştur?",
+"o": [
+"1921 Anayasası",
+"1982 Anayasası",
+"1876 Kanun-i Esasi",
+"1924 Anayasası",
+"1961 Anayasası"
+],
+"a": 4,
+"x": "Anayasa Mahkemesi 1961 Anayasası ile kurulmuştur."
+},
+{
+"id": "v090",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanının halk tarafından seçilmesini öngören Anayasa değişikliği hangi yıl halkoyuyla kabul edilmiştir?",
+"o": [
+"2014",
+"2007",
+"2017",
+"2010",
+"2002"
+],
+"a": 1,
+"x": "Cumhurbaşkanının halk tarafından seçilmesi 2007 halkoylamasıyla kabul edilmiş, ilk seçim 2014’te yapılmıştır."
+},
+{
+"id": "v091",
+"k": "vatandaslik",
+"q": "Cumhurbaşkanlığı Hükûmet Sistemi’ni getiren Anayasa değişikliği hangi yıl halkoyuna sunulmuştur?",
+"o": [
+"2017",
+"2014",
+"2010",
+"2018",
+"2007"
+],
+"a": 0,
+"x": "Cumhurbaşkanlığı Hükûmet Sistemi’ni getiren değişiklik 16 Nisan 2017’de halkoyuyla kabul edilmiştir."
+},
+{
+"id": "d082",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ezcane",
+"rotar",
+"eşortman",
+"şöför",
+"birkaç"
+],
+"a": 4,
+"x": "Doğru yazım “birkaç”dir. Diğerlerinin doğrusu: eczane, şoför, eşofman, rötar (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d083",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yumurta",
+"süpriz",
+"antreman",
+"metod",
+"herkez"
+],
+"a": 0,
+"x": "Doğru yazım “yumurta”dir. Diğerlerinin doğrusu: herkes, antrenman, sürpriz, metot (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d084",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"çikolata",
+"labaratuvar",
+"rast gele",
+"hiç bir",
+"pisikoloji"
+],
+"a": 0,
+"x": "Doğru yazım “çikolata”dir. Diğerlerinin doğrusu: rastgele, hiçbir, psikoloji, laboratuvar (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d085",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hoşçakal",
+"şöför",
+"ampül",
+"kılavuz",
+"labaratuvar"
+],
+"a": 3,
+"x": "Doğru yazım “kılavuz”dir. Diğerlerinin doğrusu: şoför, hoşça kal, laboratuvar, ampul (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d086",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"tıraş",
+"ardarda",
+"dinazor",
+"orjinal"
+],
+"a": 1,
+"x": "Doğru yazım “tıraş”dir. Diğerlerinin doğrusu: art arda, eşofman, orijinal, dinozor (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d087",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yımırta",
+"metod",
+"kuvaför",
+"rotar",
+"eşofman"
+],
+"a": 4,
+"x": "Doğru yazım “eşofman”dir. Diğerlerinin doğrusu: kuaför, rötar, metot, yumurta (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d088",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"büsküvi",
+"traş",
+"orjinal",
+"deterjan",
+"dinazor"
+],
+"a": 3,
+"x": "Doğru yazım “deterjan”dir. Diğerlerinin doğrusu: bisküvi, orijinal, tıraş, dinozor (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d089",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yanlız",
+"sandaviç",
+"meyve",
+"herkez",
+"otobus"
+],
+"a": 2,
+"x": "Doğru yazım “meyve”dir. Diğerlerinin doğrusu: herkes, yalnız, sandviç, otobüs (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d090",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"yanlız",
+"meeting",
+"otobüs",
+"kuvaför",
+"fasülye"
+],
+"a": 2,
+"x": "Doğru yazım “otobüs”dir. Diğerlerinin doğrusu: miting, kuaför, fasulye, yalnız (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d091",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ardarda",
+"yımırta",
+"yalnış",
+"aşçı",
+"ezcane"
+],
+"a": 3,
+"x": "Doğru yazım “aşçı”dir. Diğerlerinin doğrusu: art arda, yanlış, yumurta, eczane (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d092",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pek çok",
+"ahçı",
+"metod",
+"acenta",
+"büsküvi"
+],
+"a": 0,
+"x": "Doğru yazım “pek çok”dir. Diğerlerinin doğrusu: acente, metot, bisküvi, aşçı (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d093",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"çukulata",
+"eczane",
+"birşey",
+"meyva",
+"traş"
+],
+"a": 1,
+"x": "Doğru yazım “eczane”dir. Diğerlerinin doğrusu: çikolata, bir şey, meyve, tıraş (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d094",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"entellektüel",
+"bisklet",
+"kirbik",
+"bir kaç",
+"şoför"
+],
+"a": 4,
+"x": "Doğru yazım “şoför”dir. Diğerlerinin doğrusu: kirpik, bisiklet, birkaç, entelektüel (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d095",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ardarda",
+"sandviç",
+"otobus",
+"pisikoloji",
+"eşortman"
+],
+"a": 1,
+"x": "Doğru yazım “sandviç”dir. Diğerlerinin doğrusu: psikoloji, otobüs, art arda, eşofman (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d096",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"otobus",
+"orjinal",
+"hiç bir",
+"meeting",
+"hoşça kal"
+],
+"a": 4,
+"x": "Doğru yazım “hoşça kal”dir. Diğerlerinin doğrusu: miting, orijinal, otobüs, hiçbir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d097",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"dinozor",
+"kirbik",
+"porfesör",
+"büsküvi",
+"makina"
+],
+"a": 0,
+"x": "Doğru yazım “dinozor”dir. Diğerlerinin doğrusu: profesör, bisküvi, makine, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d098",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"makiyaj",
+"şemşiye",
+"ahçı",
+"çukulata",
+"ampul"
+],
+"a": 4,
+"x": "Doğru yazım “ampul”dir. Diğerlerinin doğrusu: makyaj, şemsiye, aşçı, çikolata (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d099",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"herkez",
+"ardarda",
+"egzoz",
+"şöför"
+],
+"a": 3,
+"x": "Doğru yazım “egzoz”dir. Diğerlerinin doğrusu: eşofman, herkes, art arda, şoför (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d100",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"meyva",
+"psikoloji",
+"büsküvi",
+"otobus",
+"ampül"
+],
+"a": 1,
+"x": "Doğru yazım “psikoloji”dir. Diğerlerinin doğrusu: otobüs, bisküvi, meyve, ampul (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d101",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hiç bir",
+"kontür",
+"antrenman",
+"rotar",
+"orjinal"
+],
+"a": 2,
+"x": "Doğru yazım “antrenman”dir. Diğerlerinin doğrusu: rötar, orijinal, kontör, hiçbir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d102",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"acenta",
+"ampül",
+"rast gele",
+"pantolon",
+"dinazor"
+],
+"a": 3,
+"x": "Doğru yazım “pantolon”dir. Diğerlerinin doğrusu: dinozor, ampul, rastgele, acente (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d103",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"eşortman",
+"ampül",
+"klavuz",
+"ahçı",
+"art arda"
+],
+"a": 4,
+"x": "Doğru yazım “art arda”dir. Diğerlerinin doğrusu: aşçı, eşofman, ampul, kılavuz (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d104",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pekçok",
+"kirbik",
+"ardarda",
+"porfesör",
+"herkes"
+],
+"a": 4,
+"x": "Doğru yazım “herkes”dir. Diğerlerinin doğrusu: art arda, pek çok, profesör, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d105",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"hiçbir",
+"orjinal",
+"ampül",
+"makiyaj",
+"fasülye"
+],
+"a": 0,
+"x": "Doğru yazım “hiçbir”dir. Diğerlerinin doğrusu: fasulye, orijinal, ampul, makyaj (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d106",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"bir kaç",
+"fasulye",
+"herşey",
+"klavuz",
+"entellektüel"
+],
+"a": 1,
+"x": "Doğru yazım “fasulye”dir. Diğerlerinin doğrusu: kılavuz, birkaç, her şey, entelektüel (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d107",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"sandaviç",
+"metod",
+"ardarda",
+"hiç bir",
+"acente"
+],
+"a": 4,
+"x": "Doğru yazım “acente”dir. Diğerlerinin doğrusu: metot, hiçbir, art arda, sandviç (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d108",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"rast gele",
+"makiyaj",
+"orjinal",
+"bir kaç",
+"rötar"
+],
+"a": 4,
+"x": "Doğru yazım “rötar”dir. Diğerlerinin doğrusu: birkaç, rastgele, makyaj, orijinal (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d109",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"şöför",
+"makina",
+"televizyon",
+"yalnış",
+"eşortman"
+],
+"a": 2,
+"x": "Doğru yazım “televizyon”dir. Diğerlerinin doğrusu: şoför, makine, eşofman, yanlış (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d110",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"kirbik",
+"ampül",
+"kafeterya",
+"pisikoloji",
+"orjinal"
+],
+"a": 2,
+"x": "Doğru yazım “kafeterya”dir. Diğerlerinin doğrusu: orijinal, ampul, psikoloji, kirpik (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d111",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"klavuz",
+"meeting",
+"orijinal",
+"entellektüel",
+"yanlız"
+],
+"a": 2,
+"x": "Doğru yazım “orijinal”dir. Diğerlerinin doğrusu: entelektüel, yalnız, miting, kılavuz (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d112",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"pantalon",
+"her şey",
+"ahçı",
+"bir kaç",
+"meyva"
+],
+"a": 1,
+"x": "Doğru yazım “her şey”dir. Diğerlerinin doğrusu: aşçı, pantolon, birkaç, meyve (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d113",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"bisklet",
+"pantalon",
+"sürpriz",
+"traş",
+"meyva"
+],
+"a": 2,
+"x": "Doğru yazım “sürpriz”dir. Diğerlerinin doğrusu: tıraş, bisiklet, meyve, pantolon (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d114",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"ezcane",
+"kirpik",
+"ahçı",
+"ampül",
+"çukulata"
+],
+"a": 1,
+"x": "Doğru yazım “kirpik”dir. Diğerlerinin doğrusu: aşçı, ampul, eczane, çikolata (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d115",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+"o": [
+"labaratuvar",
+"makine",
+"pisikoloji",
+"traş",
+"rast gele"
+],
+"a": 1,
+"x": "Doğru yazım “makine”dir. Diğerlerinin doğrusu: psikoloji, laboratuvar, rastgele, tıraş (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d116",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"yanlız",
+"sandviç",
+"her şey",
+"profesör",
+"aşçı"
+],
+"a": 0,
+"x": "“yanlız” yanlış yazılmıştır; doğrusu “yalnız”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d117",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisklet",
+"kuaför",
+"birkaç",
+"fasulye",
+"entelektüel"
+],
+"a": 0,
+"x": "“bisklet” yanlış yazılmıştır; doğrusu “bisiklet”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d118",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makine",
+"kafeterya",
+"acente",
+"her şey",
+"herkez"
+],
+"a": 4,
+"x": "“herkez” yanlış yazılmıştır; doğrusu “herkes”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d119",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pek çok",
+"televizyon",
+"kılavuz",
+"sandaviç",
+"art arda"
+],
+"a": 3,
+"x": "“sandaviç” yanlış yazılmıştır; doğrusu “sandviç”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d120",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisküvi",
+"makine",
+"antrenman",
+"kirbik",
+"orijinal"
+],
+"a": 3,
+"x": "“kirbik” yanlış yazılmıştır; doğrusu “kirpik”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d121",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"eczane",
+"herşey",
+"dinozor",
+"pek çok",
+"çikolata"
+],
+"a": 1,
+"x": "“herşey” yanlış yazılmıştır; doğrusu “her şey”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d122",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"ampul",
+"birçok",
+"rast gele",
+"kuaför",
+"yalnız"
+],
+"a": 2,
+"x": "“rast gele” yanlış yazılmıştır; doğrusu “rastgele”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d123",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"metot",
+"fasülye",
+"kılavuz",
+"bisküvi",
+"psikoloji"
+],
+"a": 1,
+"x": "“fasülye” yanlış yazılmıştır; doğrusu “fasulye”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d124",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"psikoloji",
+"yalnış",
+"profesör",
+"rötar",
+"dinozor"
+],
+"a": 1,
+"x": "“yalnış” yanlış yazılmıştır; doğrusu “yanlış”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d125",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"herkes",
+"çikolata",
+"birşey",
+"dinozor",
+"profesör"
+],
+"a": 2,
+"x": "“birşey” yanlış yazılmıştır; doğrusu “bir şey”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d126",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şemsiye",
+"ahçı",
+"birkaç",
+"hiçbir",
+"ampul"
+],
+"a": 1,
+"x": "“ahçı” yanlış yazılmıştır; doğrusu “aşçı”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d127",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"eşortman",
+"birkaç",
+"yalnız",
+"miting",
+"eczane"
+],
+"a": 0,
+"x": "“eşortman” yanlış yazılmıştır; doğrusu “eşofman”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d128",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"tıraş",
+"labaratuvar",
+"kılavuz",
+"orijinal"
+],
+"a": 2,
+"x": "“labaratuvar” yanlış yazılmıştır; doğrusu “laboratuvar”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d129",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"sandviç",
+"pantolon",
+"psikoloji",
+"metot",
+"rotar"
+],
+"a": 4,
+"x": "“rotar” yanlış yazılmıştır; doğrusu “rötar”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d130",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"bisiklet",
+"acenta",
+"ampul",
+"sürpriz",
+"yumurta"
+],
+"a": 1,
+"x": "“acenta” yanlış yazılmıştır; doğrusu “acente”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d131",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"rötar",
+"yanlış",
+"psikoloji",
+"yımırta",
+"pantolon"
+],
+"a": 3,
+"x": "“yımırta” yanlış yazılmıştır; doğrusu “yumurta”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d132",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hoşçakal",
+"rötar",
+"otobüs",
+"pek çok",
+"her şey"
+],
+"a": 0,
+"x": "“hoşçakal” yanlış yazılmıştır; doğrusu “hoşça kal”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d133",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"metot",
+"dinozor",
+"art arda",
+"hiç bir",
+"acente"
+],
+"a": 3,
+"x": "“hiç bir” yanlış yazılmıştır; doğrusu “hiçbir”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d134",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"sandviç",
+"dinazor",
+"miting",
+"eczane",
+"orijinal"
+],
+"a": 1,
+"x": "“dinazor” yanlış yazılmıştır; doğrusu “dinozor”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d135",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birçok",
+"hoşça kal",
+"birkaç",
+"klavuz",
+"psikoloji"
+],
+"a": 3,
+"x": "“klavuz” yanlış yazılmıştır; doğrusu “kılavuz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d136",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makiyaj",
+"makine",
+"bir şey",
+"yalnız",
+"her şey"
+],
+"a": 0,
+"x": "“makiyaj” yanlış yazılmıştır; doğrusu “makyaj”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d137",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"televizyon",
+"makyaj",
+"kuvaför",
+"rastgele",
+"ampul"
+],
+"a": 2,
+"x": "“kuvaför” yanlış yazılmıştır; doğrusu “kuaför”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d138",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"profesör",
+"birkaç",
+"kafeterya",
+"entellektüel",
+"yanlış"
+],
+"a": 3,
+"x": "“entellektüel” yanlış yazılmıştır; doğrusu “entelektüel”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d139",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pisikoloji",
+"tıraş",
+"egzoz",
+"hiçbir",
+"eczane"
+],
+"a": 0,
+"x": "“pisikoloji” yanlış yazılmıştır; doğrusu “psikoloji”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d140",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birçok",
+"hoşça kal",
+"laboratuvar",
+"makine",
+"otobus"
+],
+"a": 4,
+"x": "“otobus” yanlış yazılmıştır; doğrusu “otobüs”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d141",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"tıraş",
+"herkes",
+"eczane",
+"kontür",
+"pek çok"
+],
+"a": 3,
+"x": "“kontür” yanlış yazılmıştır; doğrusu “kontör”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d142",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"profesör",
+"meyve",
+"şemsiye",
+"miting",
+"pantalon"
+],
+"a": 4,
+"x": "“pantalon” yanlış yazılmıştır; doğrusu “pantolon”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d143",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"acente",
+"bir kaç",
+"fasulye",
+"eşofman"
+],
+"a": 2,
+"x": "“bir kaç” yanlış yazılmıştır; doğrusu “birkaç”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d144",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"otobüs",
+"egzoz",
+"rastgele",
+"tıraş",
+"bir çok"
+],
+"a": 4,
+"x": "“bir çok” yanlış yazılmıştır; doğrusu “birçok”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d145",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"süpriz",
+"kuaför",
+"bisiklet",
+"makyaj",
+"eczane"
+],
+"a": 0,
+"x": "“süpriz” yanlış yazılmıştır; doğrusu “sürpriz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d146",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"pekçok",
+"makine",
+"art arda",
+"kirpik",
+"çikolata"
+],
+"a": 0,
+"x": "“pekçok” yanlış yazılmıştır; doğrusu “pek çok”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d147",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hiçbir",
+"egzos",
+"kirpik",
+"art arda",
+"birçok"
+],
+"a": 1,
+"x": "“egzos” yanlış yazılmıştır; doğrusu “egzoz”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d148",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"telefizyon",
+"kafeterya",
+"art arda",
+"kontör",
+"birkaç"
+],
+"a": 0,
+"x": "“telefizyon” yanlış yazılmıştır; doğrusu “televizyon”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d149",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"makyaj",
+"herkes",
+"antrenman",
+"yalnız",
+"ezcane"
+],
+"a": 4,
+"x": "“ezcane” yanlış yazılmıştır; doğrusu “eczane”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d150",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"acente",
+"makina",
+"art arda",
+"şemsiye",
+"dinozor"
+],
+"a": 1,
+"x": "“makina” yanlış yazılmıştır; doğrusu “makine”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d151",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"traş",
+"makyaj",
+"meyve",
+"kuaför",
+"antrenman"
+],
+"a": 0,
+"x": "“traş” yanlış yazılmıştır; doğrusu “tıraş”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d152",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"birkaç",
+"büsküvi",
+"profesör",
+"deterjan",
+"metot"
+],
+"a": 1,
+"x": "“büsküvi” yanlış yazılmıştır; doğrusu “bisküvi”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d153",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"şoför",
+"tıraş",
+"her şey",
+"rötar",
+"porfesör"
+],
+"a": 4,
+"x": "“porfesör” yanlış yazılmıştır; doğrusu “profesör”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d154",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"televizyon",
+"çukulata",
+"makyaj",
+"miting",
+"metot"
+],
+"a": 1,
+"x": "“çukulata” yanlış yazılmıştır; doğrusu “çikolata”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d155",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"meeting",
+"televizyon",
+"metot",
+"bisküvi",
+"yumurta"
+],
+"a": 0,
+"x": "“meeting” yanlış yazılmıştır; doğrusu “miting”dir (TDK Yazım Kılavuzu)."
+},
+{
+"id": "d156",
+"k": "turkce",
+"q": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+"o": [
+"hiçbir",
+"rötar",
+"kafeterya",
+"kılavuz",
+"deterjen"
+],
+"a": 4,
+"x": "“deterjen” yanlış yazılmıştır; doğrusu “deterjan”dir (TDK Yazım Kılavuzu)."
 }
 ]
 }
