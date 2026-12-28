@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-28",
 "not": "GYS ortak konular için özgün sorular; ÖSYM veya kurum sınav sorusu değildir. Mevzuat sorularının altında dayanak maddesi yazar.",
 "items": [
 {
@@ -4705,6 +4705,202 @@
 ],
 "a": 0,
 "x": "Anayasa’nın 72. maddesine göre vatan hizmeti her Türk’ün hakkı ve ödevidir; siyasi haklar ve ödevler bölümündedir."
+},
+{
+"id": "k048",
+"k": "dmk",
+"q": "657 sayılı Kanun’a göre memurlara aylıkları ne zaman ödenir?",
+"o": [
+"Üç ayda bir toplu olarak",
+"Her ayın sonunda",
+"Her ayın 15’inde peşin olarak",
+"Her ayın 1’inde peşin olarak",
+"Her ayın 15’inde, çalışılan ay için sonradan"
+],
+"a": 2,
+"x": "Memurlara aylıkları her ayın 15’inde peşin olarak ödenir. (Dayanak: 657 md.164)"
+},
+{
+"id": "k049",
+"k": "dmk",
+"q": "Devlet memurluğundan çıkarma cezası hangi kurulun kararıyla verilir?",
+"o": [
+"Yüksek disiplin kurulu",
+"Etik kurulu",
+"Disiplin amiri",
+"İl disiplin kurulu",
+"Valilik"
+],
+"a": 0,
+"x": "Devlet memurluğundan çıkarma cezası, memurun bağlı olduğu kurumun yüksek disiplin kurulu kararıyla verilir. (Dayanak: 657 md.126)"
+},
+{
+"id": "k050",
+"k": "dmk",
+"q": "Uyarma ve kınama cezalarını kim verir?",
+"o": [
+"Sayıştay",
+"Bakan",
+"Yüksek disiplin kurulu",
+"Danıştay",
+"Disiplin amiri"
+],
+"a": 4,
+"x": "Uyarma ve kınama cezaları disiplin amirleri tarafından verilir. (Dayanak: 657 md.126)"
+},
+{
+"id": "k051",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında şef kadrosuna görevde yükselme ile atanabilmek için en az hangi öğrenim düzeyi gerekir?",
+"o": [
+"İlköğretim",
+"Dört yıllık lisans",
+"Lise",
+"İki yıllık yükseköğretim (ön lisans)",
+"Yüksek lisans"
+],
+"a": 3,
+"x": "Şef kadrosuna atanabilmek için en az iki yıllık yükseköğretim mezunu olmak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k052",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında hizmetli kadrosundaki bir memurun “memur” kadrosuna görevde yükselme ile atanabilmesi için en az hangi öğrenim düzeyi gerekir?",
+"o": [
+"Ön lisans",
+"Lisans",
+"Herhangi bir öğrenim şartı yoktur",
+"İlköğretim",
+"Lise (ortaöğretim)"
+],
+"a": 4,
+"x": "Memur, bilgisayar işletmeni, veri hazırlama ve kontrol işletmeni gibi kadrolar için en az ortaöğretim mezunu olmak ve yardımcı hizmetler kadrolarından birinde çalışıyor olmak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k053",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında şoför kadrosuna görevde yükselme ile atanabilmek için hangi sürücü belgesi şartı aranır?",
+"o": [
+"En az 3 yıllık B sınıfı sürücü belgesi",
+"En az 1 yıllık B sınıfı sürücü belgesi",
+"En az 3 yıllık D sınıfı sürücü belgesi",
+"En az 5 yıllık C sınıfı sürücü belgesi",
+"Herhangi bir sınıf sürücü belgesi"
+],
+"a": 0,
+"x": "Şoför kadrosu için en az ortaöğretim mezunu olmak ve en az 3 yıllık B sınıfı sürücü belgesine sahip olmak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k054",
+"k": "dmk",
+"q": "Koruma ve güvenlik görevlisi kadrosuna görevde yükselme ile atanacaklarda öğrenim şartının yanında hangi kanundaki şartlar aranır?",
+"o": [
+"3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+"5510 sayılı Sosyal Sigortalar Kanunu",
+"5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun",
+"2547 sayılı Yükseköğretim Kanunu",
+"4982 sayılı Bilgi Edinme Hakkı Kanunu"
+],
+"a": 2,
+"x": "Koruma ve güvenlik görevlisi ile koruma ve güvenlik şefi kadroları için 5188 sayılı Kanunda belirtilen şartları taşımak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k055",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında görevde yükselme için alt görevlerde aranan toplam hizmet süresi nedir?",
+"o": [
+"En az 2 yıl, tamamı kurumda",
+"En az 5 yıl",
+"En az 10 yıl",
+"En az 3 yıl, bunun en az 1 yılı kurumda",
+"En az 1 yıl"
+],
+"a": 3,
+"x": "Görevde yükselme için alt görevlerde toplam en az 3 yıl hizmet ve bunun en az 1 yılının kurumda geçmiş olması aranır. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.6)"
+},
+{
+"id": "k056",
+"k": "dmk",
+"q": "Unvan değişikliği sınavında başarılı sayılmak için 100 tam puan üzerinden en az kaç puan alınmalıdır?",
+"o": [
+"50",
+"70",
+"65",
+"75",
+"60"
+],
+"a": 1,
+"x": "Unvan değişikliği sınavında başarılı sayılmak için 100 tam puan üzerinden en az 70 puan almak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.19)"
+},
+{
+"id": "k057",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında başhemşire kadrosuna atanabilmek için hangi şart aranır?",
+"o": [
+"Herhangi bir ön lisans mezunu olmak",
+"Tıp fakültesi mezunu olmak",
+"Hemşirelik alanında fakülte veya dört yıllık yüksekokul mezunu olup hemşire kadrosunda çalışmak",
+"Sağlık meslek lisesi mezunu olmak",
+"Şef kadrosunda 10 yıl çalışmış olmak"
+],
+"a": 2,
+"x": "Başhemşire kadrosu için hemşirelik bölümünden fakülte veya dört yıllık yüksekokul mezunu olmak ve hemşire olarak çalışıyor olmak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k058",
+"k": "dmk",
+"q": "Yükseköğretim kurumlarında müdür yardımcısı kadrosuna görevde yükselme ile atanabilmek için en az hangi öğrenim düzeyi gerekir?",
+"o": [
+"Doktora",
+"İki yıllık ön lisans",
+"Lise",
+"Dört yıllık lisans",
+"Yüksek lisans"
+],
+"a": 3,
+"x": "Müdür yardımcısı kadrosu için en az dört yıllık yükseköğretim mezunu olmak gerekir. (Dayanak: Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.7)"
+},
+{
+"id": "k059",
+"k": "dmk",
+"q": "Sağlık Bakanlığında görevde yükselme sınavına başvurabilmek için Bakanlık ve bağlı kuruluşlarında en az ne kadar çalışmış olmak gerekir?",
+"o": [
+"6 ay",
+"3 yıl",
+"1 yıl",
+"2 yıl",
+"5 yıl"
+],
+"a": 3,
+"x": "Sağlık Bakanlığı görevde yükselme sınavlarında genel şartlardan biri Bakanlık ve bağlı kuruluşlarında en az 2 yıl çalışmış olmaktır. (Dayanak: Sağlık Bakanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği; 2025 sınav duyurusu)"
+},
+{
+"id": "k060",
+"k": "dmk",
+"q": "Görevde yükselme ve unvan değişikliği yönetmelikleri hangi personeli kapsar?",
+"o": [
+"Stajyer öğrencileri",
+"Özel sektör çalışanlarını",
+"657 sayılı Kanuna tabi memurları",
+"Geçici işçileri",
+"4/D sürekli işçileri"
+],
+"a": 2,
+"x": "Görevde yükselme ve unvan değişikliği yönetmelikleri 657 sayılı Devlet Memurları Kanununa tabi memurları kapsar; işçiler bu sınavlara giremez. (Dayanak: Sağlık Bakanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği md.2)"
+},
+{
+"id": "k061",
+"k": "dmk",
+"q": "Sağlık Bakanlığında veri hazırlama ve kontrol işletmeni kadrosu için lise mezuniyetinin yanında hangi belge aranır?",
+"o": [
+"Ehliyet",
+"Özel güvenlik kimlik kartı",
+"Yabancı dil belgesi (YDS)",
+"MEB onaylı en az 120 saatlik bilgisayar kullanım belgesi",
+"İlk yardım sertifikası"
+],
+"a": 3,
+"x": "Veri hazırlama ve kontrol işletmeni için en az ortaöğretim mezunu olmak ve MEB onaylı en az 120 saatlik bilgisayar kullanım belgesine sahip olmak (ya da bilgisayar bölümü mezunu olmak veya iki dönem bilgisayar eğitimi almak) gerekir. (Dayanak: Sağlık Bakanlığı 2025 görevde yükselme sınavı duyurusu)"
 }
 ]
 }
