@@ -3,23 +3,30 @@
  "items": [
   {
    "d": "2026-12-29",
-   "t": "Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında",
-   "s": "",
-   "src": "TRT Haber",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjNSZWdjeFlvUHpxR0VrNDdSY09NWWNpMTFfWmh5aGtPZFBsTlB0U1dVWTV5NzNMOUhmaWFvdDN2eURCdUtyZ0FxczJqNlBDelZjTjRXYk5iM3ZfRi1FQkRUX280eXBacDNBYWZSQ1YtOHBlUkJyWS12REhyMjRpckh6UXMydGFoeFNGVEpmNUZGZmR0RHBuMHdFbzYzLTF2U1BIdVhET0daZjJySlB5SWVaUkJXYXJB?oc=5",
-   "c": "maas",
-   "p": "",
-   "a": 1
+   "t": "📋 29 Aralık: Günün memur gündemi",
+   "s": "Sağlık Bakanlığının 29.061 sözleşmeli alımında KPSS-2026/3 tercihleri yarın 11.00'de açılıyor, 7 Ocak'ta kapanıyor. Ocak zammını netleştirecek Aralık enflasyonu 4 Ocak'ta açıklanacak. Yıllık izinde hafta sonlarının düşülmemesi hâlâ sendika talebi.",
+   "src": "Memur Rehberi",
+   "u": "https://www.memurlar.net/haber/1188762/saglik-bakanligi-personel-aliminda-gozler-osym-kilavuzunda.html",
+   "c": "gundem",
+   "p": ""
   },
   {
    "d": "2026-12-29",
-   "t": "Memurun yıllık izninde hafta sonu sorunu",
-   "s": "",
-   "src": "Memurlar.Net",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGoyemc0eGtyT29XNlVna1k3Wl9sSGNNbWRrY2xLa0tfUEFLcXd2aHFOZ1g5Q1hMb1JCQnR0cUd5bTBwdTJRNXBNOUhja1c4bWttZ1hHcHMyQ0RnanAyUUJoNl9OUzdkbUNOeWN4WEo5bHVTc2JUcC1JaDR6MnFCR1VBd1dHcWxvVFc4Y9IBkgFBVV95cUxQRzZNbmlOcERoTUZ5anIxVGp6c0pSYk90dkhXa3VMMnFCTmo4UFk2a2FKUmxEUE9CNWQ0Ny02d3RwdnVQQXpfLUJfa2V1MjUtLVRfSy1mYTJxUUwyUXFFdkZpd1IzUVduMllaMlpDb05uVS1objJVVmlEbUlOY3RoTndRWVNadExXV3VtNUthdDFfdw?oc=5",
+   "t": "KPSS-2026/3: Sağlık Bakanlığı 29.061 kadro için tercihler 30 Aralık'ta başlıyor",
+   "s": "Hemşire, ebe, tekniker/teknisyen ve diğer kadrolar için tercihler 30 Aralık 11.00 ile 7 Ocak 23.59 arasında ais.osym.gov.tr'den yapılacak; en fazla 30 tercih yapılabiliyor. 170 TL ücreti 8 Ocak'a kadar ödemezseniz tercihiniz geçersiz sayılır, süre uzatılmayacak.",
+   "src": "Memurlar.Net / ÖSYM",
+   "u": "https://www.memurlar.net/haber/1188762/saglik-bakanligi-personel-aliminda-gozler-osym-kilavuzunda.html",
    "c": "gundem",
-   "p": "",
-   "a": 1
+   "p": "s"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında",
+   "s": "TÜİK Aralık enflasyonunu 4 Ocak Pazartesi 10.00'da açıklayacak; Ocak zammı, toplu sözleşmedeki %5'e eklenecek enflasyon farkıyla bu veriye göre kesinleşecek. TCMB anketinde Aralık beklentisi %0,79; o güne kadar dolaşan oranlar tahmindir.",
+   "src": "TRT Haber",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjNSZWdjeFlvUHpxR0VrNDdSY09NWWNpMTFfWmh5aGtPZFBsTlB0U1dVWTV5NzNMOUhmaWFvdDN2eURCdUtyZ0FxczJqNlBDelZjTjRXYk5iM3ZfRi1FQkRUX280eXBacDNBYWZSQ1YtOHBlUkJyWS12REhyMjRpckh6UXMydGFoeFNGVEpmNUZGZmR0RHBuMHdFbzYzLTF2U1BIdVhET0daZjJySlB5SWVaUkJXYXJB?oc=5",
+   "c": "maas",
+   "p": ""
   },
   {
    "d": "2026-12-29",
@@ -36,15 +43,6 @@
    "s": "Memur sendikaları, yıllık izinden hafta sonlarının düşülmesini ve iznin iş günü üzerinden hesaplanmasını istiyor; bunun için 657 sayılı Kanun'da değişiklik talep ediliyor. Henüz bir düzenleme yok.",
    "src": "Türkiye Gazetesi",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVEs2MXdwX1A5Rm54WVM4U20tTUhZWkUtNEI3Y2lNNkFMalo4cldUWjhndlltWjBFdDZuN0Zzc0E5R1NsTy1mWHI4eGxfUnJVX3pkdnhSNlJ3OW9UN2FHY3p3dGx0QS1zT19YUGFtM3BHQ2h3RlplYzY4NloyQlZBeVpVdnNURTlEbGVjOWpFVHd1VHRrOXI0c3JaN0k2Y181TjBZazBtOEgzVExlTzkzRTRDcmZVYjhrQ3FkZ0VGbGV2QVgz?oc=5",
-   "c": "gundem",
-   "p": ""
-  },
-  {
-   "d": "2026-12-28",
-   "t": "ÖSYM’nin KPSS 2026/2 sonuçlarıyla en düşük taban puanlı kadrolar netleşti",
-   "s": "KPSS-2026/2 yerleştirme sonuçlarının ardından en düşük taban puanla alım yapan kadrolar ortaya çıktı; tercih yapan adaylar kendi puanlarını bu listeyle karşılaştırabilir.",
-   "src": "Kamudanhaber",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk9adkkxT1N4X3Rka3F0UVFxUEVhWlBESVpOV2YyMl9RdlpZZEdpOXMwcVRScUJtREE0S19wYzZJTXEtVnRXR1VtYXY3YnBLV1RsVmFVRENLRU9JbDBrSWpnSkZWaldiR3l5LUt6STZ2b0U3RWlPLUprUlAxVnM5QTlyaTN4OVlXcXI1MERxSW1JNm5rckNrZjJZd0M4bmpaRGc?oc=5",
    "c": "gundem",
    "p": ""
   },
@@ -121,15 +119,6 @@
    "p": ""
   },
   {
-   "d": "2026-12-21",
-   "t": "Sivil memurların orduevi yasağı Anayasa Mahkemesine taşındı",
-   "s": "Sivil memurların orduevlerinden yararlanmasını kısıtlayan düzenleme Anayasa Mahkemesi'nin önüne geldi; yüksek mahkemenin kararı henüz verilmedi.",
-   "src": "Memurlar.Net",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXNJeVBueWZMOVgwSnNOeUQ4TTVHOXgyd0JONDNqcE9pYXFkOVJSa2hGQk5rbHQtSkhWLWdlTExxYnp6Y3lEZWxKODY2YlpvU0dRRjI2Vi1HWFk3Q09lekJzcnBtTHhrLXlqenROTUhqZVFwZkpKbk9BYjVhenI1MzlsemE3WGVkYVdTYTlVNEplbTRQMkplQm4tczZkS1NXNzFlbWpR0gGrAUFVX3lxTE1CeEZhcElyTE5JTDNGMGVIbUVFM0JDdFlhemc3enAzM2dzVlhVUHVpc2xGZW1iQWxHalRWdHFvdW5yTU1GeHhCTnVZY0V2a3VTS1ozbzY4UVhxbGhVcW5qTjN0Qm1JZWc5X2NiNGxFcGx5LUNnc1FNMjJocllhMzBoS3FrQzg4MU95NTJ6Z0pmdHhXLTFqZ05RdTRJLXIzaUJ5cHNXMU1USW1yOA?oc=5",
-   "c": "mevzuat",
-   "p": ""
-  },
-  {
    "d": "2026-12-18",
    "t": "Turizm teklifi TBMM'de: Memurlara Yunus Emre Vakfı'nda görev yolu",
    "s": "AK Parti'nin TBMM'ye sunduğu turizm teklifine göre memurlar ve öğretim elemanları kendi istekleriyle 6 aydan 3 yıla kadar Yunus Emre Vakfı'nda görevlendirilebilecek. Bu henüz bir teklif; Meclis'ten geçip yürürlüğe girmeden uygulanmaz.",
@@ -145,15 +134,6 @@
    "src": "Resmî Gazete / Memurlar.net",
    "u": "https://www.memurlar.net/haber/1187487/hemsirelerin-nobet-ucretinde-emsal-karar.html",
    "c": "mevzuat",
-   "p": "s"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Sağlık Bakanlığı 38 bin alımda dağılımı açıkladı: 12.966 hemşire, 3.246 ebe",
-   "s": "29.061 sözleşmeli sağlık personeli KPSS puanıyla, 8.939 sürekli işçi İŞKUR üzerinden alınacak; sözleşmelilerde 9.678 tekniker/teknisyen kadrosu da var. Başvuru ve tercih takvimi henüz açıklanmadı, ÖSYM kılavuzunu bekleyin.",
-   "src": "Memurlar.Net",
-   "u": "https://www.memurlar.net/haber/1187416/saglik-bakanligi-38-bin-personel-aliminda-kadro-dagilimi-belli-oldu.html",
-   "c": "gundem",
    "p": "s"
   },
   {
