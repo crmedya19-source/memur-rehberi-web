@@ -996,7 +996,8 @@
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm",
    "https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don",
    "https://www.memurlar.net/haber/1188909/beklenti-anketine-gore-memur-ve-emekli-zammi-netlesiyor.html",
-   "https://www.memurlar.net/haber/1188172/hukuka-aykiri-atamaya-uymayan-memur-mustafi-sayilabilir-mi.html"
+   "https://www.memurlar.net/haber/1188172/hukuka-aykiri-atamaya-uymayan-memur-mustafi-sayilabilir-mi.html",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQm5SOWpZSDhFNXB0M1V6X09pV2NYUXJyOGg1VjllSXVuUGxKaThUMmVReWVZRHEzYUdhQVRwdjctZjJEeDBTUjRwRFR4ZGZiTzhnVDBycWRZTFpzaGpxT3J6UGprQW8wWVh0WEdla1lLdWR6S0wxWXB5NGMzcWx6TFdkRm5LNVUyRDRYdUI3d2RKcHFNZFJDQnZnUWFkcGk2RmFMREdfN05fSjc0R0c0MU5yY21LMkdoM3lHUWZQOWZKbUo1VUJ2T0hJVzNXdUR3LWM3N01B0gHYAUFVX3lxTE9ubnFRTzNHaEtWZkJjOUxTTlYyWk5RSzBIU1BKTTFORjkxR2JiZG5TQVg2QUloSmNHUThqUFlxbGhCUmFTOTFKaUlMbzUtUzVRTnhjMF90RlRVZ3ZGTzZiQzhMcXlKbzdWZDNXSy1fN0k4enFoTTJYekNDYmh4UU9YTHBCRUtIaFZLV1BTdGgwWnhvek00RXlkcGVaZFNHcjdwbVd1QU0tcmZ0MkNpbm1JQm5PT1VaYWxRLU52MHl4akx4UmI4MDlkVEd5UmNaNEZhU0VtcXZNVw?oc=5"
   ]
  },
  "kuyruk": [
@@ -1255,19 +1256,23 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Danıştay: Hukuka aykırı görünen atamaya da uymak gerekiyor</b>\n\nDanıştay 12. Daire, atamanın yetkisiz yapıldığını düşünüp yeni görevine başlamayan bir doktorun müstafi sayılmasını, atama sonradan iptal edilse de yerinde buldu. Atamanıza itiraz edecekseniz dava açın, ancak mahkeme yürütmeyi durdurana kadar yasal süre içinde göreve başlayın.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188172/hukuka-aykiri-atamaya-uymayan-memur-mustafi-sayilabilir-mi.html\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>﻿Okul müdürünü ölüme götüren kumpas 2,5 ay önce başlamış! Memur ve Öğrenciden 15 milyonluk şantaj - STAR</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQm5SOWpZSDhFNXB0M1V6X09pV2NYUXJyOGg1VjllSXVuUGxKaThUMmVReWVZRHEzYUdhQVRwdjctZjJEeDBTUjRwRFR4ZGZiTzhnVDBycWRZTFpzaGpxT3J6UGprQW8wWVh0WEdla1lLdWR6S0wxWXB5NGMzcWx6TFdkRm5LNVUyRDRYdUI3d2RKcHFNZFJDQnZnUWFkcGk2RmFMREdfN05fSjc0R0c0MU5yY21LMkdoM3lHUWZQOWZKbUo1VUJ2T0hJVzNXdUR3LWM3N01B0gHYAUFVX3lxTE9ubnFRTzNHaEtWZkJjOUxTTlYyWk5RSzBIU1BKTTFORjkxR2JiZG5TQVg2QUloSmNHUThqUFlxbGhCUmFTOTFKaUlMbzUtUzVRTnhjMF90RlRVZ3ZGTzZiQzhMcXlKbzdWZDNXSy1fN0k4enFoTTJYekNDYmh4UU9YTHBCRUtIaFZLV1BTdGgwWnhvek00RXlkcGVaZFNHcjdwbVd1QU0tcmZ0MkNpbm1JQm5PT1VaYWxRLU52MHl4akx4UmI4MDlkVEd5UmNaNEZhU0VtcXZNVw?oc=5\">Haberin devamı</a> · STAR - Haberler\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
-  "t": "2026-12-30",
-  "gonderilen": 8,
-  "kamu": 7,
-  "akademik": 82,
-  "haber": 7,
-  "ozet": true
+  "t": "2026-12-31",
+  "gonderilen": 0,
+  "kamu": 0,
+  "akademik": 0,
+  "haber": 1,
+  "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1798655292.5399764,
- "son_calisma": "2026-12-30T21:28+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2026-12-31T02:54+03:00",
  "sahip_x": "374577208810919338"
 }
