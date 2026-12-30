@@ -620,7 +620,34 @@
    "2343791",
    "2343790",
    "2343788",
-   "2341540"
+   "2341540",
+   "2344864",
+   "2344810",
+   "2344702",
+   "2344683",
+   "2344671",
+   "2344608",
+   "2344590",
+   "2344589",
+   "2344546",
+   "2344524",
+   "2344523",
+   "2344510",
+   "2344472",
+   "2344471",
+   "2344458",
+   "2344440",
+   "2344439",
+   "2344429",
+   "2344428",
+   "2344387",
+   "2344383",
+   "2344382",
+   "2344377",
+   "2344376",
+   "2344372",
+   "2344370",
+   "2344369"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -967,22 +994,12 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUEwQ0lmMTR2Q0JVUmJGSW4xMTVQS0lNX0I4Skp5LUdKckJUR0ZlOU9fOFl1VW9KMkRKSlZLVlJyckVZM0M5d1RxN1BIY3JrZ0xpYUtmdjB5bGV1NmJUM0NPNzlUX01KWTFjaHZhNDYyWG1uWlRNQkx3MERNWUhJaXdVeFdwSFZlUnFlajVYTllDVVk1VGtIakZJWUFwODhoTkhIV9IBqgFBVV95cUxObXY0OUdHdkdpaDRiTEp1M1pQcm80amZEWE55T0FBb0N5a3ZBS2c2ODVKanNjcW5kWEp4NjRrYWwwTllTZnFPX2xLRU5vbWRIdXFOZEdpdzFBYXpxTnNfSmotQ1lwbFBKSTZGU1FjcWRNV1hramNMbkNrZU00dHpkbG10WnNpRmRSRTlyY2V6ZkowSGFFY0lLeC12cDNmcV8zb0lsTnFidGxxQQ?oc=5",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYU9VXzRVMlowN2Y0NTVwWlR0NG9ucnZ4TXRmSHFOQkhJN1FkZ2J0b0FaN0tFdlI5c09aT2FYYmRxUG1OandzQTl0Y29yMk5xQzV2cEdHdWVzeGlHTTVPQ3A0Tks2UWxZOTV6V2FuaFRvTEphdnJSeThzYkJNUQ?oc=5",
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm",
-   "https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don"
+   "https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don",
+   "https://www.memurlar.net/haber/1188909/beklenti-anketine-gore-memur-ve-emekli-zammi-netlesiyor.html",
+   "https://www.memurlar.net/haber/1188172/hukuka-aykiri-atamaya-uymayan-memur-mustafi-sayilabilir-mi.html"
   ]
  },
  "kuyruk": [
-  {
-   "tur": "haber",
-   "metin": "📰 <b>SSK Bağ-Kur ve memur emeklisine zam düzenlemesi: AK Parti harekete geçti</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWFSSnlwWjhsSjJ6aS1qZzVUSGtBOTJnekZaSjVwNUsxbHU2TEhNcUhVUlpReXVZVGlfZWxIQmdWVnZRZ3hFRTBFeFhjVUhyTWRiRU11WmQ4ZUZsanA5RXUzRVJMR1JLSmdGdUswWHJxSDIwLW1xZmIzZGhqd0pSQjJMVS0tUWppWEJTdUNnNjNYcFpTSEFLeGJXZmtjb2tqY3BUZndpWVh5MndpclBGcjZFRHd2MGs3cVJodFRuR18wTF8weHFFQg?oc=5\">Haberin devamı</a> · Yeni Şafak\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>MEA Sözleşmeli Eğitim Personeli Sözlü Sınavı'na katılacak adaylar açıklandı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNnpNYndEV1B0RVpMOHBlWGR1V05qRmg2LVVuemc4dTRNX2NHVHoyb2VMQmdwTnNTMzNhNFlBY096RkZXenZQMGU4V0JlYllHeUZkUlNaVDJHWnFjMkFPWDh3M1ZiUF9CTFVGZW54aVNWcnVQYzNVMTdoZmstcFhTNFJMb0JsazE2TnE3VVVhbzZiWGhXNHN3d1RhNzBPRmcwa0FXckVnN2t3NXVDdU56V2U1X0ExOGtKTW1z0gHAAUFVX3lxTE1SVmhHeDk0SVNxQ2cyWGxHdmtTTl85WklWVWxuZnFzUnV5VUZsR05XS21QMDRkM1E1dDlzTTBRQXlxbmhUWUtzZWNvdDBOUHRRbGsxd0pIRXBIaDhaM2VEaThEMzRGcEM3RFJHUnhjQ2JxZEtSMUZwWThvTGZoN01TbkFxNFczVXp2WmZTcGlKaFA0Q3Y5YkJOLTJzZ3N6MnJTODB3djU1emRydWtlNjV4OHlVMkhUdlBqVGRlYkV1dQ?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>📋 24 Aralık: Günün memur gündemi</b>\n\nResmî Gazete'de memur zam ve tazminat cetvellerinin 2027'de de aynen sürmesine karar verildi; yeni bir oran yok. Kamu hastanelerinde çalışanların kıyafetini artık Sağlık Bakanlığı belirleyecek. KPSS 2026/2 tercihleri bu gece 23.59'da kapanıyor.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188237/memurlarin-zam-ve-tazminat-karari-2027-de-de-uygulanacak.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
   {
    "tur": "haber",
    "metin": "📰 <b>Kamu hastanelerinde kıyafeti artık Sağlık Bakanlığı belirleyecek</b>\n\n24 Aralık Resmî Gazete'deki yönetmelik değişikliğiyle hastane ve ağız-diş sağlığı merkezlerinde giyilecek kıyafetin türü, modeli ve rengi için meslek meslek sayılan eski tarifler kalktı; yerine Bakanlığın çıkaracağı esaslar geçecek. Yeni esaslar yayımlanana kadar kurumunuzun talimatını izleyin.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188238/hastanelerde-kiyafet-kurallari-degisti-yetki-saglik-bakanliginda.html\">Haberin devamı</a> · Resmî Gazete / Memurlar.net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
@@ -1226,19 +1243,31 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Hasta hakları birimleri sağlık çalışanlarına da açıldı</b>\n\nYönetmelik değişikliğiyle birimlerin adı 'hasta ve çalışan hakları iletişim birimi' oldu; sağlık çalışanları, vekilleri ve sendika temsilcileri de web ya da mobil sistem üzerinden başvurabilecek. Özlük, sendikal hak ve iş güvenliği başvuruları ilgili birimlere yönlendirilecek.\n\n🔗 <a href=\"https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don\">Haberin devamı</a> · Resmî Gazete / Yeni Alanya\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Malatya Turgut Özal Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı</b>\n📍 Malatya Turgut Özal Üniversitesi Rektörlüğü · Malatya\n⏳ Son başvuru: <b>13 Ocak</b> (14 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2344810/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-malatya-turgut-ozal-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>📋 30 Aralık: Günün memur gündemi</b>\n\nAA Finans anketinde Aralık enflasyon beklentisi %0,75; bu tutarsa Ocak zammı yaklaşık %8,2 olur, ama kesin oran 4 Ocak'taki TÜİK verisiyle belli olacak. Danıştay, hukuka aykırı bulunan atamaya da mahkeme kararı çıkana dek uyulması gerektiğine hükmetti. Yarın mesai normal, 1 Ocak tatil.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188909/beklenti-anketine-gore-memur-ve-emekli-zammi-netlesiyor.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Danıştay: Hukuka aykırı görünen atamaya da uymak gerekiyor</b>\n\nDanıştay 12. Daire, atamanın yetkisiz yapıldığını düşünüp yeni görevine başlamayan bir doktorun müstafi sayılmasını, atama sonradan iptal edilse de yerinde buldu. Atamanıza itiraz edecekseniz dava açın, ancak mahkeme yürütmeyi durdurana kadar yasal süre içinde göreve başlayın.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188172/hukuka-aykiri-atamaya-uymayan-memur-mustafi-sayilabilir-mi.html\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
   "t": "2026-12-30",
-  "gonderilen": 4,
-  "kamu": 6,
-  "akademik": 56,
-  "haber": 5,
-  "ozet": false
+  "gonderilen": 8,
+  "kamu": 7,
+  "akademik": 82,
+  "haber": 7,
+  "ozet": true
  },
  "duraklat": false,
- "son_kanal": 1798628823.6781135,
- "son_calisma": "2026-12-30T14:07+03:00",
+ "son_kanal": 1798655292.5399764,
+ "son_calisma": "2026-12-30T21:28+03:00",
  "sahip_x": "374577208810919338"
 }
