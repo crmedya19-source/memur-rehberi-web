@@ -558,7 +558,69 @@
    "2342019",
    "2342018",
    "2342016",
-   "2341991"
+   "2341991",
+   "2344366",
+   "2344330",
+   "2344329",
+   "2344272",
+   "2344178",
+   "2344177",
+   "2344167",
+   "2344150",
+   "2344141",
+   "2344140",
+   "2344139",
+   "2344127",
+   "2344126",
+   "2344125",
+   "2344117",
+   "2344076",
+   "2344035",
+   "2344034",
+   "2344012",
+   "2344001",
+   "2343991",
+   "2343990",
+   "2343952",
+   "2343940",
+   "2343939",
+   "2343938",
+   "2343937",
+   "2343928",
+   "2343923",
+   "2343922",
+   "2343921",
+   "2343913",
+   "2343911",
+   "2343881",
+   "2343878",
+   "2343877",
+   "2343872",
+   "2343865",
+   "2343864",
+   "2343863",
+   "2343860",
+   "2343855",
+   "2343854",
+   "2343830",
+   "2343826",
+   "2343825",
+   "2343824",
+   "2343822",
+   "2343821",
+   "2343814",
+   "2343813",
+   "2343812",
+   "2343811",
+   "2343810",
+   "2343809",
+   "2343806",
+   "2343805",
+   "2343793",
+   "2343791",
+   "2343790",
+   "2343788",
+   "2341540"
   ],
   "haber": [
    "https://www.diyanetsen.org.tr/kitaplar/8donemkazanimlar.pdf",
@@ -902,26 +964,13 @@
    "https://www.memurlar.net/haber/1188762/saglik-bakanligi-personel-aliminda-gozler-osym-kilavuzunda.html",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjNSZWdjeFlvUHpxR0VrNDdSY09NWWNpMTFfWmh5aGtPZFBsTlB0U1dVWTV5NzNMOUhmaWFvdDN2eURCdUtyZ0FxczJqNlBDelZjTjRXYk5iM3ZfRi1FQkRUX280eXBacDNBYWZSQ1YtOHBlUkJyWS12REhyMjRpckh6UXMydGFoeFNGVEpmNUZGZmR0RHBuMHdFbzYzLTF2U1BIdVhET0daZjJySlB5SWVaUkJXYXJB?oc=5",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQi1lLUFzbHdjd0o3NnZaOGVBNnhndEF1T1dxWWZYbnNRQU54Tk9kVV9pWTVkYkdOcERqbVBfTFVwVHVFTG5CVXN0c3F1Wm1ub2dpUWd4cDRadUlhZ01pVU9Tem40eEtyeDAzVi1iQWljVU8zckNZVUNLd1ItVDlGWlRDQlZfbVJkLUNYMzlvX1dTcGJFaVFuOTRha3k5b0dEZmhqeEZR0gGrAUFVX3lxTE9TMXlDWWl4M1BhNGt2VmJocnlvSGMzenkySVg0S1ZNUG1TVUFHbURuUUowRjEwbXg2YXlzUzVrZE5IRGVRT0tPYk5kRVY4Nks5OGxkZzl3N3NMS0tDbXF1b0NuRF9DY0R4MktHd1FvVEdqbFdsc2Y2SkhpZFE2UnJ4Ti1Hbl95TzR1WWFXa0ZZTU5jVXktQkZ5alBqR2RuTlpyRzlUc05nTU9ERQ?oc=5",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUEwQ0lmMTR2Q0JVUmJGSW4xMTVQS0lNX0I4Skp5LUdKckJUR0ZlOU9fOFl1VW9KMkRKSlZLVlJyckVZM0M5d1RxN1BIY3JrZ0xpYUtmdjB5bGV1NmJUM0NPNzlUX01KWTFjaHZhNDYyWG1uWlRNQkx3MERNWUhJaXdVeFdwSFZlUnFlajVYTllDVVk1VGtIakZJWUFwODhoTkhIV9IBqgFBVV95cUxObXY0OUdHdkdpaDRiTEp1M1pQcm80amZEWE55T0FBb0N5a3ZBS2c2ODVKanNjcW5kWEp4NjRrYWwwTllTZnFPX2xLRU5vbWRIdXFOZEdpdzFBYXpxTnNfSmotQ1lwbFBKSTZGU1FjcWRNV1hramNMbkNrZU00dHpkbG10WnNpRmRSRTlyY2V6ZkowSGFFY0lLeC12cDNmcV8zb0lsTnFidGxxQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUEwQ0lmMTR2Q0JVUmJGSW4xMTVQS0lNX0I4Skp5LUdKckJUR0ZlOU9fOFl1VW9KMkRKSlZLVlJyckVZM0M5d1RxN1BIY3JrZ0xpYUtmdjB5bGV1NmJUM0NPNzlUX01KWTFjaHZhNDYyWG1uWlRNQkx3MERNWUhJaXdVeFdwSFZlUnFlajVYTllDVVk1VGtIakZJWUFwODhoTkhIV9IBqgFBVV95cUxObXY0OUdHdkdpaDRiTEp1M1pQcm80amZEWE55T0FBb0N5a3ZBS2c2ODVKanNjcW5kWEp4NjRrYWwwTllTZnFPX2xLRU5vbWRIdXFOZEdpdzFBYXpxTnNfSmotQ1lwbFBKSTZGU1FjcWRNV1hramNMbkNrZU00dHpkbG10WnNpRmRSRTlyY2V6ZkowSGFFY0lLeC12cDNmcV8zb0lsTnFidGxxQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYU9VXzRVMlowN2Y0NTVwWlR0NG9ucnZ4TXRmSHFOQkhJN1FkZ2J0b0FaN0tFdlI5c09aT2FYYmRxUG1OandzQTl0Y29yMk5xQzV2cEdHdWVzeGlHTTVPQ3A0Tks2UWxZOTV6V2FuaFRvTEphdnJSeThzYkJNUQ?oc=5",
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm",
+   "https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don"
   ]
  },
  "kuyruk": [
-  {
-   "tur": "haber",
-   "metin": "📰 <b>33470 sayılı Resmî Gazete'de bugün! (24.12.2026)</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1LQlJTUWRPb05TZUFNb0VMV2xWc1kydWhFaXQ0OEhWVUN2OXNMdjhpY3Y3cjZkVmVhVk9ZRVJiLTFPZWwxMU5OMlNRcTJaNC0za0NlQnliWmZkVFVlV3JNYjdPeThwYTZITl8wcWVBdWxVbzA1MGVieTJoVjNuZw?oc=5\">Haberin devamı</a> · Milli Gazete\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>☀️ 24 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de memur zam ve tazminat cetvellerinin 2027'de de aynen uygulanmasına dair Cumhurbaşkanı Kararı çıktı; yeni zam oranı yok. 633 sayılı KHK'daki doğum yardımı Ocak 2027'den itibaren 2.000 TL oldu. Ocak zammı için gözler ocak başındaki aralık enflasyonunda.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261224.htm\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Memurların zam ve tazminatlarında yeni karar: 2027'de de uygulanacak</b>\n\nBugünkü Resmî Gazete'deki Cumhurbaşkanı Kararı ile memurlara ödenen zam ve tazminatları belirleyen 2006 tarihli karar ve cetvelleri 2027'de de aynen uygulanacak. Bu karar yeni bir zam oranı getirmiyor, mevcut ödemelerin devamını sağlıyor.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261224.htm\">Haberin devamı</a> · Resmî Gazete / Ekonomim\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>Öğretmen, profesör, polis memuru, hemşire, doktor, memur.. Yüzde 8,30'luk zam ve oluşan maaş tablosu</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2tfdTBhSUpfU1o2eGh2ZTdJb192cEJVNG5XVXlUN1BKS1hZR3I0UDJzMWxEUFpQaGV0ZnhWYnVnSk85cUFKd1F6YWgzb0Q0SkZVNmpwUTh2eFJtZnJEOEpOY0dGa3JxUlA0amlIN0VwcmkxR0Z4Zy1xUXl5bi10QVpveC1FanEyZ0V6ZFJRSTE2VEpYOUFlOFhkei1qNERZaG8yM2R3NkFjVDhiX2g0SHNPTzNiWHF6NFFGOU5mWlREa0h4N2tsT0RzZjM5VFduYUxwMTZ3YmQyZ1BfSC05T3gtdw?oc=5\">Haberin devamı</a> · Ekonomim\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
   {
    "tur": "haber",
    "metin": "📰 <b>SSK Bağ-Kur ve memur emeklisine zam düzenlemesi: AK Parti harekete geçti</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWFSSnlwWjhsSjJ6aS1qZzVUSGtBOTJnekZaSjVwNUsxbHU2TEhNcUhVUlpReXVZVGlfZWxIQmdWVnZRZ3hFRTBFeFhjVUhyTWRiRU11WmQ4ZUZsanA5RXUzRVJMR1JLSmdGdUswWHJxSDIwLW1xZmIzZGhqd0pSQjJMVS0tUWppWEJTdUNnNjNYcFpTSEFLeGJXZmtjb2tqY3BUZndpWVh5MndpclBGcjZFRHd2MGs3cVJodFRuR18wTF8weHFFQg?oc=5\">Haberin devamı</a> · Yeni Şafak\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
@@ -1141,19 +1190,55 @@
   {
    "tur": "haber",
    "metin": "📰 <b>Sağlık Bakanlığı sözleşmeli personel tercih kılavuzu yayımlandı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUEwQ0lmMTR2Q0JVUmJGSW4xMTVQS0lNX0I4Skp5LUdKckJUR0ZlOU9fOFl1VW9KMkRKSlZLVlJyckVZM0M5d1RxN1BIY3JrZ0xpYUtmdjB5bGV1NmJUM0NPNzlUX01KWTFjaHZhNDYyWG1uWlRNQkx3MERNWUhJaXdVeFdwSFZlUnFlajVYTllDVVk1VGtIakZJWUFwODhoTkhIV9IBqgFBVV95cUxObXY0OUdHdkdpaDRiTEp1M1pQcm80amZEWE55T0FBb0N5a3ZBS2c2ODVKanNjcW5kWEp4NjRrYWwwTllTZnFPX2xLRU5vbWRIdXFOZEdpdzFBYXpxTnNfSmotQ1lwbFBKSTZGU1FjcWRNV1hramNMbkNrZU00dHpkbG10WnNpRmRSRTlyY2V6ZkowSGFFY0lLeC12cDNmcV8zb0lsTnFidGxxQQ?oc=5\">Haberin devamı</a> · Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Türk Patent ve Marka Kurumu Uzman Yardımcısı Alım İlanı</b>\n📍 Türk Patent ve Marka Kurumu · Ankara\n⏳ Son başvuru: <b>30 Ocak</b> (31 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2343938/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-patent-ve-marka-kurumu-uzman-yardimcisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Ticaret Bakanlığı Sözleşmeli Personel Alım İlanı</b>\n📍 Ticaret Bakanlığı · Ankara\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2343928/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ticaret-bakanligi-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alacak</b>\n📍 Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü · Ankara\n👔 Sağlık\n⏳ Son başvuru: <b>7 Ocak</b> (8 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2343922/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-29-061-sozlesmeli-personel-alacak\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Milli Savunma Bakanlığı Uzman Yardımcısı Alım İlanı</b>\n📍 Milli Savunma Bakanlığı · Ankara\n⏳ Son başvuru: <b>1 Şubat</b> (33 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2343881/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Güney Ege Kalkınma Ajansı Personel Alım İlanı</b>\n📍 Güney Ege Kalkınma Ajansı · Denizli\n⏳ Son başvuru: <b>15 Şubat</b> (47 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2343877/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-guney-ege-kalkinma-ajansi-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "ilan",
+   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Mucur Belediye Başkanlığı Memur Alım Duyurusu</b>\n📍 Mucur Belediye Başkanlığı · Kırşehir\n👔 Belediye/İl idaresi\n⏳ Son başvuru: <b>19 Şubat</b> (51 gün kaldı)\n🗓️ Yayın: 30 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2341540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mucur-belediye-baskanligi-memur-alim-duyurusu\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>33475 sayılı Resmî Gazete'de bugün! (29.12.2026)</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYU9VXzRVMlowN2Y0NTVwWlR0NG9ucnZ4TXRmSHFOQkhJN1FkZ2J0b0FaN0tFdlI5c09aT2FYYmRxUG1OandzQTl0Y29yMk5xQzV2cEdHdWVzeGlHTTVPQ3A0Tks2UWxZOTV6V2FuaFRvTEphdnJSeThzYkJNUQ?oc=5\">Haberin devamı</a> · Milli Gazete\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>☀️ 30 Aralık: Bugün memurları neler bekliyor</b>\n\nBugünkü Resmî Gazete'de Hasta Hakları Yönetmeliği değişti; sağlık çalışanları da talep ve şikâyetlerini yeni başvuru sistemiyle iletebilecek. Sağlık Bakanlığının 29.061 kadroluk KPSS-2026/3 tercihleri bugün başlıyor. 31 Aralık'ta mesai normal, 1 Ocak resmî tatil.\n\n🔗 <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Hasta hakları birimleri sağlık çalışanlarına da açıldı</b>\n\nYönetmelik değişikliğiyle birimlerin adı 'hasta ve çalışan hakları iletişim birimi' oldu; sağlık çalışanları, vekilleri ve sendika temsilcileri de web ya da mobil sistem üzerinden başvurabilecek. Özlük, sendikal hak ve iş güvenliği başvuruları ilgili birimlere yönlendirilecek.\n\n🔗 <a href=\"https://www.yenialanya.com/resm-gazetede-bugun-30-aralik-2026-carsamba-hasta-haklari-ve-tasinmaz-degerlemede-yeni-don\">Haberin devamı</a> · Resmî Gazete / Yeni Alanya\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
   "t": "2026-12-30",
-  "gonderilen": 0,
-  "kamu": 0,
-  "akademik": 0,
-  "haber": 2,
+  "gonderilen": 4,
+  "kamu": 6,
+  "akademik": 56,
+  "haber": 5,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 0,
- "son_calisma": "2026-12-30T06:16+03:00",
+ "son_kanal": 1798628823.6781135,
+ "son_calisma": "2026-12-30T14:07+03:00",
  "sahip_x": "374577208810919338"
 }
