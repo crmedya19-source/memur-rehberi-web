@@ -1002,22 +1002,6 @@
  },
  "kuyruk": [
   {
-   "tur": "haber",
-   "metin": "📰 <b>Kamu hastanelerinde kıyafeti artık Sağlık Bakanlığı belirleyecek</b>\n\n24 Aralık Resmî Gazete'deki yönetmelik değişikliğiyle hastane ve ağız-diş sağlığı merkezlerinde giyilecek kıyafetin türü, modeli ve rengi için meslek meslek sayılan eski tarifler kalktı; yerine Bakanlığın çıkaracağı esaslar geçecek. Yeni esaslar yayımlanana kadar kurumunuzun talimatını izleyin.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188238/hastanelerde-kiyafet-kurallari-degisti-yetki-saglik-bakanliginda.html\">Haberin devamı</a> · Resmî Gazete / Memurlar.net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "haber",
-   "metin": "📰 <b>MEB Duyurdu! Sınavlarda Ezber bozan Yeni Döneme Geçilecek...</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2JRZEkyZXdBSU5hc041ZTBBcjJxcnFBZ2E3cHFZNG1rQzI2akktTmNySVg0blR6a1RmSlhBWjlaWWZqU1VkOGRoX3BiVy1YZTJjSlh2cE5FY214QkF1M2JPVms5aGNMWTUtUW5DZmQ4NkRoTUVyWFhpOEhtanQ5SHNfamlXSWdmbHRDMm93?oc=5\">Haberin devamı</a> · Kamudanhaber\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı</b>\n📍 Kültür ve Turizm Bakanlığı · Ankara\n⏳ Son başvuru: <b>8 Ocak</b> (14 gün kaldı)\n🗓️ Yayın: 25 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
-   "tur": "ilan",
-   "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Devlet Hava Meydanları İşletmesi Trafik Kontrolörü Alım İlanı</b>\n📍 Devlet Hava Meydanları İşletmesi Genel Müdürlüğü (Dhmi) · Ankara\n⏳ Son başvuru: <b>6 Ocak</b> (12 gün kaldı)\n🗓️ Yayın: 25 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
-  },
-  {
    "tur": "ilan",
    "metin": "🏛️ <b>Yeni kamu personel alımı</b>\n\n<b>Devlet Hava Meydanları İşletmesi ARFF Memuru Alım İlanı</b>\n📍 Devlet Hava Meydanları İşletmesi Genel Müdürlüğü (Dhmi) · Ankara\n⏳ Son başvuru: <b>6 Ocak</b> (12 gün kaldı)\n🗓️ Yayın: 25 Aralık\n\n🔗 <a href=\"https://www.ilan.gov.tr/ilan/2338457/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-arff-memuru-alim-ilani\">İlanın tamamı (ilan.gov.tr)</a>\n\n📲 Başvuru tarihlerini kaçırmamak için hatırlatmalı takip: <b>Memur Rehberi</b> uygulaması"
   },
@@ -1265,14 +1249,14 @@
  "offset": 575918232,
  "gun": {
   "t": "2026-12-31",
-  "gonderilen": 0,
+  "gonderilen": 4,
   "kamu": 0,
   "akademik": 0,
   "haber": 1,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 0,
- "son_calisma": "2026-12-31T02:54+03:00",
+ "son_kanal": 1798694379.0826828,
+ "son_calisma": "2026-12-31T08:19+03:00",
  "sahip_x": "374577208810919338"
 }
