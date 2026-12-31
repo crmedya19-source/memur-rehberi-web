@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-31",
-"kontrol": "2026-12-31 20:25",
+"updated": "2027-01-01",
+"kontrol": "2027-01-01 01:48",
 "kaynak": "ilan.gov.tr (Basın İlan Kurumu)",
 "items": [
 {
@@ -1152,20 +1152,6 @@
 "e": ""
 },
 {
-"id": "2345665",
-"t": "Gaziantep Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-"k": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "GAZİANTEP",
-"d": "2026-12-31",
-"sb": "2026-12-31",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2345665/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
 "id": "2345662",
 "t": "Giresun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
 "k": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -1832,20 +1818,6 @@
 "sb": "2027-01-14",
 "bb": "2026-12-31",
 "u": "https://www.ilan.gov.tr/ilan/2345422/kamu-akademik-personel-akademik-personel-alimlari-cankiri%C2%A0karatekin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-"c": "akademik",
-"p": "",
-"x": 0,
-"e": ""
-},
-{
-"id": "2345418",
-"t": "Kırklareli Üniversitesi Öğretim Görevlisi Alım İlanı",
-"k": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-"il": "KIRKLARELİ",
-"d": "2026-12-31",
-"sb": "2026-12-31",
-"bb": "",
-"u": "https://www.ilan.gov.tr/ilan/2345418/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-ogretim-gorevlisi-alim-ilani",
 "c": "akademik",
 "p": "",
 "x": 0,
@@ -4198,6 +4170,34 @@
 "sb": "",
 "bb": "",
 "u": "https://www.ilan.gov.tr/ilan/2342019/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
+{
+"id": "2342018",
+"t": "Ege Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+"k": "İZMİR EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "İZMİR",
+"d": "2026-12-29",
+"sb": "2027-01-18",
+"bb": "",
+"u": "https://www.ilan.gov.tr/ilan/2342018/kamu-akademik-personel-akademik-personel-alimlari-ege-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+"c": "akademik",
+"p": "",
+"x": 0,
+"e": ""
+},
+{
+"id": "2342016",
+"t": "Bilecik Şeyh Edebali Üniversitesi Öğretim Üyesi Alım İlanı",
+"k": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+"il": "BİLECİK",
+"d": "2026-12-29",
+"sb": "2027-01-12",
+"bb": "2026-12-29",
+"u": "https://www.ilan.gov.tr/ilan/2342016/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-ogretim-uyesi-alim-ilani",
 "c": "akademik",
 "p": "",
 "x": 0,
