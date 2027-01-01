@@ -1194,7 +1194,8 @@
    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnRZdzZMZFNEMk9Sd0JxaE82NjFDUHo4VHlBcFhyR0xkWW5peEx5T2N0R0k2SjFtcFd2NFhYcU9URWo0cXJvczduZG5zSGVjb180VjU1TV9xdk1tSkhLUnFRZGstX1NCTndiWkZBejdBS2ZkTldndDFWaWxpZmhFWjE4WFY3amlid1ZlSFMzR0hFN0M0ZjZiSkppaVdibkpsWnfSAacBQVVfeXFMT0I4aEJ6ZUM4M19HZlBrMkY4MUZGMWdrYS1FUWxDRHJiYTg0bzNOQVhHQ0VKeWxlOTRVTWpYQm13ei1RSHQwcDM3NU9seXU3djRES1dWbmJUbkxQclBIaFBzYjJ4TW0zZVhOR0hvOThybWllVlEzc0g1Y0g0NkNBZS1YUHlGUGE1RGc2ZVFfT1c4QldpajBnYmtFT0dTUlBDN2tMY3VKUnc?oc=5",
    "https://www.memurlar.net/haber/1188996/2027-memur-harcirahlari-resmi-gazetede-yayimlandi.html",
-   "https://www.memurlar.net/haber/1188996/2027-memur-harcirahlari-resmi-gazetede-yayimlandi.html"
+   "https://www.memurlar.net/haber/1188996/2027-memur-harcirahlari-resmi-gazetede-yayimlandi.html",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmlmdGJIZ3NBU1d1dkdhTURMcGVGcXM3aGlldjRxY3B2VHNLOTMtMDVleWVabVZ2Z18tUFBpX0RQRXNzMHl0OEQtcHNBQ19uMEEzREFNVm41QWFTU1Ata182OFFSdFFEY1UxUXhzRlhMc2pSVU94MTJFQlNYeVpBdFc2Z2ljVTh1bnRhVGxpdFp4R05fdS15ZkRuWTgtWVk?oc=5"
   ]
  },
  "kuyruk": [
@@ -1497,19 +1498,23 @@
   {
    "tur": "haber",
    "metin": "📰 <b>2027 harcırahı belli oldu: yurt içi gündelik 1.160–1.210 TL</b>\n\nBütçe Kanunu'na ekli cetvele göre 1 Ocak 2027'den itibaren kadro derecesi 5-15 olanlar 1.160 TL, 1-4 olanlar 1.170 TL, ek göstergesi 8.000 ve üzeri olanlar 1.210 TL gündelik alacak. Arazi tazminatı da 165-180 TL'ye çıktı; ocaktaki geçici görevlerinizi yeni tutarlarla hesaplayın.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1188996/2027-memur-harcirahlari-resmi-gazetede-yayimlandi.html\">Haberin devamı</a> · Resmî Gazete / Memurlar.Net\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Memurların 2027 yılı yurt dışı harcırahları belli oldu</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmlmdGJIZ3NBU1d1dkdhTURMcGVGcXM3aGlldjRxY3B2VHNLOTMtMDVleWVabVZ2Z18tUFBpX0RQRXNzMHl0OEQtcHNBQ19uMEEzREFNVm41QWFTU1Ata182OFFSdFFEY1UxUXhzRlhMc2pSVU94MTJFQlNYeVpBdFc2Z2ljVTh1bnRhVGxpdFp4R05fdS15ZkRuWTgtWVk?oc=5\">Haberin devamı</a> · Dünya Gazetesi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
-  "t": "2026-12-31",
-  "gonderilen": 8,
-  "kamu": 11,
-  "akademik": 178,
-  "haber": 8,
+  "t": "2027-01-01",
+  "gonderilen": 0,
+  "kamu": 0,
+  "akademik": 0,
+  "haber": 1,
   "ozet": false
  },
  "duraklat": false,
  "son_kanal": 0,
- "son_calisma": "2026-12-31T23:38+03:00",
+ "son_calisma": "2027-01-01T04:40+03:00",
  "sahip_x": "374577208810919338"
 }
