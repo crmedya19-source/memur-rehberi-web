@@ -1197,7 +1197,8 @@
    "https://www.memurlar.net/haber/1188996/2027-memur-harcirahlari-resmi-gazetede-yayimlandi.html",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmlmdGJIZ3NBU1d1dkdhTURMcGVGcXM3aGlldjRxY3B2VHNLOTMtMDVleWVabVZ2Z18tUFBpX0RQRXNzMHl0OEQtcHNBQ19uMEEzREFNVm41QWFTU1Ata182OFFSdFFEY1UxUXhzRlhMc2pSVU94MTJFQlNYeVpBdFc2Z2ljVTh1bnRhVGxpdFp4R05fdS15ZkRuWTgtWVk?oc=5",
    "https://www.gazetenizolsun.com/1-ocak-2027-resm-gazete-neden-yayimlanmadi-bugunku-resmi-gazete/704061",
-   "https://www.memurlar.net/haber/1189059/1-ocak-2027-de-neler-degisiyor-iste-yeni-tutarlar.html"
+   "https://www.memurlar.net/haber/1189059/1-ocak-2027-de-neler-degisiyor-iste-yeni-tutarlar.html",
+   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSElYYjE0cXBEX3ZHVVJsTHdtSUdFRkN4LTU4eDEwenBNRnlWZHVET3VyeHAwbVJlTi1lcjh4cWdjOWk1T21WdnhpbGF1bGZjQkVKaXNPTy0zRUc5ZWl3Wm9kb1UtUGVKOGJMQ05sZ2hxVkFlQW5heFMxOVRBZHJTMXhXZXZWMEFrVmtCenZ5UUltSDk3UThRaDUxNWh3NFBhTXhUa1I1dXROMEFNT3BlR3Z3YXRWZ0RLUnNxMEZ1YkQ4ZDZQYWZyb25QY1gzRi1vOE5sTUNQNy1Vc21LbzZR?oc=5"
   ]
  },
  "kuyruk": [
@@ -1480,19 +1481,23 @@
   {
    "tur": "haber",
    "metin": "📰 <b>📋 1 Ocak: Günün memur gündemi</b>\n\n2027 bütçesi yürürlüğe girdi; memurun saatlik fazla mesai ücreti bugünden itibaren 16,55 TL'den 19,85 TL'ye çıktı. Temmuz–Kasım enflasyonuyla Ocak zammı şimdiden %7,4'ü aştı; kesin oran 4 Ocak Pazartesi açıklanacak Aralık verisiyle belli olacak.\n\n🔗 <a href=\"https://www.memurlar.net/haber/1189059/1-ocak-2027-de-neler-degisiyor-iste-yeni-tutarlar.html\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Memur çalışanlarına yapılan ödemeler emeklilerine yapılmadı</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSElYYjE0cXBEX3ZHVVJsTHdtSUdFRkN4LTU4eDEwenBNRnlWZHVET3VyeHAwbVJlTi1lcjh4cWdjOWk1T21WdnhpbGF1bGZjQkVKaXNPTy0zRUc5ZWl3Wm9kb1UtUGVKOGJMQ05sZ2hxVkFlQW5heFMxOVRBZHJTMXhXZXZWMEFrVmtCenZ5UUltSDk3UThRaDUxNWh3NFBhTXhUa1I1dXROMEFNT3BlR3Z3YXRWZ0RLUnNxMEZ1YkQ4ZDZQYWZyb25QY1gzRi1vOE5sTUNQNy1Vc21LbzZR?oc=5\">Haberin devamı</a> · Türkiye Gazetesi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
-  "t": "2027-01-01",
-  "gonderilen": 8,
+  "t": "2027-01-02",
+  "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 3,
-  "ozet": true
+  "haber": 1,
+  "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1798823382.364809,
- "son_calisma": "2027-01-01T20:09+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2027-01-02T01:45+03:00",
  "sahip_x": "374577208810919338"
 }
