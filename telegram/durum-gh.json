@@ -1203,7 +1203,8 @@
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVCT0lJalhCRldVZ0NVVWpnZld2b2dNYmpzb3RzVkx1VHlsdFFBT1NydVVDekI0RTcxM25yWmpmQVhZd2drd3k0TUFUdzM2ZzJobENSUXNFN1B5akdkYWtXWm1JTHg4MkNmU3JqcHFjbmRIYUdzU3o2U0lUWEJZeTdKZlBNdVJyaGVDX2E3bzNaUV92WnNjc3pIZUx6TFdyZDRYRHc1d3BRU3ZOV2htanpXak00VGdRY2QzZ1NFc2JNZ0o1OENQdVhEOTJuQS1NckNTc0d3dw?oc=5",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQklWWnJyaEpDUWJBbnhST2lEUUJHeWh0MWlXajhaQWVRM0N4V3ZWV1ZHSEhuUE91cUlhcV93RWE0WlBkYzBrLVcwN3BDU1E1NUw5clk0SmJBNjBwVXJPb0hsTlZkeHRGTmY3SmlYQ0hXOGgtYkdEaDNpWFI3Sl91Umxpc25ZTEVta2JhaUdWX0hfc1pWT3VFTHlwNUZXdFN6YUdvQldOXzU4WEJKR3l2bTZ5TzFSSGNmcWFrNms3NnlPRks0WDBSTVJhVkhHRjRYZjdr?oc=5",
    "https://www.gazetenizolsun.com/2-ocak-2027-resm-gazete-kararlari-temerrut-faizi-yuzde-41-oldu/704076",
-   "https://www.yenialanya.com/memur-zammi-son-durum-2-ocak-2027-cumartesi-bes-aylik-verilere-gore-zam-yuzde-745"
+   "https://www.yenialanya.com/memur-zammi-son-durum-2-ocak-2027-cumartesi-bes-aylik-verilere-gore-zam-yuzde-745",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFgwd3VqSjdndGtRM0FZdXRacFgzMDhIZlYzM1gyWkVPZWs4bzAzLThIMFpaUjhnSHF6aERWY3FwQlI2LWEwZjYzWVpISVFXX0hYWnNKVEw1WjBWaEdkeVlfSUkzZUx2YkE5MW13SUF5NXNveEtsT3E3WHdTcXpBbnhLMThqd0FFY2tPQlU0Ni1TaVM2QmpGMGc0bXRxVHVvVDhkVUJ5WGJMdVB6YllGU2p3?oc=5"
   ]
  },
  "kuyruk": [
@@ -1478,19 +1479,23 @@
   {
    "tur": "haber",
    "metin": "📰 <b>📋 2 Ocak: Günün memur gündemi</b>\n\nBeş aylık verilere göre Ocak zammı şimdilik %7,45; Aralık için beklenen yaklaşık %0,75 ile oran %8,2 civarına çıkıyor, kesin rakam 4 Ocak Pazartesi 10.00'da belli olacak. 2028-2029 zamlarını belirleyecek toplu sözleşme masası Ağustos'ta kurulacak.\n\n🔗 <a href=\"https://www.yenialanya.com/memur-zammi-son-durum-2-ocak-2027-cumartesi-bes-aylik-verilere-gore-zam-yuzde-745\">Haberin devamı</a> · Memur Rehberi\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
+  },
+  {
+   "tur": "haber",
+   "metin": "📰 <b>Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda</b>\n\n🔗 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFgwd3VqSjdndGtRM0FZdXRacFgzMDhIZlYzM1gyWkVPZWs4bzAzLThIMFpaUjhnSHF6aERWY3FwQlI2LWEwZjYzWVpISVFXX0hYWnNKVEw1WjBWaEdkeVlfSUkzZUx2YkE5MW13SUF5NXNveEtsT3E3WHdTcXpBbnhLMThqd0FFY2tPQlU0Ni1TaVM2QmpGMGc0bXRxVHVvVDhkVUJ5WGJMdVB6YllGU2p3?oc=5\">Haberin devamı</a> · Ekonomim\n\n📲 Memur gündemi, mevzuat ve maaş hesaplama: <b>Memur Rehberi</b>"
   }
  ],
  "offset": 575918232,
  "gun": {
-  "t": "2027-01-02",
-  "gonderilen": 8,
+  "t": "2027-01-03",
+  "gonderilen": 0,
   "kamu": 0,
   "akademik": 0,
-  "haber": 6,
+  "haber": 1,
   "ozet": false
  },
  "duraklat": false,
- "son_kanal": 1798909243.376416,
- "son_calisma": "2027-01-02T20:00+03:00",
+ "son_kanal": 0,
+ "son_calisma": "2027-01-03T00:32+03:00",
  "sahip_x": "374577208810919338"
 }
